@@ -1,0 +1,657 @@
+ref	n	word	after	lemma	pos	expression_start	expression	greek_id	greek	greek_lemma	strong	link	entities
+JUD 1:1	1	Jude	,_	Jude	proper_noun			n65001001001	Ἰούδας	Ἰούδας	G2455	translation	person:BP1753
+JUD 1:1	2	serviteur	_	serviteur	noun			n65001001004	δοῦλος	δοῦλος	G1401	translation	person:BP1753
+JUD 1:1	3	de	_	de	preposition								
+JUD 1:1	4	Jésus	-	Jésus	proper_noun			n65001001002	Ἰησοῦ	Ἰησοῦς	G2424	translation	person:BD0002
+JUD 1:1	5	Christ	,_	christ	noun			n65001001003	Χριστοῦ	Χριστός	G5547	translation	person:BD0002
+JUD 1:1	6	et	_	et	coordinating_conjunction			n65001001006	δὲ	δέ	G1161	translation	
+JUD 1:1	7	frère	_	frère	noun			n65001001005	ἀδελφὸς	ἀδελφός	G80	translation	person:BP1753
+JUD 1:1	8	de	_	de	preposition								
+JUD 1:1	9	Jacques	,_	Jacques	proper_noun			n65001001007	Ἰακώβου	Ἰάκωβος	G2385	translation	person:BP0719
+JUD 1:1	10	à	_	à	preposition								
+JUD 1:1	11	ceux	_	ceux	demonstrative_pronoun								
+JUD 1:1	12	qui	_	qui	relative_pronoun								
+JUD 1:1	13	ont	_	avoir	auxiliary								
+JUD 1:1	14	été	_	être	auxiliary								
+JUD 1:1	15	appelés	,_	appeler	verb			n65001001017	κλητοῖς	κλητός	G2822	translation	
+JUD 1:1	16	qui	_	qui	relative_pronoun								
+JUD 1:1	17	sont	_	être	auxiliary			n65001001012	ἠγαπημένοις	ἀγαπάω	G25	auxiliary	
+JUD 1:1	18	aimés	_	aimer	verb			n65001001012	ἠγαπημένοις	ἀγαπάω	G25	translation	
+JUD 1:1	19	en	_	en	preposition			n65001001009	ἐν	ἐν	G1722	translation	
+JUD 1:1	20	Dieu	_	Dieu	proper_noun			n65001001010	θεῷ	θεός	G2316	translation	person:BD0001
+JUD 1:1	21	le	_	le	definite_article								
+JUD 1:1	22	Père	,_	père	noun			n65001001011	πατρὶ	πατήρ	G3962	translation	person:BD0001
+JUD 1:1	23	et	_	et	coordinating_conjunction			n65001001013	καὶ	καί	G2532	translation	
+JUD 1:1	24	gardés	_	garder	verb			n65001001016	τετηρημένοις	τηρέω	G5083	translation	
+JUD 1:1	25	pour	_	pour	preposition								
+JUD 1:1	26	Jésus	_	Jésus	proper_noun			n65001001014	Ἰησοῦ	Ἰησοῦς	G2424	translation	person:BD0002
+JUD 1:1	27	Christ	_:	christ	noun			n65001001015	Χριστῷ	Χριστός	G5547	translation	person:BD0002
+JUD 1:2	1	que	_	que	subordinating_conjunction								
+JUD 1:2	2	la	_	le	definite_article								
+JUD 1:2	3	miséricorde	,_	miséricorde	noun			n65001002001	ἔλεος	ἔλεος	G1656	translation	
+JUD 1:2	4	la	_	le	definite_article								
+JUD 1:2	5	paix	_	paix	noun			n65001002004	εἰρήνη	εἰρήνη	G1515	translation	
+JUD 1:2	6	et	_	et	coordinating_conjunction			n65001002005	καὶ	καί	G2532	translation	
+JUD 1:2	7	la	_	le	definite_article								
+JUD 1:2	8	charité	_	charité	noun			n65001002006	ἀγάπη	ἀγάπη	G26	translation	
+JUD 1:2	9	vous	_	vous	personal_pronoun			n65001002002	ὑμῖν	σύ	G4771	translation	group:G29?
+JUD 1:2	10	soient	_	être	auxiliary			n65001002007	πληθυνθείη	πληθύνω	G4129	auxiliary	
+JUD 1:2	11	multipliées	_!	multiplier	verb			n65001002007	πληθυνθείη	πληθύνω	G4129	translation	
+JUD 1:3	1	Bien-aimés	,_	bien-aimé	noun			n65001003001	Ἀγαπητοί	ἀγαπητός	G27	translation	group:G29?
+JUD 1:3	2	comme	_	comme	subordinating_conjunction								
+JUD 1:3	3	je	_	je	personal_pronoun			n65001003004	ποιούμενος	ποιέω	G4160	translation	person:BP1753
+JUD 1:3	4	désirais	_	désirer	verb			n65001003004	ποιούμενος	ποιέω	G4160	translation	
+JUD 1:3	5	vivement	_	vivement	adverb			n65001003003	σπουδὴν	σπουδή	G4710	translation	
+JUD 1:3	6	vous	_	vous	personal_pronoun			n65001003006	ὑμῖν	σύ	G4771	translation	group:G29?
+JUD 1:3	7	écrire	_	écrire	verb			n65001003005	γράφειν	γράφω	G1125	translation	
+JUD 1:3	8	au	_	au	contracted_article	8	au sujet de	n65001003007	περὶ	περί	G4012	translation	
+JUD 1:3	9	sujet	_	sujet	noun	8	au sujet de	n65001003007	περὶ	περί	G4012	translation	
+JUD 1:3	10	de	_	de	preposition	8	au sujet de	n65001003007	περὶ	περί	G4012	translation	
+JUD 1:3	11	notre	_	notre	possessive_determiner			n65001003010	ἡμῶν	ἐγώ	G1473	translation	
+JUD 1:3	12	salut	_	salut	noun			n65001003011	σωτηρίας	σωτηρία	G4991	translation	
+JUD 1:3	13	commun	,_	commun	adjective			n65001003009	κοινῆς	κοινός	G2839	translation	
+JUD 1:3	14	je	_	je	personal_pronoun			n65001003013	ἔσχον	ἔχω	G2192	subject	person:BP1753
+JUD 1:3	15	me	_	me	personal_pronoun								person:BP1753
+JUD 1:3	16	suis	_	être	auxiliary			n65001003013	ἔσχον	ἔχω	G2192	auxiliary	
+JUD 1:3	17	senti	_	sentir	verb			n65001003013	ἔσχον	ἔχω	G2192	translation	
+JUD 1:3	18	obligé	_	obligé	noun			n65001003012	ἀνάγκην	ἀνάγκη	G318	translation	
+JUD 1:3	19	de	_	de	preposition								
+JUD 1:3	20	le	_	le	personal_pronoun								
+JUD 1:3	21	faire	_	faire	verb			n65001003014	γράψαι	γράφω	G1125	translation	
+JUD 1:3	22	afin	_	afin	subordinating_conjunction								
+JUD 1:3	23	de	_	de	preposition								
+JUD 1:3	24	vous	_	vous	personal_pronoun			n65001003015	ὑμῖν	σύ	G4771	translation	group:G29?
+JUD 1:3	25	exhorter	_	exhorter	verb			n65001003016	παρακαλῶν	παρακαλέω	G3870	translation	
+JUD 1:3	26	à	_	à	preposition								
+JUD 1:3	27	combattre	_	combattre	verb			n65001003017	ἐπαγωνίζεσθαι	ἐπαγωνίζομαι	G1864	translation	
+JUD 1:3	28	pour	_	pour	preposition								
+JUD 1:3	29	la	_	le	definite_article								
+JUD 1:3	30	foi	_	foi	noun			n65001003023	πίστει	πίστις	G4102	translation	
+JUD 1:3	31	qui	_	qui	relative_pronoun			n65001003018	τῇ	ὁ	G3588	translation	
+JUD 1:3	32	a	_	avoir	auxiliary			n65001003020	παραδοθείσῃ	παραδίδωμι	G3860	auxiliary	
+JUD 1:3	33	été	_	être	auxiliary			n65001003020	παραδοθείσῃ	παραδίδωμι	G3860	auxiliary	
+JUD 1:3	34	transmise	_	transmettre	verb			n65001003020	παραδοθείσῃ	παραδίδωμι	G3860	translation	
+JUD 1:3	35	aux	_	au	contracted_article			n65001003021	τοῖς	ὁ	G3588	translation	
+JUD 1:3	36	saints	_	saint	noun			n65001003022	ἁγίοις	ἅγιος	G40	translation	group:G31
+JUD 1:3	37	une	_	un	indefinite_article	37	une fois pour toutes	n65001003019	ἅπαξ	ἅπαξ	G530	translation	
+JUD 1:3	38	fois	_	fois	noun	37	une fois pour toutes	n65001003019	ἅπαξ	ἅπαξ	G530	translation	
+JUD 1:3	39	pour	_	pour	preposition	37	une fois pour toutes	n65001003019	ἅπαξ	ἅπαξ	G530	translation	
+JUD 1:3	40	toutes	.	tout	indefinite_pronoun	37	une fois pour toutes	n65001003019	ἅπαξ	ἅπαξ	G530	translation	
+JUD 1:4	1	Car	_	car	coordinating_conjunction			n65001004002	γάρ	γάρ	G1063	translation	
+JUD 1:4	2	il	_	il	personal_pronoun								
+JUD 1:4	3	s	’	se	reflexive_pronoun								
+JUD 1:4	4	est	_	être	auxiliary			n65001004001	παρεισέδυσαν	παρεισδύω	G3921	auxiliary	
+JUD 1:4	5	glissé	_	glisser	verb			n65001004001	παρεισέδυσαν	παρεισδύω	G3921	translation	
+JUD 1:4	6	parmi	_	parmi	preposition								
+JUD 1:4	7	vous	_	vous	personal_pronoun								group:G29?
+JUD 1:4	8	certains	_	certain	indefinite_determiner			n65001004003	τινες	τις	G5100	translation	
+JUD 1:4	9	hommes	,_	homme	noun			n65001004004	ἄνθρωποι	ἄνθρωπος	G444	translation	
+JUD 1:4	10	dont	_	dont	relative_pronoun			n65001004010	τὸ	ὁ	G3588	translation	
+JUD 1:4	11	la	_	le	definite_article								
+JUD 1:4	12	condamnation	_	condamnation	noun			n65001004011	κρίμα	κρίμα	G2917	translation	
+JUD 1:4	13	est	_	être	auxiliary			n65001004007	προγεγραμμένοι	προγράφω	G4270	auxiliary	
+JUD 1:4	14	écrite	_	écrire	verb			n65001004007	προγεγραμμένοι	προγράφω	G4270	translation	
+JUD 1:4	15	depuis	_	depuis	preposition								
+JUD 1:4	16	longtemps	,_	longtemps	adverb			n65001004006	πάλαι	πάλαι	G3819	translation	
+JUD 1:4	17	des	_	des	contracted_article								
+JUD 1:4	18	impies	,_	impie	noun			n65001004012	ἀσεβεῖς	ἀσεβής	G765	translation	
+JUD 1:4	19	qui	_	qui	relative_pronoun			n65001004018	μετατιθέντες	μετατίθημι	G3346	relative	
+JUD 1:4	20	changent	_	changer	verb			n65001004018	μετατιθέντες	μετατίθημι	G3346	translation	
+JUD 1:4	21	la	_	le	definite_article			n65001004013	τὴν	ὁ	G3588	translation	
+JUD 1:4	22	grâce	_	grâce	noun			n65001004017	χάριτα	χάρις	G5485	translation	
+JUD 1:4	23	de	_	de	preposition								
+JUD 1:4	24	notre	_	notre	possessive_determiner			n65001004016	ἡμῶν	ἐγώ	G1473	translation	
+JUD 1:4	25	Dieu	_	Dieu	proper_noun			n65001004015	θεοῦ	θεός	G2316	translation	person:BD0001
+JUD 1:4	26	en	_	en	preposition			n65001004019	εἰς	εἰς	G1519	translation	
+JUD 1:4	27	dissolution	,_	dissolution	noun			n65001004020	ἀσέλγειαν	ἀσέλγεια	G766	translation	
+JUD 1:4	28	et	_	et	coordinating_conjunction			n65001004021	καὶ	καί	G2532	translation	
+JUD 1:4	29	qui	_	qui	relative_pronoun								
+JUD 1:4	30	renient	_	renier	verb			n65001004030	ἀρνούμενοι	ἀρνέομαι	G720	translation	
+JUD 1:4	31	notre	_	notre	possessive_determiner			n65001004027	ἡμῶν	ἐγώ	G1473	translation	
+JUD 1:4	32	seul	_	seul	adjective			n65001004023	μόνον	μόνος	G3441	translation	
+JUD 1:4	33	maître	_	maître	noun			n65001004024	δεσπότην	δεσπότης	G1203	translation	person:BD0002
+JUD 1:4	34	et	_	et	coordinating_conjunction			n65001004025	καὶ	καί	G2532	translation	
+JUD 1:4	35	Seigneur	_	seigneur	noun			n65001004026	κύριον	κύριος	G2962	translation	person:BD0002
+JUD 1:4	36	Jésus	-	Jésus	proper_noun			n65001004028	Ἰησοῦν	Ἰησοῦς	G2424	translation	person:BD0002
+JUD 1:4	37	Christ	.	christ	noun			n65001004029	Χριστὸν	Χριστός	G5547	translation	person:BD0002
+JUD 1:5	1	Je	_	je	personal_pronoun			n65001005004	βούλομαι	βούλομαι	G1014	subject	person:BP1753
+JUD 1:5	2	veux	_	vouloir	verb			n65001005004	βούλομαι	βούλομαι	G1014	translation	
+JUD 1:5	3	vous	_	vous	personal_pronoun			n65001005003	ὑμᾶς	σύ	G4771	translation	group:G29?
+JUD 1:5	4	rappeler	,_	rappeler	verb			n65001005001	Ὑπομνῆσαι	ὑπομιμνῄσκω	G5279	translation	
+JUD 1:5	5	à	_	à	preposition								
+JUD 1:5	6	vous	_	vous	personal_pronoun			n65001005006	ὑμᾶς	σύ	G4771	translation	group:G29?
+JUD 1:5	7	qui	_	qui	relative_pronoun			n65001005005	εἰδότας	ὁράω	G1492	relative	
+JUD 1:5	8	savez	_	savoir	verb			n65001005005	εἰδότας	ὁράω	G1492	translation	
+JUD 1:5	9	fort	_	fort	adverb	9	fort bien	n65001005007	ἅπαξ	ἅπαξ	G530	translation	
+JUD 1:5	10	bien	_	bien	adverb	9	fort bien	n65001005007	ἅπαξ	ἅπαξ	G530	translation	
+JUD 1:5	11	toutes	_	tout	indefinite_determiner			n65001005008	πάντα	πᾶς	G3956	translation	
+JUD 1:5	12	ces	_	ces	demonstrative_determiner								
+JUD 1:5	13	choses	,_	chose	noun			n65001005008	πάντα	πᾶς	G3956	translation	
+JUD 1:5	14	que	_	que	relative_pronoun			n65001005009	ὅτι	ὅτι	G3754	translation	
+JUD 1:5	15	le	_	le	definite_article								
+JUD 1:5	16	Seigneur	,_	seigneur	noun								
+JUD 1:5	17	après	_	après	preposition								
+JUD 1:5	18	avoir	_	avoir	auxiliary			n65001005015	σώσας	σῴζω	G4982	auxiliary	
+JUD 1:5	19	sauvé	_	sauver	verb			n65001005015	σώσας	σῴζω	G4982	translation	
+JUD 1:5	20	le	_	le	definite_article								
+JUD 1:5	21	peuple	_	peuple	noun			n65001005011	λαὸν	λαός	G2992	translation	
+JUD 1:5	22	et	_	et	coordinating_conjunction								
+JUD 1:5	23	l	’	le	personal_pronoun								
+JUD 1:5	24	avoir	_	avoir	auxiliary								
+JUD 1:5	25	tiré	_	tirer	verb								
+JUD 1:5	26	du	_	du	contracted_article			n65001005012	ἐκ	ἐκ	G1537	translation	
+JUD 1:5	27	pays	_	pays	noun			n65001005013	γῆς	γῆ	G1093	translation	
+JUD 1:5	28	d	’	de	preposition								
+JUD 1:5	29	Égypte	,_	Égypte	proper_noun			n65001005014	Αἰγύπτου	Αἴγυπτος	G125	translation	place:Egypt
+JUD 1:5	30	fit	_	faire	verb			n65001005021	ἀπώλεσεν	ἀπόλλυμι	G622	translation	
+JUD 1:5	31	ensuite	_	ensuite	adverb			n65001005017	δεύτερον	δεύτερος	G1208	translation	
+JUD 1:5	32	périr	_	périr	verb			n65001005021	ἀπώλεσεν	ἀπόλλυμι	G622	translation	
+JUD 1:5	33	les	_	le	definite_article			n65001005018	τοὺς	ὁ	G3588	translation	
+JUD 1:5	34	incrédules	_;	incrédule	noun			n65001005020	πιστεύσαντας	πιστεύω	G4100	translation	
+JUD 1:6	1	qu	’	que	subordinating_conjunction								
+JUD 1:6	2	il	_	il	personal_pronoun			n65001006022	τετήρηκεν	τηρέω	G5083	translation	
+JUD 1:6	3	a	_	avoir	auxiliary			n65001006022	τετήρηκεν	τηρέω	G5083	translation	
+JUD 1:6	4	réservé	_	réserver	verb			n65001006022	τετήρηκεν	τηρέω	G5083	translation	
+JUD 1:6	5	pour	_	pour	preposition			n65001006014	εἰς	εἰς	G1519	translation	
+JUD 1:6	6	le	_	le	definite_article								
+JUD 1:6	7	jugement	_	jugement	noun			n65001006015	κρίσιν	κρίσις	G2920	translation	
+JUD 1:6	8	du	_	du	contracted_article								
+JUD 1:6	9	grand	_	grand	adjective			n65001006016	μεγάλης	μέγας	G3173	translation	
+JUD 1:6	10	jour	,_	jour	noun			n65001006017	ἡμέρας	ἡμέρα	G2250	translation	object:O:6.5.5
+JUD 1:6	11	enchaînés	_	enchaîné	noun			n65001006018	δεσμοῖς	δεσμός	G1199	translation	
+JUD 1:6	12	éternellement	_	éternellement	adverb			n65001006019	ἀϊδίοις	ἀΐδιος	G126	translation	
+JUD 1:6	13	par	_	par	preposition			n65001006020	ὑπὸ	ὑπό	G5259	translation	
+JUD 1:6	14	les	_	le	definite_article								
+JUD 1:6	15	ténèbres	,_	ténèbre	noun			n65001006021	ζόφον	ζόφος	G2217	translation	
+JUD 1:6	16	les	_	le	definite_article								
+JUD 1:6	17	anges	_	ange	noun			n65001006001	ἀγγέλους	ἄγγελος	G32	translation	
+JUD 1:6	18	qui	_	qui	relative_pronoun			n65001006005	τηρήσαντας	τηρέω	G5083	relative	
+JUD 1:6	19	n	’	ne	negation			n65001006004	μὴ	μή	G3361	translation	
+JUD 1:6	20	ont	_	avoir	auxiliary			n65001006005	τηρήσαντας	τηρέω	G5083	auxiliary	
+JUD 1:6	21	pas	_	pas	negation			n65001006004	μὴ	μή	G3361	translation	
+JUD 1:6	22	gardé	_	garder	verb			n65001006005	τηρήσαντας	τηρέω	G5083	translation	
+JUD 1:6	23	leur	_	leur	possessive_determiner			n65001006007	ἑαυτῶν	ἑαυτοῦ	G1438	translation	
+JUD 1:6	24	dignité	,_	dignité	noun			n65001006008	ἀρχὴν	ἀρχή	G746	translation	
+JUD 1:6	25	mais	_	mais	coordinating_conjunction			n65001006009	ἀλλὰ	ἀλλά	G235	translation	
+JUD 1:6	26	qui	_	qui	relative_pronoun								
+JUD 1:6	27	ont	_	avoir	auxiliary			n65001006010	ἀπολιπόντας	ἀπολείπω	G620	auxiliary	
+JUD 1:6	28	abandonné	_	abandonner	verb			n65001006010	ἀπολιπόντας	ἀπολείπω	G620	translation	
+JUD 1:6	29	leur	_	leur	possessive_determiner								
+JUD 1:6	30	propre	_	propre	adjective			n65001006012	ἴδιον	ἴδιος	G2398	translation	
+JUD 1:6	31	demeure	_;	demeure	noun			n65001006013	οἰκητήριον	οἰκητήριον	G3613	translation	
+JUD 1:7	1	que	_	que	subordinating_conjunction			n65001007001	ὡς	ὡς	G5613	translation	
+JUD 1:7	2	Sodome	_	Sodome	proper_noun			n65001007002	Σόδομα	Σόδομα	G4670	translation	place:Sodom
+JUD 1:7	3	et	_	et	coordinating_conjunction			n65001007003	καὶ	καί	G2532	translation	
+JUD 1:7	4	Gomorrhe	_	Gomorrhe	proper_noun			n65001007004	Γόμορρα	Γόμορρα	G1116	translation	place:Gomorrah
+JUD 1:7	5	et	_	et	coordinating_conjunction			n65001007005	καὶ	καί	G2532	translation	
+JUD 1:7	6	les	_	le	definite_article			n65001007006	αἱ	ὁ	G3588	translation	
+JUD 1:7	7	villes	_	ville	noun			n65001007009	πόλεις	πόλις	G4172	translation	
+JUD 1:7	8	voisines	,_	voisin	adjective			n65001007007	περὶ	περί	G4012	translation	
+JUD 1:7	9	qui	_	qui	relative_pronoun								
+JUD 1:7	10	se	_	se	reflexive_pronoun			n65001007014	ἐκπορνεύσασαι	ἐκπορνεύω	G1608	translation	
+JUD 1:7	11	livrèrent	_	livrer	verb			n65001007014	ἐκπορνεύσασαι	ἐκπορνεύω	G1608	translation	
+JUD 1:7	12	comme	_	comme	subordinating_conjunction			n65001007011	ὅμοιον	ὅμοιος	G3664	translation	
+JUD 1:7	13	eux	_	eux	personal_pronoun			n65001007013	τούτοις	οὗτος	G3778	translation	
+JUD 1:7	14	à	_	à	preposition			n65001007014	ἐκπορνεύσασαι	ἐκπορνεύω	G1608	translation	
+JUD 1:7	15	l’		le	definite_article			n65001007014	ἐκπορνεύσασαι	ἐκπορνεύω	G1608	translation	
+JUD 1:7	16	impudicité	_	impudicité	noun			n65001007014	ἐκπορνεύσασαι	ἐκπορνεύω	G1608	translation	
+JUD 1:7	17	et	_	et	coordinating_conjunction			n65001007015	καὶ	καί	G2532	translation	
+JUD 1:7	18	à	_	à	preposition			n65001007017	ὀπίσω	ὀπίσω	G3694	translation	
+JUD 1:7	19	des	_	des	indefinite_article								
+JUD 1:7	20	vices	_	vice	noun								
+JUD 1:7	21	contre	_	contre	preposition			n65001007019	ἑτέρας	ἕτερος	G2087	translation	
+JUD 1:7	22	nature	,_	nature	noun			n65001007018	σαρκὸς	σάρξ	G4561	translation	
+JUD 1:7	23	sont	_	être	auxiliary			n65001007020	πρόκεινται	πρόκειμαι	G4295	auxiliary	
+JUD 1:7	24	données	_	donner	verb			n65001007020	πρόκεινται	πρόκειμαι	G4295	translation	
+JUD 1:7	25	en	_	en	preposition								
+JUD 1:7	26	exemple	,_	exemple	noun			n65001007021	δεῖγμα	δεῖγμα	G1164	translation	
+JUD 1:7	27	subissant	_	subir	verb			n65001007025	ὑπέχουσαι	ὑπέχω	G5254	translation	
+JUD 1:7	28	la	_	le	definite_article								
+JUD 1:7	29	peine	_	peine	noun			n65001007024	δίκην	δίκη	G1349	translation	
+JUD 1:7	30	d	’	de	preposition								
+JUD 1:7	31	un	_	un	indefinite_article								
+JUD 1:7	32	feu	_	feu	noun			n65001007022	πυρὸς	πῦρ	G4442	translation	object:O:9.2.5
+JUD 1:7	33	éternel	.	éternel	adjective			n65001007023	αἰωνίου	αἰώνιος	G166	translation	
+JUD 1:8	1	Malgré	_	malgré	preposition								
+JUD 1:8	2	cela	,_	cela	demonstrative_pronoun			n65001008002	μέντοι	μέντοι	G3305	translation	
+JUD 1:8	3	ces	_	ces	demonstrative_determiner			n65001008004	οὗτοι	οὗτος	G3778	translation	
+JUD 1:8	4	hommes	_	homme	noun								
+JUD 1:8	5	aussi	,_	aussi	adverb			n65001008003	καὶ	καί	G2532	translation	
+JUD 1:8	6	entraînés	_	entraîner	verb			n65001008005	ἐνυπνιαζόμενοι	ἐνυπνιάζομαι	G1797	translation	
+JUD 1:8	7	par	_	par	preposition								
+JUD 1:8	8	leurs	_	leur	possessive_determiner								
+JUD 1:8	9	rêveries	,_	rêverie	noun			n65001008005	ἐνυπνιαζόμενοι	ἐνυπνιάζομαι	G1797	translation	
+JUD 1:8	10	souillent	_	souiller	verb			n65001008008	μιαίνουσιν	μιαίνω	G3392	translation	
+JUD 1:8	11	pareillement	_	pareillement	adverb			n65001008001	Ὁμοίως	ὁμοίως	G3668	translation	
+JUD 1:8	12	leur	_	leur	possessive_determiner								
+JUD 1:8	13	chair	,_	chair	noun			n65001008006	σάρκα	σάρξ	G4561	translation	
+JUD 1:8	14	méprisent	_	mépriser	verb			n65001008011	ἀθετοῦσιν	ἀθετέω	G114	translation	
+JUD 1:8	15	l	’	le	definite_article								
+JUD 1:8	16	autorité	_	autorité	noun			n65001008009	κυριότητα	κυριότης	G2963	translation	
+JUD 1:8	17	et	_	et	coordinating_conjunction								
+JUD 1:8	18	injurient	_	injurier	verb			n65001008014	βλασφημοῦσιν	βλασφημέω	G987	translation	
+JUD 1:8	19	les	_	le	definite_article								
+JUD 1:8	20	gloires	.	gloire	noun			n65001008012	δόξας	δόξα	G1391	translation	
+JUD 1:9	1	Or	,_	or	coordinating_conjunction			n65001009002	δὲ	δέ	G1161	translation	
+JUD 1:9	2	l	’	le	definite_article			n65001009004	ὁ	ὁ	G3588	translation	
+JUD 1:9	3	archange	_	archange	noun			n65001009005	ἀρχάγγελος	ἀρχάγγελος	G743	translation	person:BP2065
+JUD 1:9	4	Michel	,_	Michel	proper_noun			n65001009003	Μιχαὴλ	Μιχαήλ	G3413	translation	person:BP2065
+JUD 1:9	5	lorsqu’		lorsque	subordinating_conjunction			n65001009006	ὅτε	ὅτε	G3753	translation	
+JUD 1:9	6	il	_	il	personal_pronoun			n65001009009	διακρινόμενος	διακρίνω	G1252	subject	person:BP2065
+JUD 1:9	7	contestait	_	contester	verb			n65001009009	διακρινόμενος	διακρίνω	G1252	translation	
+JUD 1:9	8	avec	_	avec	preposition								
+JUD 1:9	9	le	_	le	definite_article			n65001009007	τῷ	ὁ	G3588	translation	
+JUD 1:9	10	diable	_	diable	noun			n65001009008	διαβόλῳ	διάβολος	G1228	translation	person:BP2471
+JUD 1:9	11	et	_	et	coordinating_conjunction								
+JUD 1:9	12	lui	_	lui	personal_pronoun								person:BP2471
+JUD 1:9	13	disputait	_	disputer	verb			n65001009010	διελέγετο	διαλέγομαι	G1256	translation	
+JUD 1:9	14	le	_	le	definite_article			n65001009012	τοῦ	ὁ	G3588	translation	
+JUD 1:9	15	corps	_	corps	noun			n65001009014	σώματος	σῶμα	G4983	translation	
+JUD 1:9	16	de	_	de	preposition								
+JUD 1:9	17	Moïse	,_	Moïse	proper_noun			n65001009013	Μωϋσέως	Μωϋσῆς	G3475	translation	person:BP2105
+JUD 1:9	18	n	’	ne	negation			n65001009015	οὐκ	οὐ	G3756	translation	
+JUD 1:9	19	osa	_	oser	verb			n65001009016	ἐτόλμησεν	τολμάω	G5111	translation	
+JUD 1:9	20	pas	_	pas	negation			n65001009015	οὐκ	οὐ	G3756	translation	
+JUD 1:9	21	porter	_	porter	verb			n65001009018	ἐπενεγκεῖν	ἐπιφέρω	G2018	translation	
+JUD 1:9	22	contre	_	contre	preposition								
+JUD 1:9	23	lui	_	lui	personal_pronoun								person:BP2471
+JUD 1:9	24	un	_	un	indefinite_article								
+JUD 1:9	25	jugement	_	jugement	noun			n65001009017	κρίσιν	κρίσις	G2920	translation	
+JUD 1:9	26	injurieux	,_	injurieux	adjective			n65001009019	βλασφημίας	βλασφημία	G988	translation	
+JUD 1:9	27	mais	_	mais	coordinating_conjunction			n65001009020	ἀλλὰ	ἀλλά	G235	translation	
+JUD 1:9	28	il	_	il	personal_pronoun			n65001009021	εἶπεν	λέγω	G3004	subject	person:BP2065
+JUD 1:9	29	dit	_:_	dire	verb			n65001009021	εἶπεν	λέγω	G3004	translation	
+JUD 1:9	30	Que	_	que	subordinating_conjunction								
+JUD 1:9	31	le	_	le	definite_article								
+JUD 1:9	32	Seigneur	_	seigneur	noun			n65001009024	κύριος	κύριος	G2962	translation	person:BD0001
+JUD 1:9	33	te	_	te	personal_pronoun			n65001009023	σοι	σύ	G4771	translation	person:BP2471
+JUD 1:9	34	réprime	_!	réprimer	verb			n65001009022	Ἐπιτιμήσαι	ἐπιτιμάω	G2008	translation	
+JUD 1:10	1	Eux	,_	eux	personal_pronoun			n65001010001	οὗτοι	οὗτος	G3778	translation	
+JUD 1:10	2	au	_	au	contracted_article			n65001010002	δὲ	δέ	G1161	translation	
+JUD 1:10	3	contraire	,_	contraire	noun			n65001010002	δὲ	δέ	G1161	translation	
+JUD 1:10	4	ils	_	ils	personal_pronoun								
+JUD 1:10	5	parlent	_	parler	verb	5	parler d’une manière injurieuse	n65001010007	βλασφημοῦσιν	βλασφημέω	G987	translation	
+JUD 1:10	6	d	’	de	preposition	5	parler d’une manière injurieuse	n65001010007	βλασφημοῦσιν	βλασφημέω	G987	translation	
+JUD 1:10	7	une	_	un	indefinite_article	5	parler d’une manière injurieuse	n65001010007	βλασφημοῦσιν	βλασφημέω	G987	translation	
+JUD 1:10	8	manière	_	manière	noun	5	parler d’une manière injurieuse	n65001010007	βλασφημοῦσιν	βλασφημέω	G987	translation	
+JUD 1:10	9	injurieuse	_	injurieux	adjective	5	parler d’une manière injurieuse	n65001010007	βλασφημοῦσιν	βλασφημέω	G987	translation	
+JUD 1:10	10	de	_	de	preposition								
+JUD 1:10	11	ce	_	ce	demonstrative_pronoun			n65001010003	ὅσα	ὅσος	G3745	translation	
+JUD 1:10	12	qu’		que	relative_pronoun			n65001010003	ὅσα	ὅσος	G3745	translation	
+JUD 1:10	13	ils	_	ils	personal_pronoun			n65001010006	οἴδασιν	οἶδα	G1492	subject	
+JUD 1:10	14	ignorent	,_	ignorer	verb			n65001010006	οἴδασιν	οἶδα	G1492	translation	
+JUD 1:10	15	et	_	et	coordinating_conjunction			n65001010009	δὲ	δέ	G1161	translation	
+JUD 1:10	16	ils	_	ils	personal_pronoun			n65001010018	φθείρονται	φθείρω	G5351	subject	
+JUD 1:10	17	se	_	se	reflexive_pronoun								
+JUD 1:10	18	corrompent	_	corrompre	verb			n65001010018	φθείρονται	φθείρω	G5351	translation	
+JUD 1:10	19	dans	_	dans	preposition			n65001010016	ἐν	ἐν	G1722	translation	
+JUD 1:10	20	ce	_	ce	demonstrative_pronoun			n65001010008	ὅσα	ὅσος	G3745	translation	
+JUD 1:10	21	qu’		que	relative_pronoun			n65001010008	ὅσα	ὅσος	G3745	translation	
+JUD 1:10	22	ils	_	ils	personal_pronoun			n65001010015	ἐπίστανται	ἐπίσταμαι	G1987	subject	
+JUD 1:10	23	savent	_	savoir	verb			n65001010015	ἐπίστανται	ἐπίσταμαι	G1987	translation	
+JUD 1:10	24	naturellement	_	naturellement	adverb			n65001010010	φυσικῶς	φυσικῶς	G5447	translation	
+JUD 1:10	25	comme	_	comme	subordinating_conjunction			n65001010011	ὡς	ὡς	G5613	translation	
+JUD 1:10	26	les	_	le	definite_article			n65001010012	τὰ	ὁ	G3588	translation	
+JUD 1:10	27	brutes	.	brute	noun			n65001010014	ζῷα	ζῷον	G2226	translation	animal:H:1.1
+JUD 1:11	1	Malheur	_	malheur	noun			n65001011001	οὐαὶ	οὐαί	G3759	translation	
+JUD 1:11	2	à	_	à	preposition								
+JUD 1:11	3	eux	_!_	eux	personal_pronoun			n65001011002	αὐτοῖς	αὐτός	G846	translation	
+JUD 1:11	4	car	_	car	coordinating_conjunction			n65001011003	ὅτι	ὅτι	G3754	translation	
+JUD 1:11	5	ils	_	ils	personal_pronoun			n65001011008	ἐπορεύθησαν	πορεύομαι	G4198	subject	
+JUD 1:11	6	ont	_	avoir	auxiliary			n65001011008	ἐπορεύθησαν	πορεύομαι	G4198	auxiliary	
+JUD 1:11	7	suivi	_	suivre	verb			n65001011008	ἐπορεύθησαν	πορεύομαι	G4198	translation	
+JUD 1:11	8	la	_	le	definite_article			n65001011004	τῇ	ὁ	G3588	translation	
+JUD 1:11	9	voie	_	voie	noun			n65001011005	ὁδῷ	ὁδός	G3598	translation	
+JUD 1:11	10	de	_	de	preposition			n65001011006	τοῦ	ὁ	G3588	translation	
+JUD 1:11	11	Caïn	,_	Caïn	proper_noun			n65001011007	Κάϊν	Κάϊν	G2535	translation	person:BP0533
+JUD 1:11	12	ils	_	ils	personal_pronoun			n65001011015	ἐξεχύθησαν	ἐκχέω	G1632	subject	
+JUD 1:11	13	se	_	se	reflexive_pronoun								
+JUD 1:11	14	sont	_	être	auxiliary			n65001011015	ἐξεχύθησαν	ἐκχέω	G1632	auxiliary	
+JUD 1:11	15	jetés	_	jeter	verb			n65001011015	ἐξεχύθησαν	ἐκχέω	G1632	translation	
+JUD 1:11	16	pour	_	pour	preposition								
+JUD 1:11	17	un	_	un	indefinite_article								
+JUD 1:11	18	salaire	_	salaire	noun			n65001011014	μισθοῦ	μισθός	G3408	translation	
+JUD 1:11	19	dans	_	dans	preposition								
+JUD 1:11	20	l’		le	definite_article			n65001011010	τῇ	ὁ	G3588	translation	
+JUD 1:11	21	égarement	_	égarement	noun			n65001011011	πλάνῃ	πλάνη	G4106	translation	
+JUD 1:11	22	de	_	de	preposition			n65001011012	τοῦ	ὁ	G3588	translation	
+JUD 1:11	23	Balaam	,_	Balaam	proper_noun			n65001011013	Βαλαὰμ	Βαλαάμ	G903	translation	person:BP0593
+JUD 1:11	24	ils	_	ils	personal_pronoun			n65001011021	ἀπώλοντο	ἀπόλλυμι	G622	subject	
+JUD 1:11	25	se	_	se	reflexive_pronoun								
+JUD 1:11	26	sont	_	être	auxiliary			n65001011021	ἀπώλοντο	ἀπόλλυμι	G622	auxiliary	
+JUD 1:11	27	perdus	_	perdre	verb			n65001011021	ἀπώλοντο	ἀπόλλυμι	G622	translation	
+JUD 1:11	28	par	_	par	preposition								
+JUD 1:11	29	la	_	le	definite_article			n65001011017	τῇ	ὁ	G3588	translation	
+JUD 1:11	30	révolte	_	révolte	noun			n65001011018	ἀντιλογίᾳ	ἀντιλογία	G485	translation	
+JUD 1:11	31	de	_	de	preposition			n65001011019	τοῦ	ὁ	G3588	translation	
+JUD 1:11	32	Coré	.	coré	noun			n65001011020	Κόρε	Κόρε	G2879	translation	person:BP1792
+JUD 1:12	1	Ce	_	ce	demonstrative_pronoun			n65001012001	οὗτοί	οὗτος	G3778	translation	
+JUD 1:12	2	sont	_	être	verb			n65001012002	εἰσιν	εἰμί	G1510	translation	
+JUD 1:12	3	des	_	des	indefinite_article								
+JUD 1:12	4	écueils	_	écueil	noun			n65001012008	σπιλάδες	σπιλάς	G4694	translation	
+JUD 1:12	5	dans	_	dans	preposition			n65001012004	ἐν	ἐν	G1722	translation	
+JUD 1:12	6	vos	_	votre	possessive_determiner			n65001012007	ὑμῶν	σύ	G4771	translation	group:G29?
+JUD 1:12	7	agapes	,_	agape	noun			n65001012006	ἀγάπαις	ἀγάπη	G26	translation	
+JUD 1:12	8	faisant	_	faire	verb			n65001012009	συνευωχούμενοι	συνευωχέομαι	G4910	translation	
+JUD 1:12	9	impudemment	_	impudemment	adverb			n65001012010	ἀφόβως	ἀφόβως	G870	translation	
+JUD 1:12	10	bonne	_	bon	adjective			n65001012009	συνευωχούμενοι	συνευωχέομαι	G4910	translation	
+JUD 1:12	11	chère	,_	chère	noun			n65001012009	συνευωχούμενοι	συνευωχέομαι	G4910	translation	
+JUD 1:12	12	se	_	se	reflexive_pronoun								
+JUD 1:12	13	repaissant	_	repaître	verb			n65001012012	ποιμαίνοντες	ποιμαίνω	G4165	translation	
+JUD 1:12	14	eux-mêmes	._	eux-mêmes	personal_pronoun			n65001012011	ἑαυτοὺς	ἑαυτοῦ	G1438	translation	
+JUD 1:12	15	Ce	_	ce	demonstrative_pronoun								
+JUD 1:12	16	sont	_	être	verb								
+JUD 1:12	17	des	_	des	indefinite_article								
+JUD 1:12	18	nuées	_	nuée	noun			n65001012013	νεφέλαι	νεφέλη	G3507	translation	
+JUD 1:12	19	sans	_	sans	preposition	19	sans eau	n65001012014	ἄνυδροι	ἄνυδρος	G504	translation	
+JUD 1:12	20	eau	,_	eau	noun	19	sans eau	n65001012014	ἄνυδροι	ἄνυδρος	G504	translation	
+JUD 1:12	21	poussées	_	pousser	verb			n65001012017	παραφερόμεναι	παραφέρω	G3911	translation	
+JUD 1:12	22	par	_	par	preposition			n65001012015	ὑπὸ	ὑπό	G5259	translation	
+JUD 1:12	23	les	_	le	definite_article								
+JUD 1:12	24	vents	_;_	vent	noun			n65001012016	ἀνέμων	ἄνεμος	G417	translation	
+JUD 1:12	25	des	_	des	contracted_article								
+JUD 1:12	26	arbres	_	arbre	noun			n65001012018	δένδρα	δένδρον	G1186	translation	
+JUD 1:12	27	d	’	de	preposition								
+JUD 1:12	28	automne	_	automne	noun			n65001012019	φθινοπωρινὰ	φθινοπωρινός	G5352	translation	
+JUD 1:12	29	sans	_	sans	preposition	29	sans fruit	n65001012020	ἄκαρπα	ἄκαρπος	G175	translation	
+JUD 1:12	30	fruits	,_	fruit	noun	29	sans fruit	n65001012020	ἄκαρπα	ἄκαρπος	G175	translation	
+JUD 1:12	31	deux	_	deux	numeral	31	deux fois	n65001012021	δὶς	δίς	G1364	translation	
+JUD 1:12	32	fois	_	fois	noun	31	deux fois	n65001012021	δὶς	δίς	G1364	translation	
+JUD 1:12	33	morts	,_	mort	noun			n65001012022	ἀποθανόντα	ἀποθνῄσκω	G599	translation	
+JUD 1:12	34	déracinés	_;	déraciner	verb			n65001012023	ἐκριζωθέντα	ἐκριζόω	G1610	translation	
+JUD 1:13	1	des	_	des	indefinite_article								
+JUD 1:13	2	vagues	_	vague	noun			n65001013001	κύματα	κῦμα	G2949	translation	
+JUD 1:13	3	furieuses	_	furieux	adjective			n65001013002	ἄγρια	ἄγριος	G66	translation	
+JUD 1:13	4	de	_	de	preposition								
+JUD 1:13	5	la	_	le	definite_article								
+JUD 1:13	6	mer	,_	mer	noun			n65001013003	θαλάσσης	θάλασσα	G2281	translation	
+JUD 1:13	7	rejetant	_	rejeter	verb	7	rejeter l’écume	n65001013004	ἐπαφρίζοντα	ἐπαφρίζω	G1890	translation	
+JUD 1:13	8	l	’	le	definite_article	7	rejeter l’écume	n65001013004	ἐπαφρίζοντα	ἐπαφρίζω	G1890	translation	
+JUD 1:13	9	écume	_	écume	noun	7	rejeter l’écume	n65001013004	ἐπαφρίζοντα	ἐπαφρίζω	G1890	translation	
+JUD 1:13	10	de	_	de	preposition								
+JUD 1:13	11	leurs	_	leur	possessive_determiner			n65001013006	ἑαυτῶν	ἑαυτοῦ	G1438	translation	
+JUD 1:13	12	impuretés	_;_	impureté	noun			n65001013007	αἰσχύνας	αἰσχύνη	G152	translation	
+JUD 1:13	13	des	_	des	contracted_article								
+JUD 1:13	14	astres	_	astre	noun			n65001013008	ἀστέρες	ἀστήρ	G792	translation	
+JUD 1:13	15	errants	,_	errant	adjective			n65001013009	πλανῆται	πλανήτης	G4107	translation	
+JUD 1:13	16	auxquels	_	auxquels	relative_pronoun			n65001013010	οἷς	ὅς	G3739	translation	
+JUD 1:13	17	l	’	le	definite_article			n65001013011	ὁ	ὁ	G3588	translation	
+JUD 1:13	18	obscurité	_	obscurité	noun			n65001013012	ζόφος	ζόφος	G2217	translation	
+JUD 1:13	19	des	_	des	contracted_article								
+JUD 1:13	20	ténèbres	_	ténèbre	noun			n65001013014	σκότους	σκότος	G4655	translation	
+JUD 1:13	21	est	_	être	auxiliary			n65001013017	τετήρηται	τηρέω	G5083	auxiliary	
+JUD 1:13	22	réservée	_	réserver	verb			n65001013017	τετήρηται	τηρέω	G5083	translation	
+JUD 1:13	23	pour	_	pour	preposition			n65001013015	εἰς	εἰς	G1519	translation	
+JUD 1:13	24	l	’	le	definite_article								
+JUD 1:13	25	éternité	.	éternité	noun			n65001013016	αἰῶνα	αἰών	G165	translation	
+JUD 1:14	1	C	’	ce	demonstrative_pronoun								
+JUD 1:14	2	est	_	être	verb								
+JUD 1:14	3	aussi	_	aussi	adverb			n65001014003	καὶ	καί	G2532	translation	
+JUD 1:14	4	pour	_	pour	preposition								
+JUD 1:14	5	eux	_	eux	personal_pronoun			n65001014004	τούτοις	οὗτος	G3778	translation	
+JUD 1:14	6	qu	’	que	subordinating_conjunction								
+JUD 1:14	7	Énoch	,_	Énoch	proper_noun			n65001014008	Ἑνὼχ	Ἑνώχ	G1802	translation	person:BP1191
+JUD 1:14	8	le	_	le	definite_article								
+JUD 1:14	9	septième	_	septième	noun			n65001014005	ἕβδομος	ἕβδομος	G1442	translation	
+JUD 1:14	10	depuis	_	depuis	preposition			n65001014006	ἀπὸ	ἀπό	G575	translation	
+JUD 1:14	11	Adam	,_	Adam	proper_noun			n65001014007	Ἀδὰμ	Ἀδάμ	G76	translation	person:BP0078
+JUD 1:14	12	a	_	avoir	auxiliary			n65001014001	Προεφήτευσεν	προφητεύω	G4395	auxiliary	
+JUD 1:14	13	prophétisé	_	prophétiser	verb			n65001014001	Προεφήτευσεν	προφητεύω	G4395	translation	
+JUD 1:14	14	en	_	en	preposition								
+JUD 1:14	15	ces	_	ces	demonstrative_determiner								
+JUD 1:14	16	termes	_:_	terme	noun			n65001014009	λέγων	λέγω	G3004	translation	
+JUD 1:14	17	Voici	,_	voici	presentative			n65001014010	Ἰδοὺ	ἰδού	G2400	translation	
+JUD 1:14	18	le	_	le	definite_article								
+JUD 1:14	19	Seigneur	_	seigneur	noun			n65001014012	κύριος	κύριος	G2962	translation	person:BD0001?
+JUD 1:14	20	est	_	être	auxiliary			n65001014011	ἦλθεν	ἔρχομαι	G2064	auxiliary	
+JUD 1:14	21	venu	_	venir	verb			n65001014011	ἦλθεν	ἔρχομαι	G2064	translation	
+JUD 1:14	22	avec	_	avec	preposition			n65001014013	ἐν	ἐν	G1722	translation	
+JUD 1:14	23	ses	_	son	possessive_determiner			n65001014016	αὐτοῦ	αὐτός	G846	translation	person:BD0001?
+JUD 1:14	24	saintes	_	saint	adjective			n65001014014	ἁγίαις	ἅγιος	G40	translation	
+JUD 1:14	25	myriades	,	myriade	noun			n65001014015	μυριάσιν	μυριάς	G3461	translation	
+JUD 1:15	1	pour	_	pour	preposition								
+JUD 1:15	2	exercer	_	exercer	verb			n65001015001	ποιῆσαι	ποιέω	G4160	translation	
+JUD 1:15	3	un	_	un	indefinite_article								
+JUD 1:15	4	jugement	_	jugement	noun			n65001015002	κρίσιν	κρίσις	G2920	translation	
+JUD 1:15	5	contre	_	contre	preposition			n65001015003	κατὰ	κατά	G2596	translation	
+JUD 1:15	6	tous	,_	tout	indefinite_pronoun			n65001015004	πάντων	πᾶς	G3956	translation	
+JUD 1:15	7	et	_	et	coordinating_conjunction			n65001015005	καὶ	καί	G2532	translation	
+JUD 1:15	8	pour	_	pour	preposition								
+JUD 1:15	9	faire	_	faire	verb	9	faire rendre compte	n65001015006	ἐλέγξαι	ἐλέγχω	G1651	translation	
+JUD 1:15	10	rendre	_	rendre	verb	9	faire rendre compte	n65001015006	ἐλέγξαι	ἐλέγχω	G1651	translation	
+JUD 1:15	11	compte	_	compte	noun	9	faire rendre compte	n65001015006	ἐλέγξαι	ἐλέγχω	G1651	translation	
+JUD 1:15	12	à	_	à	preposition								
+JUD 1:15	13	tous	_	tout	indefinite_determiner			n65001015007	πάντας	πᾶς	G3956	translation	
+JUD 1:15	14	les	_	le	definite_article			n65001015008	τοὺς	ὁ	G3588	translation	
+JUD 1:15	15	impies	_	impie	noun			n65001015009	ἀσεβεῖς	ἀσεβής	G765	translation	
+JUD 1:15	16	parmi	_	parmi	preposition								
+JUD 1:15	17	eux	_	eux	personal_pronoun								
+JUD 1:15	18	de	_	de	preposition			n65001015010	περὶ	περί	G4012	translation	
+JUD 1:15	19	tous	_	tout	indefinite_determiner			n65001015011	πάντων	πᾶς	G3956	translation	
+JUD 1:15	20	les	_	le	definite_article			n65001015012	τῶν	ὁ	G3588	translation	
+JUD 1:15	21	actes	_	acte	noun			n65001015013	ἔργων	ἔργον	G2041	translation	
+JUD 1:15	22	d	’	de	preposition								
+JUD 1:15	23	impiété	_	impiété	noun			n65001015014	ἀσεβείας	ἀσέβεια	G763	translation	
+JUD 1:15	24	qu’		que	relative_pronoun			n65001015016	ὧν	ὅς	G3739	translation	
+JUD 1:15	25	ils	_	ils	personal_pronoun			n65001015017	ἠσέβησαν	ἀσεβέω	G764	subject	
+JUD 1:15	26	ont	_	avoir	auxiliary			n65001015017	ἠσέβησαν	ἀσεβέω	G764	auxiliary	
+JUD 1:15	27	commis	_	commettre	verb			n65001015017	ἠσέβησαν	ἀσεβέω	G764	translation	
+JUD 1:15	28	et	_	et	coordinating_conjunction			n65001015018	καὶ	καί	G2532	translation	
+JUD 1:15	29	de	_	de	preposition			n65001015019	περὶ	περί	G4012	translation	
+JUD 1:15	30	toutes	_	tout	indefinite_determiner			n65001015020	πάντων	πᾶς	G3956	translation	
+JUD 1:15	31	les	_	le	definite_article			n65001015021	τῶν	ὁ	G3588	translation	
+JUD 1:15	32	paroles	_	parole	noun			n65001015022	σκληρῶν	σκληρός	G4642	translation	
+JUD 1:15	33	injurieuses	_	injurieux	adjective			n65001015022	σκληρῶν	σκληρός	G4642	translation	
+JUD 1:15	34	qu’		que	relative_pronoun			n65001015023	ὧν	ὅς	G3739	translation	
+JUD 1:15	35	ont	_	avoir	auxiliary			n65001015024	ἐλάλησαν	λαλέω	G2980	auxiliary	
+JUD 1:15	36	proférées	_	proférer	verb			n65001015024	ἐλάλησαν	λαλέω	G2980	translation	
+JUD 1:15	37	contre	_	contre	preposition			n65001015025	κατ’	κατά	G2596	translation	
+JUD 1:15	38	lui	_	lui	personal_pronoun			n65001015026	αὐτοῦ	αὐτός	G846	translation	person:BD0001?
+JUD 1:15	39	des	_	des	contracted_article								
+JUD 1:15	40	pécheurs	_	pécheur	noun			n65001015027	ἁμαρτωλοὶ	ἁμαρτωλός	G268	translation	
+JUD 1:15	41	impies	.	impie	adjective			n65001015028	ἀσεβεῖς	ἀσεβής	G765	translation	
+JUD 1:16	1	Ce	_	ce	demonstrative_pronoun			n65001016001	οὗτοί	οὗτος	G3778	translation	
+JUD 1:16	2	sont	_	être	verb			n65001016002	εἰσιν	εἰμί	G1510	translation	
+JUD 1:16	3	des	_	des	indefinite_article								
+JUD 1:16	4	gens	_	gens	noun			n65001016003	γογγυσταί	γογγυστής	G1113	translation	
+JUD 1:16	5	qui	_	qui	relative_pronoun								
+JUD 1:16	6	murmurent	,_	murmurer	verb			n65001016003	γογγυσταί	γογγυστής	G1113	translation	
+JUD 1:16	7	qui	_	qui	relative_pronoun								
+JUD 1:16	8	se	_	se	reflexive_pronoun	8	se plaindre de son sort	n65001016004	μεμψίμοιροι	μεμψίμοιρος	G3202	translation	
+JUD 1:16	9	plaignent	_	plaindre	verb	8	se plaindre de son sort	n65001016004	μεμψίμοιροι	μεμψίμοιρος	G3202	translation	
+JUD 1:16	10	de	_	de	preposition	8	se plaindre de son sort	n65001016004	μεμψίμοιροι	μεμψίμοιρος	G3202	translation	
+JUD 1:16	11	leur	_	leur	possessive_determiner	8	se plaindre de son sort	n65001016004	μεμψίμοιροι	μεμψίμοιρος	G3202	translation	
+JUD 1:16	12	sort	,_	sortir	verb	8	se plaindre de son sort	n65001016004	μεμψίμοιροι	μεμψίμοιρος	G3202	translation	
+JUD 1:16	13	qui	_	qui	relative_pronoun								
+JUD 1:16	14	marchent	_	marcher	verb			n65001016009	πορευόμενοι	πορεύομαι	G4198	translation	
+JUD 1:16	15	selon	_	selon	preposition			n65001016005	κατὰ	κατά	G2596	translation	
+JUD 1:16	16	leurs	_	leur	possessive_determiner			n65001016008	αὐτῶν	αὐτός	G846	translation	
+JUD 1:16	17	convoitises	,_	convoitise	noun			n65001016007	ἐπιθυμίας	ἐπιθυμία	G1939	translation	
+JUD 1:16	18	qui	_	qui	relative_pronoun								
+JUD 1:16	19	ont	_	avoir	verb			n65001016014	λαλεῖ	λαλέω	G2980	translation	
+JUD 1:16	20	à	_	à	preposition								
+JUD 1:16	21	la	_	le	definite_article			n65001016011	τὸ	ὁ	G3588	translation	
+JUD 1:16	22	bouche	_	bouche	noun			n65001016012	στόμα	στόμα	G4750	translation	
+JUD 1:16	23	des	_	des	contracted_article								
+JUD 1:16	24	paroles	_	parole	noun			n65001016015	ὑπέρογκα	ὑπέρογκος	G5246	translation	
+JUD 1:16	25	hautaines	,_	hautain	adjective			n65001016015	ὑπέρογκα	ὑπέρογκος	G5246	translation	
+JUD 1:16	26	qui	_	qui	relative_pronoun			n65001016016	θαυμάζοντες	θαυμάζω	G2296	relative	
+JUD 1:16	27	admirent	_	admirer	verb			n65001016016	θαυμάζοντες	θαυμάζω	G2296	translation	
+JUD 1:16	28	les	_	le	definite_article								
+JUD 1:16	29	personnes	_	personne	noun			n65001016017	πρόσωπα	πρόσωπον	G4383	translation	
+JUD 1:16	30	par	_	par	preposition								
+JUD 1:16	31	motif	_	motif	noun			n65001016019	χάριν	χάριν	G5484	translation	
+JUD 1:16	32	d	’	de	preposition								
+JUD 1:16	33	intérêt	.	intérêt	noun			n65001016018	ὠφελείας	ὠφέλεια	G5622	translation	
+JUD 1:17	1	Mais	_	mais	coordinating_conjunction			n65001017002	δέ	δέ	G1161	translation	
+JUD 1:17	2	vous	,_	vous	personal_pronoun			n65001017001	Ὑμεῖς	σύ	G4771	translation	group:G29?
+JUD 1:17	3	bien-aimés	,_	bien-aimé	adjective			n65001017003	ἀγαπητοί	ἀγαπητός	G27	translation	group:G29?
+JUD 1:17	4	souvenez	-	souvenir	verb	4	se souvenir	n65001017004	μνήσθητε	μιμνῄσκομαι	G3403	translation	
+JUD 1:17	5	vous	_	vous	reflexive_pronoun	4	se souvenir						group:G29?
+JUD 1:17	6	des	_	des	contracted_article								
+JUD 1:17	7	choses	_	chose	noun			n65001017006	ῥημάτων	ῥῆμα	G4487	translation	
+JUD 1:17	8	annoncées	_	annoncer	verb			n65001017008	προειρημένων	προλέγω	G4302	translation	
+JUD 1:17	9	d	’	de	preposition			n65001017008	προειρημένων	προλέγω	G4302	translation	
+JUD 1:17	10	avance	_	avancer	verb			n65001017008	προειρημένων	προλέγω	G4302	translation	
+JUD 1:17	11	par	_	par	preposition			n65001017009	ὑπὸ	ὑπό	G5259	translation	
+JUD 1:17	12	les	_	le	definite_article			n65001017010	τῶν	ὁ	G3588	translation	
+JUD 1:17	13	apôtres	_	apôtre	noun			n65001017011	ἀποστόλων	ἀπόστολος	G652	translation	group:G34
+JUD 1:17	14	de	_	de	preposition								
+JUD 1:17	15	notre	_	notre	possessive_determiner			n65001017014	ἡμῶν	ἐγώ	G1473	translation	
+JUD 1:17	16	Seigneur	-	seigneur	noun			n65001017013	κυρίου	κύριος	G2962	translation	person:BD0002
+JUD 1:17	17	Jésus	_	Jésus	proper_noun			n65001017015	Ἰησοῦ	Ἰησοῦς	G2424	translation	person:BD0002
+JUD 1:17	18	Christ	.	christ	noun			n65001017016	Χριστοῦ	Χριστός	G5547	translation	person:BD0002
+JUD 1:18	1	Ils	_	ils	personal_pronoun			n65001018002	ἔλεγον	λέγω	G3004	subject	
+JUD 1:18	2	vous	_	vous	personal_pronoun			n65001018003	ὑμῖν	σύ	G4771	translation	group:G29?
+JUD 1:18	3	disaient	_	dire	verb			n65001018002	ἔλεγον	λέγω	G3004	translation	
+JUD 1:18	4	qu’		que	subordinating_conjunction			n65001018001	ὅτι	ὅτι	G3754	translation	
+JUD 1:18	5	au	_	au	contracted_article								
+JUD 1:18	6	dernier	_	dernier	adjective			n65001018005	ἐσχάτου	ἔσχατος	G2078	translation	
+JUD 1:18	7	temps	_	temps	noun			n65001018006	χρόνου	χρόνος	G5550	translation	
+JUD 1:18	8	il	_	il	personal_pronoun								
+JUD 1:18	9	y	_	y	personal_pronoun								
+JUD 1:18	10	aurait	_	avoir	verb			n65001018007	ἔσονται	εἰμί	G1510	translation	
+JUD 1:18	11	des	_	des	indefinite_article								
+JUD 1:18	12	moqueurs	,_	moqueur	noun			n65001018008	ἐμπαῖκται	ἐμπαίκτης	G1703	translation	
+JUD 1:18	13	marchant	_	marcher	verb			n65001018013	πορευόμενοι	πορεύομαι	G4198	translation	
+JUD 1:18	14	selon	_	selon	preposition			n65001018009	κατὰ	κατά	G2596	translation	
+JUD 1:18	15	leurs	_	leur	possessive_determiner			n65001018011	ἑαυτῶν	ἑαυτοῦ	G1438	translation	
+JUD 1:18	16	convoitises	_	convoitise	noun			n65001018012	ἐπιθυμίας	ἐπιθυμία	G1939	translation	
+JUD 1:18	17	impies	_;	impie	noun			n65001018015	ἀσεβειῶν	ἀσέβεια	G763	translation	
+JUD 1:19	1	ce	_	ce	demonstrative_pronoun			n65001019001	οὗτοί	οὗτος	G3778	translation	
+JUD 1:19	2	sont	_	être	verb			n65001019002	εἰσιν	εἰμί	G1510	translation	
+JUD 1:19	3	ceux	_	ceux	demonstrative_pronoun			n65001019003	οἱ	ὁ	G3588	translation	
+JUD 1:19	4	qui	_	qui	relative_pronoun			n65001019004	ἀποδιορίζοντες	ἀποδιορίζω	G592	relative	
+JUD 1:19	5	provoquent	_	provoquer	verb			n65001019004	ἀποδιορίζοντες	ἀποδιορίζω	G592	translation	
+JUD 1:19	6	des	_	des	indefinite_article								
+JUD 1:19	7	divisions	,_	division	noun			n65001019004	ἀποδιορίζοντες	ἀποδιορίζω	G592	translation	
+JUD 1:19	8	hommes	_	homme	noun								
+JUD 1:19	9	sensuels	,_	sensuel	adjective			n65001019005	ψυχικοί	ψυχικός	G5591	translation	
+JUD 1:19	10	n	’	ne	negation			n65001019007	μὴ	μή	G3361	translation	
+JUD 1:19	11	ayant	_	avoir	verb			n65001019008	ἔχοντες	ἔχω	G2192	translation	
+JUD 1:19	12	pas	_	pas	negation			n65001019007	μὴ	μή	G3361	translation	
+JUD 1:19	13	l	’	le	definite_article								
+JUD 1:19	14	esprit	.	esprit	noun			n65001019006	πνεῦμα	πνεῦμα	G4151	translation	
+JUD 1:20	1	Pour	_	pour	preposition			n65001020002	δέ	δέ	G1161	translation	
+JUD 1:20	2	vous	,_	vous	personal_pronoun			n65001020001	ὑμεῖς	σύ	G4771	translation	group:G29?
+JUD 1:20	3	bien-aimés	,_	bien-aimé	adjective			n65001020003	ἀγαπητοί	ἀγαπητός	G27	translation	group:G29?
+JUD 1:20	4	vous	_	vous	personal_pronoun								group:G29?
+JUD 1:20	5	édifiant	_	édifier	verb			n65001020004	ἐποικοδομοῦντες	ἐποικοδομέω	G2026	translation	
+JUD 1:20	6	vous-mêmes	_	vous-mêmes	personal_pronoun			n65001020005	ἑαυτοὺς	ἑαυτοῦ	G1438	translation	group:G29?
+JUD 1:20	7	sur	_	sur	preposition								
+JUD 1:20	8	votre	_	votre	possessive_determiner			n65001020008	ὑμῶν	σύ	G4771	translation	group:G29?
+JUD 1:20	9	très	_	très	adverb								
+JUD 1:20	10	sainte	_	saint	adjective			n65001020007	ἁγιωτάτῃ	ἅγιος	G40	translation	
+JUD 1:20	11	foi	,_	foi	noun			n65001020009	πίστει	πίστις	G4102	translation	
+JUD 1:20	12	et	_	et	coordinating_conjunction								
+JUD 1:20	13	priant	_	prier	verb			n65001020013	προσευχόμενοι	προσεύχομαι	G4336	translation	
+JUD 1:20	14	par	_	par	preposition			n65001020010	ἐν	ἐν	G1722	translation	
+JUD 1:20	15	le	_	le	definite_article								
+JUD 1:20	16	Saint	-	saint	adjective			n65001020012	ἁγίῳ	ἅγιος	G40	translation	object:O:12.1.12
+JUD 1:20	17	Esprit	,	esprit	noun			n65001020011	πνεύματι	πνεῦμα	G4151	translation	object:O:12.1.12
+JUD 1:21	1	maintenez	-	maintenir	verb			n65001021005	τηρήσατε	τηρέω	G5083	translation	
+JUD 1:21	2	vous	_	vous	reflexive_pronoun			n65001021001	ἑαυτοὺς	ἑαυτοῦ	G1438	translation	group:G29?
+JUD 1:21	3	dans	_	dans	preposition			n65001021002	ἐν	ἐν	G1722	translation	
+JUD 1:21	4	l	’	le	definite_article								
+JUD 1:21	5	amour	_	amour	noun			n65001021003	ἀγάπῃ	ἀγάπη	G26	translation	
+JUD 1:21	6	de	_	de	preposition								
+JUD 1:21	7	Dieu	,_	Dieu	proper_noun			n65001021004	θεοῦ	θεός	G2316	translation	person:BD0001
+JUD 1:21	8	en	_	en	preposition								
+JUD 1:21	9	attendant	_	attendre	verb			n65001021006	προσδεχόμενοι	προσδέχομαι	G4327	translation	
+JUD 1:21	10	la	_	le	definite_article			n65001021007	τὸ	ὁ	G3588	translation	
+JUD 1:21	11	miséricorde	_	miséricorde	noun			n65001021008	ἔλεος	ἔλεος	G1656	translation	
+JUD 1:21	12	de	_	de	preposition								
+JUD 1:21	13	notre	_	notre	possessive_determiner			n65001021011	ἡμῶν	ἐγώ	G1473	translation	
+JUD 1:21	14	Seigneur	_	seigneur	noun			n65001021010	κυρίου	κύριος	G2962	translation	person:BD0002
+JUD 1:21	15	Jésus	-	Jésus	proper_noun			n65001021012	Ἰησοῦ	Ἰησοῦς	G2424	translation	person:BD0002
+JUD 1:21	16	Christ	_	christ	noun			n65001021013	Χριστοῦ	Χριστός	G5547	translation	person:BD0002
+JUD 1:21	17	pour	_	pour	preposition			n65001021014	εἰς	εἰς	G1519	translation	
+JUD 1:21	18	la	_	le	definite_article								
+JUD 1:21	19	vie	_	vie	noun			n65001021015	ζωὴν	ζωή	G2222	translation	object:O:29.5.17
+JUD 1:21	20	éternelle	.	éternel	adjective			n65001021016	αἰώνιον	αἰώνιος	G166	translation	
+JUD 1:22	1	Reprenez	_	reprendre	verb								
+JUD 1:22	2	les	_	le	definite_article								
+JUD 1:22	3	uns	,_	un	noun			n65001022002	οὓς	ὅς	G3739	translation	
+JUD 1:22	4	ceux	_	ceux	demonstrative_pronoun								
+JUD 1:22	5	qui	_	qui	relative_pronoun								
+JUD 1:22	6	contestent	_;	contester	verb			n65001022005	διακρινομένους	διακρίνω	G1252	translation	
+JUD 1:23	1	sauvez	-	sauver	verb			n65001023003	σῴζετε	σῴζω	G4982	translation	
+JUD 1:23	2	en	_	en	preposition								
+JUD 1:23	3	d	’	de	partitive_article								
+JUD 1:23	4	autres	_	autre	indefinite_pronoun			n65001023001	οὓς	ὅς	G3739	translation	
+JUD 1:23	5	en	_	en	preposition								
+JUD 1:23	6	les	_	le	personal_pronoun								
+JUD 1:23	7	arrachant	_	arracher	verb			n65001023006	ἁρπάζοντες	ἁρπάζω	G726	translation	
+JUD 1:23	8	du	_	du	contracted_article			n65001023004	ἐκ	ἐκ	G1537	translation	
+JUD 1:23	9	feu	_;_	feu	noun			n65001023005	πυρὸς	πῦρ	G4442	translation	object:O:9.2.5
+JUD 1:23	10	et	_	et	coordinating_conjunction								
+JUD 1:23	11	pour	_	pour	preposition								
+JUD 1:23	12	d	’	de	partitive_article								
+JUD 1:23	13	autres	_	autre	indefinite_pronoun			n65001023007	οὓς	ὅς	G3739	translation	
+JUD 1:23	14	encore	,_	encore	adverb								
+JUD 1:23	15	ayez	_	avoir	verb	15	avoir pitié	n65001023009	ἐλεᾶτε	ἐλεάω	G1653	translation	
+JUD 1:23	16	une	_	un	indefinite_article	15	avoir pitié	n65001023009	ἐλεᾶτε	ἐλεάω	G1653	translation	
+JUD 1:23	17	pitié	_	pitié	noun	15	avoir pitié	n65001023009	ἐλεᾶτε	ἐλεάω	G1653	translation	
+JUD 1:23	18	mêlée	_	mêlé	adjective								
+JUD 1:23	19	de	_	de	preposition			n65001023010	ἐν	ἐν	G1722	translation	
+JUD 1:23	20	crainte	,_	crainte	noun			n65001023011	φόβῳ	φόβος	G5401	translation	
+JUD 1:23	21	haïssant	_	haïr	verb			n65001023012	μισοῦντες	μισέω	G3404	translation	
+JUD 1:23	22	jusqu	’	jusque	preposition								
+JUD 1:23	23	à	_	à	preposition								
+JUD 1:23	24	la	_	le	definite_article								
+JUD 1:23	25	tunique	_	tunique	noun			n65001023019	χιτῶνα	χιτών	G5509	translation	object:Z:6.3
+JUD 1:23	26	souillée	_	souiller	verb			n65001023018	ἐσπιλωμένον	σπιλόω	G4695	translation	
+JUD 1:23	27	par	_	par	preposition			n65001023015	ἀπὸ	ἀπό	G575	translation	
+JUD 1:23	28	la	_	le	definite_article			n65001023016	τῆς	ὁ	G3588	translation	
+JUD 1:23	29	chair	.	chair	noun			n65001023017	σαρκὸς	σάρξ	G4561	translation	
+JUD 1:24	1	Or	,_	or	coordinating_conjunction			n65001024002	δὲ	δέ	G1161	translation	
+JUD 1:24	2	à	_	à	preposition								
+JUD 1:24	3	celui	_	celui	demonstrative_pronoun			n65001024001	Τῷ	ὁ	G3588	translation	person:BD0001
+JUD 1:24	4	qui	_	qui	relative_pronoun			n65001024003	δυναμένῳ	δύναμαι	G1410	relative	person:BD0001
+JUD 1:24	5	peut	_	pouvoir	verb			n65001024003	δυναμένῳ	δύναμαι	G1410	translation	
+JUD 1:24	6	vous	_	vous	personal_pronoun			n65001024005	ὑμᾶς	σύ	G5210	translation	group:G29?
+JUD 1:24	7	préserver	_	préserver	verb			n65001024004	φυλάξαι	φυλάσσω	G5442	translation	
+JUD 1:24	8	de	_	de	preposition								
+JUD 1:24	9	toute	_	tout	indefinite_determiner								
+JUD 1:24	10	chute	_	chute	noun			n65001024006	ἀπταίστους	ἄπταιστος	G679	translation	
+JUD 1:24	11	et	_	et	coordinating_conjunction			n65001024007	καὶ	καί	G2532	translation	
+JUD 1:24	12	vous	_	vous	personal_pronoun			n65001024005	ὑμᾶς	σύ	G5210	translation	group:G29?
+JUD 1:24	13	faire	_	faire	verb	13	faire paraître	n65001024008	στῆσαι	ἵστημι	G2476	translation	
+JUD 1:24	14	paraître	_	paraître	verb	13	faire paraître	n65001024008	στῆσαι	ἵστημι	G2476	translation	
+JUD 1:24	15	devant	_	devant	preposition			n65001024009	κατενώπιον	κατενώπιον	G2714	translation	
+JUD 1:24	16	sa	_	son	possessive_determiner			n65001024012	αὐτοῦ	αὐτός	G846	translation	person:BD0001
+JUD 1:24	17	gloire	_	gloire	noun			n65001024011	δόξης	δόξα	G1391	translation	
+JUD 1:24	18	irrépréhensibles	_	irrépréhensible	adjective			n65001024013	ἀμώμους	ἄμωμος	G299	translation	
+JUD 1:24	19	et	_	et	coordinating_conjunction								
+JUD 1:24	20	dans	_	dans	preposition			n65001024014	ἐν	ἐν	G1722	translation	
+JUD 1:24	21	l	’	le	definite_article								
+JUD 1:24	22	allégresse	,	allégresse	noun			n65001024015	ἀγαλλιάσει	ἀγαλλίασις	G20	translation	
+JUD 1:25	1	à	_	à	preposition								
+JUD 1:25	2	Dieu	_	Dieu	proper_noun			n65001025002	θεῷ	θεός	G2316	translation	person:BD0001
+JUD 1:25	3	seul	,_	seul	adjective			n65001025001	μόνῳ	μόνος	G3441	translation	
+JUD 1:25	4	notre	_	notre	possessive_determiner			n65001025004	ἡμῶν	ἐγώ	G1473	translation	
+JUD 1:25	5	Sauveur	,_	sauveur	noun			n65001025003	σωτῆρι	σωτήρ	G4990	translation	person:BD0001
+JUD 1:25	6	par	_	par	preposition			n65001025005	διὰ	διά	G1223	translation	
+JUD 1:25	7	Jésus	-	Jésus	proper_noun			n65001025006	Ἰησοῦ	Ἰησοῦς	G2424	translation	person:BD0002
+JUD 1:25	8	Christ	_	christ	noun			n65001025007	Χριστοῦ	Χριστός	G5547	translation	person:BD0002
+JUD 1:25	9	notre	_	notre	possessive_determiner			n65001025010	ἡμῶν	ἐγώ	G1473	translation	
+JUD 1:25	10	Seigneur	,_	seigneur	noun			n65001025009	κυρίου	κύριος	G2962	translation	person:BD0002
+JUD 1:25	11	soient	_	être	verb								
+JUD 1:25	12	gloire	,_	gloire	noun			n65001025011	δόξα	δόξα	G1391	translation	
+JUD 1:25	13	majesté	,_	majesté	noun			n65001025012	μεγαλωσύνη	μεγαλωσύνη	G3172	translation	
+JUD 1:25	14	force	_	force	noun			n65001025013	κράτος	κράτος	G2904	translation	
+JUD 1:25	15	et	_	et	coordinating_conjunction			n65001025014	καὶ	καί	G2532	translation	
+JUD 1:25	16	puissance	,_	puissance	noun			n65001025015	ἐξουσία	ἐξουσία	G1849	translation	
+JUD 1:25	17	dès	_	dès	preposition								
+JUD 1:25	18	avant	_	avant	preposition			n65001025016	πρὸ	πρό	G4253	translation	
+JUD 1:25	19	tous	_	tout	indefinite_determiner			n65001025017	παντὸς	πᾶς	G3956	translation	
+JUD 1:25	20	les	_	le	definite_article								
+JUD 1:25	21	temps	,_	temps	noun			n65001025019	αἰῶνος	αἰών	G165	translation	
+JUD 1:25	22	et	_	et	coordinating_conjunction			n65001025020	καὶ	καί	G2532	translation	
+JUD 1:25	23	maintenant	,_	maintenant	adverb			n65001025021	νῦν	νῦν	G3568	translation	
+JUD 1:25	24	et	_	et	coordinating_conjunction			n65001025022	καὶ	καί	G2532	translation	
+JUD 1:25	25	dans	_	dans	preposition			n65001025023	εἰς	εἰς	G1519	translation	
+JUD 1:25	26	tous	_	tout	indefinite_determiner			n65001025024	πάντας	πᾶς	G3956	translation	
+JUD 1:25	27	les	_	le	definite_article			n65001025025	τοὺς	ὁ	G3588	translation	
+JUD 1:25	28	siècles	_!_	siècle	noun			n65001025026	αἰῶνας	αἰών	G165	translation	
+JUD 1:25	29	Amen	_!	amen	noun			n65001025027	ἀμήν	ἀμήν	G281	translation	

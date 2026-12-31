@@ -1,0 +1,495 @@
+from	to	type_fr	subtype_fr	title_fr	confidence
+MAT 1:1	MAT 1:17	généalogie			certain
+MAT 1:20	MAT 1:21	apparition	d'un ange		certain
+MAT 1:20	MAT 1:21	vision ou songe			certain
+MAT 2:12	MAT 2:12	vision ou songe			certain
+MAT 2:13	MAT 2:13	apparition	d'un ange		certain
+MAT 2:13	MAT 2:13	vision ou songe			certain
+MAT 2:19	MAT 2:20	apparition	d'un ange		certain
+MAT 2:19	MAT 2:20	vision ou songe			certain
+MAT 2:22	MAT 2:22	vision ou songe			certain
+MAT 3:7	MAT 3:12	controverse			disputed
+MAT 3:16	MAT 3:17	théophanie		le baptême de Jésus	certain
+MAT 4:11	MAT 4:11	apparition	d'un ange		probable
+MAT 4:17	MAT 4:17	sommaire			certain
+MAT 4:18	MAT 4:20	appel		appel de Pierre et André	certain
+MAT 4:21	MAT 4:22	appel		appel de Jacques et Jean	certain
+MAT 4:23	MAT 4:25	sommaire			certain
+MAT 5:1	MAT 7:29	discours		le Sermon sur la montagne	certain
+MAT 5:13	MAT 5:13	parabole		le sel de la terre	probable
+MAT 5:14	MAT 5:15	parabole		la ville sur la montagne et la lampe	probable
+MAT 5:25	MAT 5:26	parabole		l'accord avec l'adversaire	probable
+MAT 7:3	MAT 7:5	parabole		la paille et la poutre	probable
+MAT 7:9	MAT 7:11	parabole		le père qui donne du pain et du poisson	probable
+MAT 7:13	MAT 7:14	parabole		la porte étroite	probable
+MAT 7:16	MAT 7:20	parabole		l'arbre et ses fruits	probable
+MAT 7:24	MAT 7:27	parabole		les deux maisons	certain
+MAT 8:2	MAT 8:4	miracle	guérison	le lépreux	certain
+MAT 8:5	MAT 8:13	miracle	guérison	le serviteur du centenier	certain
+MAT 8:14	MAT 8:15	miracle	guérison	la belle-mère de Pierre	certain
+MAT 8:16	MAT 8:17	sommaire			certain
+MAT 8:21	MAT 8:22	appel			probable
+MAT 8:23	MAT 8:27	miracle	prodige sur la nature	la tempête apaisée	certain
+MAT 8:28	MAT 8:32	miracle	exorcisme	les deux démoniaques des Gadaréniens	certain
+MAT 9:2	MAT 9:8	miracle	guérison	le paralytique	certain
+MAT 9:2	MAT 9:8	controverse			certain
+MAT 9:9	MAT 9:9	appel		appel de Matthieu	certain
+MAT 9:10	MAT 9:13	controverse			certain
+MAT 9:14	MAT 9:17	controverse			certain
+MAT 9:16	MAT 9:17	parabole		la pièce de drap neuf et les vieilles outres	probable
+MAT 9:18	MAT 9:26	miracle	résurrection d'un mort	la fille du chef	certain
+MAT 9:20	MAT 9:22	miracle	guérison	la femme atteinte d'une perte de sang	certain
+MAT 9:27	MAT 9:31	miracle	guérison	deux aveugles	certain
+MAT 9:32	MAT 9:33	miracle	exorcisme	le démoniaque muet	certain
+MAT 9:34	MAT 9:34	controverse			probable
+MAT 9:35	MAT 9:35	sommaire			certain
+MAT 10:1	MAT 10:4	appel		appel et liste des douze apôtres	certain
+MAT 10:5	MAT 10:42	discours		le discours missionnaire (envoi des Douze)	certain
+MAT 10:5	MAT 10:42	envoi en mission		l'envoi des Douze	certain
+MAT 11:1	MAT 11:1	sommaire			probable
+MAT 11:7	MAT 11:24	discours		témoignage sur Jean-Baptiste et reproches aux villes	probable
+MAT 11:16	MAT 11:17	parabole		les enfants sur la place publique	certain
+MAT 12:1	MAT 12:8	controverse			certain
+MAT 12:9	MAT 12:13	miracle	guérison	l'homme à la main sèche	certain
+MAT 12:9	MAT 12:13	controverse			certain
+MAT 12:11	MAT 12:11	parabole		la brebis tombée dans une fosse	probable
+MAT 12:15	MAT 12:16	sommaire			certain
+MAT 12:22	MAT 12:23	miracle	exorcisme	le démoniaque aveugle et muet	certain
+MAT 12:24	MAT 12:37	controverse			certain
+MAT 12:25	MAT 12:26	parabole		le royaume divisé	probable
+MAT 12:29	MAT 12:29	parabole		l'homme fort	certain
+MAT 12:38	MAT 12:45	controverse			certain
+MAT 12:43	MAT 12:45	parabole		le retour de l'esprit impur	probable
+MAT 13:1	MAT 13:53	discours		le discours en paraboles	certain
+MAT 13:3	MAT 13:9	parabole		le semeur	certain
+MAT 13:24	MAT 13:30	parabole		l'ivraie	certain
+MAT 13:31	MAT 13:32	parabole		le grain de sénevé (la graine de moutarde)	certain
+MAT 13:33	MAT 13:33	parabole		le levain	certain
+MAT 13:44	MAT 13:44	parabole		le trésor caché	certain
+MAT 13:45	MAT 13:46	parabole		la perle de grand prix	certain
+MAT 13:47	MAT 13:50	parabole		le filet	certain
+MAT 13:52	MAT 13:52	parabole		le maître de maison	probable
+MAT 13:54	MAT 13:58	controverse			disputed
+MAT 14:14	MAT 14:14	sommaire			certain
+MAT 14:15	MAT 14:21	miracle	prodige sur la nature	multiplication des pains pour cinq mille hommes	certain
+MAT 14:25	MAT 14:33	miracle	prodige sur la nature	marche sur la mer	certain
+MAT 14:35	MAT 14:36	sommaire			certain
+MAT 15:1	MAT 15:9	controverse			certain
+MAT 15:11	MAT 15:11	parabole		ce qui souille l'homme	disputed
+MAT 15:13	MAT 15:14	parabole		la plante déracinée et les aveugles qui conduisent des aveugles	probable
+MAT 15:21	MAT 15:28	miracle	exorcisme	la fille de la Cananéenne	certain
+MAT 15:30	MAT 15:31	sommaire			certain
+MAT 15:32	MAT 15:38	miracle	prodige sur la nature	multiplication des pains pour quatre mille hommes	certain
+MAT 16:1	MAT 16:4	controverse			certain
+MAT 16:21	MAT 16:21	annonce de la Passion			certain
+MAT 17:1	MAT 17:8	vision ou songe		la transfiguration	certain
+MAT 17:1	MAT 17:8	théophanie		la transfiguration	certain
+MAT 17:12	MAT 17:12	annonce de la Passion			probable
+MAT 17:14	MAT 17:18	miracle	exorcisme	l'enfant lunatique	certain
+MAT 17:22	MAT 17:23	annonce de la Passion			certain
+MAT 17:24	MAT 17:27	miracle	prodige sur la nature	le statère dans la bouche du poisson	probable
+MAT 18:2	MAT 18:35	discours		le discours sur l'Église et le pardon	certain
+MAT 18:12	MAT 18:13	parabole		la brebis égarée	certain
+MAT 18:23	MAT 18:34	parabole		le serviteur impitoyable	certain
+MAT 19:2	MAT 19:2	sommaire			certain
+MAT 19:3	MAT 19:9	controverse			certain
+MAT 19:16	MAT 19:22	appel		le jeune homme riche	probable
+MAT 20:1	MAT 20:16	parabole		les ouvriers de la vigne	certain
+MAT 20:17	MAT 20:19	annonce de la Passion			certain
+MAT 20:29	MAT 20:34	miracle	guérison	deux aveugles à Jéricho	certain
+MAT 21:14	MAT 21:14	sommaire			certain
+MAT 21:15	MAT 21:16	controverse			certain
+MAT 21:18	MAT 21:22	miracle	prodige sur la nature	le figuier desséché	certain
+MAT 21:23	MAT 21:46	controverse			certain
+MAT 21:28	MAT 21:32	parabole		les deux fils	certain
+MAT 21:33	MAT 21:44	parabole		les vignerons	certain
+MAT 22:1	MAT 22:14	parabole		le festin des noces	certain
+MAT 22:16	MAT 22:22	controverse			certain
+MAT 22:23	MAT 22:33	controverse			certain
+MAT 22:34	MAT 22:40	controverse			certain
+MAT 22:41	MAT 22:46	controverse			certain
+MAT 23:1	MAT 23:39	discours		les malheurs aux scribes et aux pharisiens	certain
+MAT 24:3	MAT 25:46	discours		le discours eschatologique (sur la montagne des Oliviers)	certain
+MAT 24:32	MAT 24:33	parabole		le figuier	certain
+MAT 24:43	MAT 24:44	parabole		le maître de maison et le voleur	probable
+MAT 24:45	MAT 24:51	parabole		le serviteur fidèle et le méchant serviteur	certain
+MAT 25:1	MAT 25:13	parabole		les dix vierges	certain
+MAT 25:14	MAT 25:30	parabole		les talents	certain
+MAT 25:31	MAT 25:46	parabole		le jugement des nations (les brebis et les boucs)	disputed
+MAT 26:2	MAT 26:2	annonce de la Passion			certain
+MAT 26:31	MAT 26:32	annonce de la Passion			probable
+MAT 26:57	MAT 26:68	comparution		devant Caïphe et le sanhédrin	certain
+MAT 27:11	MAT 27:26	comparution		devant Pilate	certain
+MAT 27:19	MAT 27:19	vision ou songe		songe de la femme de Pilate	certain
+MAT 27:52	MAT 27:53	miracle	résurrection d'un mort	résurrection de plusieurs saints	probable
+MAT 28:2	MAT 28:7	apparition	d'un ange		certain
+MAT 28:9	MAT 28:10	apparition	du Ressuscité	apparition aux femmes	certain
+MAT 28:16	MAT 28:20	apparition	du Ressuscité	apparition aux Onze en Galilée	certain
+MRK 1:9	MRK 1:11	théophanie			certain
+MRK 1:14	MRK 1:15	sommaire			certain
+MRK 1:16	MRK 1:20	appel			certain
+MRK 1:21	MRK 1:28	miracle	exorcisme		certain
+MRK 1:29	MRK 1:31	miracle	guérison		certain
+MRK 1:32	MRK 1:34	sommaire			certain
+MRK 1:39	MRK 1:39	sommaire			certain
+MRK 1:40	MRK 1:45	miracle	guérison		certain
+MRK 2:1	MRK 2:12	miracle	guérison		certain
+MRK 2:1	MRK 2:12	controverse			certain
+MRK 2:13	MRK 2:14	appel			certain
+MRK 2:15	MRK 2:17	controverse			certain
+MRK 2:18	MRK 2:22	controverse			certain
+MRK 2:21	MRK 2:22	parabole		le vieil habit et les vieilles outres	probable
+MRK 2:23	MRK 2:28	controverse			certain
+MRK 3:1	MRK 3:6	miracle	guérison		certain
+MRK 3:1	MRK 3:6	controverse			certain
+MRK 3:7	MRK 3:12	sommaire			certain
+MRK 3:13	MRK 3:19	appel			certain
+MRK 3:20	MRK 3:30	controverse			certain
+MRK 3:23	MRK 3:27	parabole		l'homme fort	certain
+MRK 4:1	MRK 4:34	discours		le discours en paraboles	certain
+MRK 4:3	MRK 4:9	parabole		le semeur	certain
+MRK 4:21	MRK 4:21	parabole		la lampe sous le boisseau	probable
+MRK 4:26	MRK 4:29	parabole		la semence qui pousse toute seule	certain
+MRK 4:30	MRK 4:32	parabole		le grain de sénevé (la graine de moutarde)	certain
+MRK 4:33	MRK 4:34	sommaire			probable
+MRK 4:35	MRK 4:41	miracle	prodige sur la nature	la tempête apaisée	certain
+MRK 5:1	MRK 5:20	miracle	exorcisme	le démoniaque des Gadaréniens (Légion)	certain
+MRK 5:21	MRK 5:43	miracle	résurrection d'un mort	la fille de Jaïrus	certain
+MRK 5:25	MRK 5:34	miracle	guérison	la femme atteinte d'une perte de sang	certain
+MRK 6:2	MRK 6:6	controverse			disputed
+MRK 6:6	MRK 6:6	sommaire			certain
+MRK 6:7	MRK 6:13	envoi en mission		l'envoi des Douze	certain
+MRK 6:12	MRK 6:13	sommaire			certain
+MRK 6:34	MRK 6:44	miracle	prodige sur la nature	multiplication des pains pour cinq mille hommes	certain
+MRK 6:48	MRK 6:52	miracle	prodige sur la nature	marche sur la mer	certain
+MRK 6:54	MRK 6:56	sommaire			certain
+MRK 7:1	MRK 7:13	controverse			certain
+MRK 7:15	MRK 7:15	parabole		ce qui souille l'homme	disputed
+MRK 7:24	MRK 7:30	miracle	exorcisme	la fille de la Syro-Phénicienne	certain
+MRK 7:32	MRK 7:37	miracle	guérison	le sourd-muet de la Décapole	certain
+MRK 8:1	MRK 8:9	miracle	prodige sur la nature	multiplication des pains pour quatre mille hommes	certain
+MRK 8:11	MRK 8:12	controverse			certain
+MRK 8:22	MRK 8:26	miracle	guérison	l'aveugle de Bethsaïda	certain
+MRK 8:31	MRK 8:31	annonce de la Passion			certain
+MRK 9:2	MRK 9:8	vision ou songe		la transfiguration	probable
+MRK 9:2	MRK 9:8	théophanie		la transfiguration	certain
+MRK 9:12	MRK 9:12	annonce de la Passion			probable
+MRK 9:14	MRK 9:29	miracle	exorcisme	l'enfant possédé d'un esprit muet	certain
+MRK 9:30	MRK 9:32	annonce de la Passion			certain
+MRK 9:35	MRK 9:50	discours		enseignement sur l'humilité et les occasions de chute	probable
+MRK 9:50	MRK 9:50	parabole		le sel sans saveur	probable
+MRK 10:1	MRK 10:1	sommaire			probable
+MRK 10:2	MRK 10:9	controverse			certain
+MRK 10:17	MRK 10:22	appel		l'homme riche	probable
+MRK 10:32	MRK 10:34	annonce de la Passion			certain
+MRK 10:46	MRK 10:52	miracle	guérison	Bartimée, l'aveugle de Jéricho	certain
+MRK 11:12	MRK 11:21	miracle	prodige sur la nature	le figuier maudit et desséché	certain
+MRK 11:27	MRK 12:12	controverse			certain
+MRK 12:1	MRK 12:11	parabole		les vignerons	certain
+MRK 12:13	MRK 12:17	controverse			certain
+MRK 12:18	MRK 12:27	controverse			certain
+MRK 12:35	MRK 12:37	controverse			probable
+MRK 13:3	MRK 13:37	discours		le discours eschatologique (sur la montagne des Oliviers)	certain
+MRK 13:28	MRK 13:29	parabole		le figuier	certain
+MRK 13:34	MRK 13:36	parabole		le maître parti en voyage et le portier	probable
+MRK 14:27	MRK 14:28	annonce de la Passion			probable
+MRK 14:53	MRK 14:65	comparution		devant le souverain sacrificateur et le sanhédrin	certain
+MRK 15:1	MRK 15:15	comparution		devant Pilate	certain
+MRK 16:5	MRK 16:7	apparition	d'un ange		probable
+MRK 16:9	MRK 16:9	apparition	du Ressuscité	apparition à Marie de Magdala	certain
+MRK 16:12	MRK 16:12	apparition	du Ressuscité	apparition à deux disciples en chemin	certain
+MRK 16:14	MRK 16:18	apparition	du Ressuscité	apparition aux Onze à table	certain
+MRK 16:20	MRK 16:20	sommaire			certain
+LUK 1:11	LUK 1:20	apparition	d'un ange	annonce à Zacharie (Gabriel)	certain
+LUK 1:11	LUK 1:20	vision ou songe			probable
+LUK 1:26	LUK 1:38	apparition	d'un ange	l'Annonciation à Marie (Gabriel)	certain
+LUK 1:46	LUK 1:55	cantique		le Magnificat (cantique de Marie)	certain
+LUK 1:64	LUK 1:64	miracle	guérison	guérison du mutisme de Zacharie	probable
+LUK 1:68	LUK 1:79	cantique		le Benedictus (cantique de Zacharie)	certain
+LUK 1:80	LUK 1:80	sommaire			probable
+LUK 2:9	LUK 2:12	apparition	d'un ange	l'ange aux bergers	certain
+LUK 2:9	LUK 2:14	théophanie		la gloire du Seigneur aux bergers	certain
+LUK 2:13	LUK 2:14	apparition	d'un ange	la multitude de l'armée céleste	certain
+LUK 2:13	LUK 2:14	cantique		le cantique de l'armée céleste	probable
+LUK 2:29	LUK 2:32	cantique		le Nunc dimittis (cantique de Siméon)	certain
+LUK 2:39	LUK 2:40	sommaire			probable
+LUK 2:51	LUK 2:52	sommaire			probable
+LUK 3:3	LUK 3:3	sommaire			probable
+LUK 3:21	LUK 3:22	théophanie		le baptême de Jésus	certain
+LUK 3:23	LUK 3:38	généalogie			certain
+LUK 4:14	LUK 4:15	sommaire			certain
+LUK 4:16	LUK 4:30	controverse			disputed
+LUK 4:31	LUK 4:36	miracle	exorcisme	le démoniaque de la synagogue de Capernaüm	certain
+LUK 4:38	LUK 4:39	miracle	guérison	la belle-mère de Simon	certain
+LUK 4:40	LUK 4:41	sommaire			certain
+LUK 4:44	LUK 4:44	sommaire			certain
+LUK 5:1	LUK 5:11	miracle	prodige sur la nature	la pêche miraculeuse	certain
+LUK 5:1	LUK 5:11	appel		appel de Simon Pierre, Jacques et Jean	certain
+LUK 5:12	LUK 5:14	miracle	guérison	le lépreux	certain
+LUK 5:15	LUK 5:16	sommaire			certain
+LUK 5:17	LUK 5:26	miracle	guérison	le paralytique	certain
+LUK 5:17	LUK 5:26	controverse			certain
+LUK 5:27	LUK 5:28	appel		appel de Lévi	certain
+LUK 5:29	LUK 5:32	controverse			certain
+LUK 5:33	LUK 5:39	controverse			certain
+LUK 5:36	LUK 5:39	parabole		l'habit neuf et les vieilles outres	certain
+LUK 6:1	LUK 6:5	controverse			certain
+LUK 6:6	LUK 6:11	miracle	guérison	l'homme à la main sèche	certain
+LUK 6:6	LUK 6:11	controverse			certain
+LUK 6:12	LUK 6:16	appel		choix des douze apôtres	certain
+LUK 6:17	LUK 6:19	sommaire			certain
+LUK 6:20	LUK 6:49	discours		le Sermon dans la plaine (sur le plateau)	certain
+LUK 6:39	LUK 6:39	parabole		l'aveugle qui conduit un aveugle	certain
+LUK 6:41	LUK 6:42	parabole		la paille et la poutre	probable
+LUK 6:43	LUK 6:44	parabole		l'arbre et son fruit	probable
+LUK 6:47	LUK 6:49	parabole		les deux maisons	certain
+LUK 7:1	LUK 7:10	miracle	guérison	le serviteur du centenier	certain
+LUK 7:11	LUK 7:17	miracle	résurrection d'un mort	le fils de la veuve de Naïn	certain
+LUK 7:21	LUK 7:21	sommaire			certain
+LUK 7:24	LUK 7:35	discours		témoignage sur Jean-Baptiste	probable
+LUK 7:31	LUK 7:32	parabole		les enfants sur la place publique	certain
+LUK 7:36	LUK 7:50	controverse			probable
+LUK 7:41	LUK 7:42	parabole		les deux débiteurs	certain
+LUK 8:1	LUK 8:3	sommaire			certain
+LUK 8:4	LUK 8:8	parabole		le semeur	certain
+LUK 8:4	LUK 8:18	discours		le semeur et l'écoute de la parole	probable
+LUK 8:16	LUK 8:16	parabole		la lampe sur le chandelier	probable
+LUK 8:22	LUK 8:25	miracle	prodige sur la nature	la tempête apaisée	certain
+LUK 8:26	LUK 8:39	miracle	exorcisme	le démoniaque des Géraséniens (Légion)	certain
+LUK 8:40	LUK 8:56	miracle	résurrection d'un mort	la fille de Jaïrus	certain
+LUK 8:43	LUK 8:48	miracle	guérison	la femme atteinte d'une perte de sang	certain
+LUK 9:1	LUK 9:6	envoi en mission		l'envoi des Douze	certain
+LUK 9:6	LUK 9:6	sommaire			certain
+LUK 9:11	LUK 9:17	miracle	prodige sur la nature	multiplication des pains pour cinq mille hommes	certain
+LUK 9:22	LUK 9:22	annonce de la Passion			certain
+LUK 9:28	LUK 9:36	théophanie		la transfiguration	certain
+LUK 9:37	LUK 9:43	miracle	exorcisme	l'enfant possédé d'un esprit impur	certain
+LUK 9:44	LUK 9:45	annonce de la Passion			certain
+LUK 9:59	LUK 9:60	appel		suis-moi (ensevelir son père)	probable
+LUK 9:62	LUK 9:62	parabole		la main à la charrue	probable
+LUK 10:1	LUK 10:16	envoi en mission		l'envoi des soixante-dix	certain
+LUK 10:18	LUK 10:18	vision ou songe		Satan tombant du ciel	probable
+LUK 10:25	LUK 10:37	controverse			probable
+LUK 10:30	LUK 10:35	parabole		le bon Samaritain	certain
+LUK 11:5	LUK 11:8	parabole		l'ami importun (de nuit)	certain
+LUK 11:11	LUK 11:13	parabole		le père qui donne de bonnes choses	probable
+LUK 11:14	LUK 11:14	miracle	exorcisme	le démon muet	certain
+LUK 11:14	LUK 11:26	controverse			certain
+LUK 11:17	LUK 11:18	parabole		le royaume divisé	probable
+LUK 11:21	LUK 11:22	parabole		l'homme fort	certain
+LUK 11:24	LUK 11:26	parabole		le retour de l'esprit impur	probable
+LUK 11:29	LUK 11:32	controverse			probable
+LUK 11:33	LUK 11:33	parabole		la lampe sur le chandelier	probable
+LUK 11:37	LUK 11:54	controverse			certain
+LUK 12:1	LUK 12:59	discours		exhortations devant la foule (confiance, vigilance, jugement)	probable
+LUK 12:16	LUK 12:21	parabole		le riche insensé	certain
+LUK 12:35	LUK 12:38	parabole		les serviteurs qui attendent leur maître	certain
+LUK 12:39	LUK 12:40	parabole		le maître de maison et le voleur	probable
+LUK 12:42	LUK 12:48	parabole		l'économe fidèle et infidèle	certain
+LUK 12:58	LUK 12:59	parabole		l'accord avec l'adversaire	probable
+LUK 13:6	LUK 13:9	parabole		le figuier stérile	certain
+LUK 13:10	LUK 13:17	miracle	guérison	la femme courbée	certain
+LUK 13:10	LUK 13:17	controverse			certain
+LUK 13:18	LUK 13:19	parabole		le grain de sénevé (la graine de moutarde)	certain
+LUK 13:20	LUK 13:21	parabole		le levain	certain
+LUK 13:22	LUK 13:22	sommaire			certain
+LUK 13:24	LUK 13:27	parabole		la porte étroite et la porte fermée	probable
+LUK 13:32	LUK 13:33	annonce de la Passion			probable
+LUK 14:1	LUK 14:6	miracle	guérison	l'homme hydropique	certain
+LUK 14:1	LUK 14:6	controverse			certain
+LUK 14:7	LUK 14:11	parabole		les places à table	certain
+LUK 14:16	LUK 14:24	parabole		le grand souper	certain
+LUK 14:28	LUK 14:30	parabole		le constructeur de la tour	certain
+LUK 14:31	LUK 14:32	parabole		le roi qui part en guerre	certain
+LUK 14:34	LUK 14:35	parabole		le sel sans saveur	probable
+LUK 15:1	LUK 15:32	controverse			certain
+LUK 15:3	LUK 15:7	parabole		la brebis perdue	certain
+LUK 15:8	LUK 15:10	parabole		la drachme perdue	certain
+LUK 15:11	LUK 15:32	parabole		le fils prodigue (le fils perdu et son frère)	certain
+LUK 16:1	LUK 16:8	parabole		l'économe infidèle	certain
+LUK 16:14	LUK 16:18	controverse			probable
+LUK 16:19	LUK 16:31	parabole		le riche et Lazare	certain
+LUK 17:7	LUK 17:10	parabole		le serviteur inutile	certain
+LUK 17:11	LUK 17:19	miracle	guérison	les dix lépreux	certain
+LUK 17:20	LUK 17:21	controverse			probable
+LUK 17:22	LUK 17:37	discours		le jour du Fils de l'homme	probable
+LUK 17:25	LUK 17:25	annonce de la Passion			probable
+LUK 18:1	LUK 18:8	parabole		la veuve et le juge inique	certain
+LUK 18:9	LUK 18:14	parabole		le pharisien et le publicain	certain
+LUK 18:18	LUK 18:23	appel		le chef riche	probable
+LUK 18:31	LUK 18:34	annonce de la Passion			certain
+LUK 18:35	LUK 18:43	miracle	guérison	l'aveugle de Jéricho	certain
+LUK 19:11	LUK 19:27	parabole		les mines	certain
+LUK 19:39	LUK 19:40	controverse			probable
+LUK 19:47	LUK 19:48	sommaire			certain
+LUK 20:1	LUK 20:19	controverse			certain
+LUK 20:9	LUK 20:18	parabole		les vignerons	certain
+LUK 20:20	LUK 20:26	controverse			certain
+LUK 20:27	LUK 20:40	controverse			certain
+LUK 20:41	LUK 20:44	controverse			probable
+LUK 21:5	LUK 21:36	discours		le discours eschatologique (dans le temple)	certain
+LUK 21:29	LUK 21:31	parabole		le figuier et tous les arbres	certain
+LUK 21:37	LUK 21:38	sommaire			certain
+LUK 22:43	LUK 22:43	apparition	d'un ange	l'ange à Gethsémané	certain
+LUK 22:50	LUK 22:51	miracle	guérison	l'oreille du serviteur du souverain sacrificateur	certain
+LUK 22:66	LUK 22:71	comparution		devant le sanhédrin	certain
+LUK 23:1	LUK 23:7	comparution		devant Pilate (1re comparution)	certain
+LUK 23:8	LUK 23:12	comparution		devant Hérode	certain
+LUK 23:13	LUK 23:25	comparution		devant Pilate (2e comparution)	certain
+LUK 24:4	LUK 24:7	apparition	d'un ange	deux anges au sépulcre	probable
+LUK 24:13	LUK 24:32	apparition	du Ressuscité	les pèlerins d'Emmaüs	certain
+LUK 24:36	LUK 24:49	apparition	du Ressuscité	apparition aux Onze à Jérusalem	certain
+LUK 24:52	LUK 24:53	sommaire			certain
+JHN 1:19	JHN 1:28	controverse			probable
+JHN 1:35	JHN 1:39	appel			probable
+JHN 1:40	JHN 1:42	appel			probable
+JHN 1:43	JHN 1:44	appel			certain
+JHN 1:45	JHN 1:51	appel			probable
+JHN 2:1	JHN 2:11	miracle	prodige sur la nature		certain
+JHN 2:18	JHN 2:22	controverse			certain
+JHN 2:23	JHN 2:25	sommaire			probable
+JHN 3:1	JHN 3:21	discours		la nouvelle naissance (entretien avec Nicodème)	probable
+JHN 3:22	JHN 3:24	sommaire			certain
+JHN 3:27	JHN 3:36	discours		dernier témoignage de Jean-Baptiste	probable
+JHN 4:39	JHN 4:42	sommaire			probable
+JHN 4:46	JHN 4:54	miracle	guérison		certain
+JHN 5:1	JHN 5:9	miracle	guérison		certain
+JHN 5:10	JHN 5:13	controverse			probable
+JHN 5:16	JHN 5:47	controverse			certain
+JHN 5:19	JHN 5:47	discours		l'autorité du Fils et les témoignages	certain
+JHN 6:1	JHN 6:15	miracle	prodige sur la nature		certain
+JHN 6:16	JHN 6:21	miracle	prodige sur la nature		certain
+JHN 6:25	JHN 6:59	discours		le pain de vie	certain
+JHN 6:41	JHN 6:59	controverse			certain
+JHN 6:60	JHN 6:65	controverse			disputed
+JHN 7:14	JHN 7:31	controverse			certain
+JHN 7:33	JHN 7:36	controverse			probable
+JHN 7:37	JHN 7:44	controverse			probable
+JHN 7:45	JHN 7:52	controverse			certain
+JHN 8:2	JHN 8:9	controverse			certain
+JHN 8:12	JHN 8:20	controverse			certain
+JHN 8:21	JHN 8:59	controverse			certain
+JHN 9:1	JHN 9:7	miracle	guérison		certain
+JHN 9:13	JHN 9:34	controverse			certain
+JHN 9:39	JHN 9:41	controverse			certain
+JHN 10:1	JHN 10:5	parabole		la porte et le berger des brebis	certain
+JHN 10:1	JHN 10:18	discours		la porte et le bon berger	probable
+JHN 10:22	JHN 10:39	controverse			certain
+JHN 10:40	JHN 10:42	sommaire			probable
+JHN 11:1	JHN 11:45	miracle	résurrection d'un mort		certain
+JHN 12:23	JHN 12:36	discours		l'heure de la glorification	probable
+JHN 12:28	JHN 12:30	théophanie			certain
+JHN 12:44	JHN 12:50	discours		résumé de la prédication de Jésus	probable
+JHN 13:31	JHN 14:31	discours		discours d'adieu (le départ et l'Esprit)	certain
+JHN 15:1	JHN 15:6	parabole		le cep et les sarments	probable
+JHN 15:1	JHN 16:33	discours		discours d'adieu (le cep, le monde et l'Esprit)	certain
+JHN 16:21	JHN 16:21	parabole		la femme qui enfante	probable
+JHN 17:1	JHN 17:26	discours		la prière de Jésus	probable
+JHN 18:19	JHN 18:24	comparution			certain
+JHN 18:28	JHN 19:16	comparution			certain
+JHN 20:11	JHN 20:13	apparition	d'un ange		certain
+JHN 20:14	JHN 20:17	apparition	du Ressuscité		certain
+JHN 20:19	JHN 20:23	apparition	du Ressuscité		certain
+JHN 20:26	JHN 20:29	apparition	du Ressuscité		certain
+JHN 20:30	JHN 20:31	sommaire			probable
+JHN 21:4	JHN 21:11	miracle	prodige sur la nature		certain
+JHN 21:4	JHN 21:23	apparition	du Ressuscité		certain
+JHN 21:15	JHN 21:19	appel			probable
+ACT 1:10	ACT 1:11	apparition	d'un ange		certain
+ACT 1:16	ACT 1:22	discours		le remplacement de Judas	probable
+ACT 2:1	ACT 2:4	théophanie			certain
+ACT 2:14	ACT 2:36	discours		le discours de Pierre à la Pentecôte	certain
+ACT 2:37	ACT 2:41	conversion ou baptême			certain
+ACT 2:42	ACT 2:47	sommaire			certain
+ACT 3:1	ACT 3:10	miracle	guérison		certain
+ACT 3:12	ACT 3:26	discours		le discours de Pierre au portique de Salomon	certain
+ACT 4:5	ACT 4:22	comparution			certain
+ACT 4:31	ACT 4:31	théophanie			probable
+ACT 4:32	ACT 4:35	sommaire			certain
+ACT 5:1	ACT 5:10	miracle	châtiment		certain
+ACT 5:12	ACT 5:16	sommaire			certain
+ACT 5:19	ACT 5:20	apparition	d'un ange		certain
+ACT 5:19	ACT 5:20	miracle	délivrance		certain
+ACT 5:27	ACT 5:41	comparution			certain
+ACT 5:42	ACT 5:42	sommaire			certain
+ACT 6:7	ACT 6:7	sommaire			probable
+ACT 6:8	ACT 6:11	controverse			certain
+ACT 6:12	ACT 7:56	comparution			certain
+ACT 7:2	ACT 7:53	discours		le discours d'Étienne devant le sanhédrin	certain
+ACT 7:55	ACT 7:56	vision ou songe			certain
+ACT 8:4	ACT 8:8	sommaire			probable
+ACT 8:12	ACT 8:13	conversion ou baptême			certain
+ACT 8:18	ACT 8:24	controverse			probable
+ACT 8:26	ACT 8:26	apparition	d'un ange		probable
+ACT 8:27	ACT 8:39	conversion ou baptême			certain
+ACT 9:3	ACT 9:7	apparition	du Ressuscité		certain
+ACT 9:3	ACT 9:16	appel			certain
+ACT 9:3	ACT 9:19	conversion ou baptême			certain
+ACT 9:10	ACT 9:16	vision ou songe			certain
+ACT 9:17	ACT 9:18	miracle	guérison		certain
+ACT 9:20	ACT 9:22	sommaire			probable
+ACT 9:28	ACT 9:30	controverse			probable
+ACT 9:31	ACT 9:31	sommaire			certain
+ACT 9:32	ACT 9:35	miracle	guérison		certain
+ACT 9:36	ACT 9:42	miracle	résurrection d'un mort		certain
+ACT 10:3	ACT 10:6	vision ou songe			certain
+ACT 10:3	ACT 10:6	apparition	d'un ange		certain
+ACT 10:9	ACT 10:16	vision ou songe			certain
+ACT 10:34	ACT 10:43	discours		le discours de Pierre chez Corneille	certain
+ACT 10:44	ACT 10:46	théophanie			probable
+ACT 10:44	ACT 10:48	conversion ou baptême			certain
+ACT 11:2	ACT 11:18	controverse			probable
+ACT 11:4	ACT 11:17	discours		justification de Pierre devant les fidèles de Jérusalem	certain
+ACT 11:19	ACT 11:21	sommaire			probable
+ACT 12:6	ACT 12:11	apparition	d'un ange		certain
+ACT 12:6	ACT 12:11	miracle	délivrance		certain
+ACT 12:20	ACT 12:23	apparition	d'un ange		disputed
+ACT 12:23	ACT 12:23	miracle	châtiment		probable
+ACT 12:24	ACT 12:24	sommaire			probable
+ACT 13:1	ACT 13:3	envoi en mission		l'envoi de Barnabas et de Saul	certain
+ACT 13:6	ACT 13:12	controverse			probable
+ACT 13:11	ACT 13:11	miracle	châtiment		certain
+ACT 13:12	ACT 13:12	conversion ou baptême			probable
+ACT 13:16	ACT 13:41	discours		le discours de Paul à Antioche de Pisidie	certain
+ACT 13:44	ACT 13:49	controverse			certain
+ACT 14:8	ACT 14:12	miracle	guérison		certain
+ACT 15:1	ACT 15:2	controverse			certain
+ACT 15:4	ACT 15:29	controverse			probable
+ACT 15:13	ACT 15:21	discours		le discours de Jacques à l'assemblée de Jérusalem	probable
+ACT 16:5	ACT 16:5	sommaire			probable
+ACT 16:9	ACT 16:9	vision ou songe			certain
+ACT 16:9	ACT 16:10	appel			probable
+ACT 16:13	ACT 16:15	conversion ou baptême			certain
+ACT 16:16	ACT 16:18	miracle	exorcisme		certain
+ACT 16:19	ACT 16:24	comparution			certain
+ACT 16:25	ACT 16:26	miracle	délivrance		probable
+ACT 16:27	ACT 16:34	conversion ou baptême			certain
+ACT 17:5	ACT 17:9	comparution			probable
+ACT 17:18	ACT 17:18	controverse			probable
+ACT 17:22	ACT 17:31	discours		le discours de Paul à l'Aréopage	certain
+ACT 17:34	ACT 17:34	conversion ou baptême			probable
+ACT 18:6	ACT 18:6	controverse			certain
+ACT 18:8	ACT 18:8	conversion ou baptême			certain
+ACT 18:9	ACT 18:10	vision ou songe			certain
+ACT 18:12	ACT 18:17	comparution			certain
+ACT 18:27	ACT 18:28	controverse			probable
+ACT 19:1	ACT 19:7	conversion ou baptême			certain
+ACT 19:8	ACT 19:12	sommaire			certain
+ACT 19:17	ACT 19:20	sommaire			probable
+ACT 19:35	ACT 19:40	discours		allocution du secrétaire de la ville d'Éphèse	probable
+ACT 20:7	ACT 20:12	miracle	résurrection d'un mort		probable
+ACT 20:18	ACT 20:35	discours		le discours d'adieu de Paul aux anciens d'Éphèse	certain
+ACT 22:1	ACT 22:21	discours		défense de Paul sur les degrés de la forteresse	certain
+ACT 22:24	ACT 22:29	comparution			probable
+ACT 22:30	ACT 23:10	comparution			certain
+ACT 23:11	ACT 23:11	apparition	du Ressuscité		certain
+ACT 24:1	ACT 24:23	comparution			certain
+ACT 24:10	ACT 24:21	discours		défense de Paul devant Félix	certain
+ACT 25:6	ACT 25:12	comparution			certain
+ACT 25:23	ACT 26:32	comparution			certain
+ACT 26:2	ACT 26:23	discours		défense de Paul devant Agrippa	certain
+ACT 28:3	ACT 28:6	miracle	prodige sur la nature		disputed
+ACT 28:8	ACT 28:8	miracle	guérison		certain
+ACT 28:9	ACT 28:9	sommaire			probable
+ACT 28:23	ACT 28:29	controverse			probable
+ACT 28:30	ACT 28:31	sommaire			certain

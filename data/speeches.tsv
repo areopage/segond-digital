@@ -1,0 +1,2230 @@
+from	to	speakers	addressees	kind	confidence
+MAT 1:20	MAT 1:21	person:BP3190	person:BP1712	speech	certain
+MAT 1:23	MAT 1:23	person:BD0001		scripture_quotation	certain
+MAT 2:2	MAT 2:2	group:G61		speech	certain
+MAT 2:5	MAT 2:6	group:G45|group:G42	person:BP1502	speech	certain
+MAT 2:6	MAT 2:6	“le prophète”		scripture_quotation	certain
+MAT 2:8	MAT 2:8	person:BP1502	group:G61	speech	certain
+MAT 2:13	MAT 2:13	person:BP3191	person:BP1712	speech	certain
+MAT 2:15	MAT 2:15	person:BD0001		scripture_quotation	certain
+MAT 2:18	MAT 2:18	“Jérémie, le prophète”		scripture_quotation	certain
+MAT 2:20	MAT 2:20	person:BP3192	person:BP1712	speech	certain
+MAT 2:23	MAT 2:23	“les prophètes”		scripture_quotation	certain
+MAT 3:2	MAT 3:2	person:BP1673		speech	certain
+MAT 3:3	MAT 3:3	“Ésaïe, le prophète”		scripture_quotation	certain
+MAT 3:3	MAT 3:3	“celui qui crie dans le désert”		scripture_quotation	certain
+MAT 3:7	MAT 3:12	person:BP1673	group:G40|group:G41	speech	certain
+MAT 3:9	MAT 3:9	group:G40|group:G41		reported_speech	certain
+MAT 3:14	MAT 3:14	person:BP1673	person:BD0002	speech	certain
+MAT 3:15	MAT 3:15	person:BD0002	person:BP1673	speech	certain
+MAT 3:17	MAT 3:17	person:BD0001		speech	certain
+MAT 4:3	MAT 4:3	person:BP2471	person:BD0002	speech	certain
+MAT 4:4	MAT 4:4	person:BD0002	person:BP2471	speech	certain
+MAT 4:4	MAT 4:4	“l'auteur du texte de la Loi cité”		scripture_quotation	certain
+MAT 4:6	MAT 4:6	person:BP2471	person:BD0002	speech	certain
+MAT 4:6	MAT 4:6	“le psalmiste”		scripture_quotation	certain
+MAT 4:7	MAT 4:7	person:BD0002	person:BP2471	speech	certain
+MAT 4:7	MAT 4:7	“l'auteur du texte de la Loi cité”		scripture_quotation	certain
+MAT 4:9	MAT 4:9	person:BP2471	person:BD0002	speech	certain
+MAT 4:10	MAT 4:10	person:BD0002	person:BP2471	speech	certain
+MAT 4:10	MAT 4:10	“l'auteur du texte de la Loi cité”		scripture_quotation	certain
+MAT 4:15	MAT 4:16	“Ésaïe, le prophète”		scripture_quotation	certain
+MAT 4:17	MAT 4:17	person:BD0002		speech	certain
+MAT 4:19	MAT 4:19	person:BD0002	person:BP2740|person:BP0264	speech	certain
+MAT 5:3	MAT 7:27	person:BD0002	group:G32	speech	certain
+MAT 5:21	MAT 5:21	person:BD0001	“les anciens”	scripture_quotation	certain
+MAT 5:21	MAT 5:21	“ceux qui ont transmis le précepte”	“les anciens”	reported_speech	certain
+MAT 5:22	MAT 5:22	“celui qui dit Raca”	“son frère”	reported_speech	certain
+MAT 5:22	MAT 5:22	“celui qui dit Insensé”	“son frère”	reported_speech	certain
+MAT 5:27	MAT 5:27	person:BD0001		scripture_quotation	certain
+MAT 5:31	MAT 5:31	“l'auteur du texte de la Loi cité”		scripture_quotation	certain
+MAT 5:33	MAT 5:33	“l'auteur du texte de la Loi cité”	“les anciens”	scripture_quotation	certain
+MAT 5:37	MAT 5:37	group:G32		reported_speech	certain
+MAT 5:38	MAT 5:38	“l'auteur du texte de la Loi cité”		scripture_quotation	certain
+MAT 5:43	MAT 5:43	person:BD0001		scripture_quotation	certain
+MAT 5:43	MAT 5:43	“ceux qui ont transmis le précepte”		reported_speech	certain
+MAT 6:9	MAT 6:13	person:BD0002	person:BD0001	prayer	certain
+MAT 6:31	MAT 6:31	group:G32		reported_speech	certain
+MAT 7:4	MAT 7:4	“celui qui a une poutre dans son œil”	“son frère”	reported_speech	certain
+MAT 7:21	MAT 7:21	“ceux qui disent Seigneur”	person:BD0002	reported_speech	certain
+MAT 7:22	MAT 7:22	“ceux qui invoqueront leurs œuvres”	person:BD0002	reported_speech	certain
+MAT 7:23	MAT 7:23	person:BD0002	“ceux qui invoqueront leurs œuvres”	reported_speech	certain
+MAT 8:2	MAT 8:2	person:BP3097	person:BD0002	prayer	certain
+MAT 8:3	MAT 8:3	person:BD0002	person:BP3097	speech	certain
+MAT 8:4	MAT 8:4	person:BD0002	person:BP3097	speech	certain
+MAT 8:6	MAT 8:6	person:BP3128	person:BD0002	prayer	certain
+MAT 8:7	MAT 8:7	person:BD0002	person:BP3128	speech	certain
+MAT 8:8	MAT 8:9	person:BP3128	person:BD0002	speech	certain
+MAT 8:9	MAT 8:9	person:BP3128	“un de ses soldats”	reported_speech	certain
+MAT 8:9	MAT 8:9	person:BP3128	“un autre de ses soldats”	reported_speech	certain
+MAT 8:9	MAT 8:9	person:BP3128	“son serviteur dans l'exemple”	reported_speech	certain
+MAT 8:10	MAT 8:12	person:BD0002	“ceux qui le suivaient”	speech	certain
+MAT 8:13	MAT 8:13	person:BD0002	person:BP3128	speech	certain
+MAT 8:17	MAT 8:17	“Ésaïe, le prophète”		scripture_quotation	certain
+MAT 8:19	MAT 8:19	person:BP3144	person:BD0002	speech	certain
+MAT 8:20	MAT 8:20	person:BD0002	person:BP3144	speech	certain
+MAT 8:21	MAT 8:21	person:BP3145	person:BD0002	speech	certain
+MAT 8:22	MAT 8:22	person:BD0002	person:BP3145	speech	certain
+MAT 8:25	MAT 8:25	group:G32	person:BD0002	prayer	certain
+MAT 8:26	MAT 8:26	person:BD0002	group:G32	speech	certain
+MAT 8:27	MAT 8:27	group:G32	group:G32	speech	probable
+MAT 8:29	MAT 8:29	person:BP3134|person:BP3135	person:BD0002	speech	certain
+MAT 8:31	MAT 8:31	“les démons”	person:BD0002	prayer	certain
+MAT 8:32	MAT 8:32	person:BD0002	“les démons”	speech	certain
+MAT 9:2	MAT 9:2	person:BD0002	person:BP3098	speech	certain
+MAT 9:3	MAT 9:3	group:G42		thought	certain
+MAT 9:4	MAT 9:6	person:BD0002	group:G42	speech	certain
+MAT 9:5	MAT 9:5	person:BD0002	person:BP3098	reported_speech	certain
+MAT 9:5	MAT 9:5	person:BD0002	person:BP3098	reported_speech	certain
+MAT 9:6	MAT 9:6	person:BD0002	person:BP3098	speech	certain
+MAT 9:9	MAT 9:9	person:BD0002	person:BP1968	speech	certain
+MAT 9:11	MAT 9:11	group:G40	group:G32	speech	certain
+MAT 9:12	MAT 9:13	person:BD0002	group:G40	speech	probable
+MAT 9:13	MAT 9:13	person:BD0001		scripture_quotation	certain
+MAT 9:14	MAT 9:14	group:G36	person:BD0002	speech	certain
+MAT 9:15	MAT 9:17	person:BD0002	group:G36	speech	certain
+MAT 9:18	MAT 9:18	person:BP0711	person:BD0002	prayer	probable
+MAT 9:21	MAT 9:21	person:BP3136		thought	certain
+MAT 9:22	MAT 9:22	person:BD0002	person:BP3136	speech	certain
+MAT 9:24	MAT 9:24	person:BD0002	“les joueurs de flûte”|“la foule”	speech	certain
+MAT 9:27	MAT 9:27	person:BP3193|person:BP3194	person:BD0002	prayer	certain
+MAT 9:28	MAT 9:28	person:BD0002	person:BP3193|person:BP3194	speech	certain
+MAT 9:28	MAT 9:28	person:BP3193|person:BP3194	person:BD0002	speech	certain
+MAT 9:29	MAT 9:29	person:BD0002	person:BP3193|person:BP3194	speech	certain
+MAT 9:30	MAT 9:30	person:BD0002	person:BP3193|person:BP3194	speech	certain
+MAT 9:33	MAT 9:33	“la foule”		speech	certain
+MAT 9:34	MAT 9:34	group:G40		speech	certain
+MAT 9:37	MAT 9:38	person:BD0002	group:G32	speech	certain
+MAT 10:5	MAT 10:42	person:BD0002	group:G33	speech	certain
+MAT 10:7	MAT 10:7	group:G33	“les brebis perdues de la maison d'Israël”	reported_speech	certain
+MAT 11:3	MAT 11:3	group:G36	person:BD0002	speech	certain
+MAT 11:4	MAT 11:6	person:BD0002	group:G36	speech	certain
+MAT 11:7	MAT 11:19	person:BD0002	“la foule”	speech	certain
+MAT 11:10	MAT 11:10	person:BD0001		scripture_quotation	certain
+MAT 11:17	MAT 11:17	“les enfants sur les places publiques”	“les autres enfants”	reported_speech	certain
+MAT 11:18	MAT 11:18	“les gens de cette génération”		reported_speech	certain
+MAT 11:19	MAT 11:19	“les gens de cette génération”		reported_speech	certain
+MAT 11:21	MAT 11:22	person:BD0002	“les habitants de Chorazin”|“les habitants de Bethsaïda”	speech	certain
+MAT 11:23	MAT 11:24	person:BD0002	“les habitants de Capernaüm”	speech	certain
+MAT 11:25	MAT 11:26	person:BD0002	person:BD0001	prayer	certain
+MAT 11:27	MAT 11:30	person:BD0002	“ceux qui sont fatigués et chargés”	speech	certain
+MAT 12:2	MAT 12:2	group:G40	person:BD0002	speech	certain
+MAT 12:3	MAT 12:8	person:BD0002	group:G40	speech	certain
+MAT 12:7	MAT 12:7	person:BD0001		scripture_quotation	certain
+MAT 12:10	MAT 12:10	“des gens”	person:BD0002	speech	disputed
+MAT 12:11	MAT 12:12	person:BD0002	“des gens”	speech	disputed
+MAT 12:13	MAT 12:13	person:BD0002	person:BP3099	speech	certain
+MAT 12:18	MAT 12:21	person:BD0001		scripture_quotation	certain
+MAT 12:23	MAT 12:23	“la foule”		speech	certain
+MAT 12:24	MAT 12:24	group:G40		speech	certain
+MAT 12:25	MAT 12:37	person:BD0002	group:G40	speech	certain
+MAT 12:38	MAT 12:38	group:G42|group:G40	person:BD0002	speech	certain
+MAT 12:39	MAT 12:45	person:BD0002	group:G42|group:G40	speech	certain
+MAT 12:44	MAT 12:44	“l'esprit impur”		reported_speech	certain
+MAT 12:47	MAT 12:47	person:BP3195	person:BD0002	speech	certain
+MAT 12:48	MAT 12:48	person:BD0002	person:BP3195	speech	certain
+MAT 12:49	MAT 12:50	person:BD0002	“la foule”	speech	probable
+MAT 13:3	MAT 13:9	person:BD0002	“la foule”	speech	certain
+MAT 13:10	MAT 13:10	group:G32	person:BD0002	speech	certain
+MAT 13:11	MAT 13:23	person:BD0002	group:G32	speech	certain
+MAT 13:14	MAT 13:15	“Ésaïe, le prophète”		scripture_quotation	certain
+MAT 13:24	MAT 13:30	person:BD0002	“la foule”	speech	disputed
+MAT 13:27	MAT 13:27	“les serviteurs du maître de la maison”	“le maître de la maison”	reported_speech	certain
+MAT 13:28	MAT 13:28	“le maître de la maison”	“les serviteurs du maître de la maison”	reported_speech	certain
+MAT 13:28	MAT 13:28	“les serviteurs du maître de la maison”	“le maître de la maison”	reported_speech	certain
+MAT 13:29	MAT 13:30	“le maître de la maison”	“les serviteurs du maître de la maison”	reported_speech	certain
+MAT 13:30	MAT 13:30	“le maître de la maison”	“les moissonneurs”	reported_speech	certain
+MAT 13:31	MAT 13:32	person:BD0002	“la foule”	speech	disputed
+MAT 13:33	MAT 13:33	person:BD0002	“la foule”	speech	disputed
+MAT 13:35	MAT 13:35	“le prophète”		scripture_quotation	certain
+MAT 13:36	MAT 13:36	group:G32	person:BD0002	speech	certain
+MAT 13:37	MAT 13:51	person:BD0002	group:G32	speech	certain
+MAT 13:51	MAT 13:51	group:G32	person:BD0002	speech	certain
+MAT 13:52	MAT 13:52	person:BD0002	group:G32	speech	certain
+MAT 13:54	MAT 13:56	“les gens de la synagogue”		speech	certain
+MAT 13:57	MAT 13:57	person:BD0002	“les gens de la synagogue”	speech	certain
+MAT 14:2	MAT 14:2	person:BP1503	“les serviteurs d'Hérode”	speech	certain
+MAT 14:4	MAT 14:4	person:BP1673	person:BP1503	speech	certain
+MAT 14:8	MAT 14:8	person:BP0982	person:BP1503	speech	certain
+MAT 14:15	MAT 14:15	group:G32	person:BD0002	speech	certain
+MAT 14:16	MAT 14:16	person:BD0002	group:G32	speech	certain
+MAT 14:17	MAT 14:17	group:G32	person:BD0002	speech	certain
+MAT 14:18	MAT 14:18	person:BD0002	group:G32	speech	certain
+MAT 14:26	MAT 14:26	group:G32	group:G32	speech	certain
+MAT 14:27	MAT 14:27	person:BD0002	group:G32	speech	certain
+MAT 14:28	MAT 14:28	person:BP2740	person:BD0002	speech	certain
+MAT 14:29	MAT 14:29	person:BD0002	person:BP2740	speech	certain
+MAT 14:30	MAT 14:30	person:BP2740	person:BD0002	prayer	certain
+MAT 14:31	MAT 14:31	person:BD0002	person:BP2740	speech	certain
+MAT 14:33	MAT 14:33	group:G32	person:BD0002	speech	certain
+MAT 15:2	MAT 15:2	group:G40|group:G42	person:BD0002	speech	certain
+MAT 15:3	MAT 15:9	person:BD0002	group:G40|group:G42	speech	certain
+MAT 15:4	MAT 15:4	person:BD0001		scripture_quotation	certain
+MAT 15:4	MAT 15:4	person:BD0001		scripture_quotation	certain
+MAT 15:5	MAT 15:6	group:G40|group:G42		reported_speech	certain
+MAT 15:5	MAT 15:5	“celui qui fait cette déclaration”	“son père ou sa mère”	reported_speech	certain
+MAT 15:8	MAT 15:9	“Ésaïe, le prophète”		scripture_quotation	certain
+MAT 15:10	MAT 15:11	person:BD0002	“la foule”	speech	certain
+MAT 15:12	MAT 15:12	group:G32	person:BD0002	speech	certain
+MAT 15:13	MAT 15:14	person:BD0002	group:G32	speech	certain
+MAT 15:15	MAT 15:15	person:BP2740	person:BD0002	speech	certain
+MAT 15:16	MAT 15:20	person:BD0002	group:G32	speech	certain
+MAT 15:22	MAT 15:22	person:BP3178	person:BD0002	prayer	certain
+MAT 15:23	MAT 15:23	group:G32	person:BD0002	speech	certain
+MAT 15:24	MAT 15:24	person:BD0002	group:G32	speech	probable
+MAT 15:25	MAT 15:25	person:BP3178	person:BD0002	prayer	certain
+MAT 15:26	MAT 15:26	person:BD0002	person:BP3178	speech	certain
+MAT 15:27	MAT 15:27	person:BP3178	person:BD0002	speech	certain
+MAT 15:28	MAT 15:28	person:BD0002	person:BP3178	speech	certain
+MAT 15:32	MAT 15:32	person:BD0002	group:G32	speech	certain
+MAT 15:33	MAT 15:33	group:G32	person:BD0002	speech	certain
+MAT 15:34	MAT 15:34	person:BD0002	group:G32	speech	certain
+MAT 15:34	MAT 15:34	group:G32	person:BD0002	speech	certain
+MAT 16:2	MAT 16:4	person:BD0002	group:G40|group:G41	speech	certain
+MAT 16:2	MAT 16:2	group:G40|group:G41		reported_speech	certain
+MAT 16:3	MAT 16:3	group:G40|group:G41		reported_speech	certain
+MAT 16:6	MAT 16:6	person:BD0002	group:G32	speech	certain
+MAT 16:7	MAT 16:7	group:G32		thought	disputed
+MAT 16:8	MAT 16:11	person:BD0002	group:G32	speech	certain
+MAT 16:13	MAT 16:13	person:BD0002	group:G32	speech	certain
+MAT 16:14	MAT 16:14	group:G32	person:BD0002	speech	certain
+MAT 16:15	MAT 16:15	person:BD0002	group:G32	speech	certain
+MAT 16:16	MAT 16:16	person:BP2740	person:BD0002	speech	certain
+MAT 16:17	MAT 16:19	person:BD0002	person:BP2740	speech	certain
+MAT 16:22	MAT 16:22	person:BP2740	person:BD0002	speech	certain
+MAT 16:23	MAT 16:23	person:BD0002	person:BP2740	speech	certain
+MAT 16:24	MAT 16:28	person:BD0002	group:G32	speech	certain
+MAT 17:4	MAT 17:4	person:BP2740	person:BD0002	speech	certain
+MAT 17:5	MAT 17:5	person:BD0001	person:BP2740|person:BP0717|person:BP1674	speech	certain
+MAT 17:7	MAT 17:7	person:BD0002	person:BP2740|person:BP0717|person:BP1674	speech	certain
+MAT 17:9	MAT 17:9	person:BD0002	person:BP2740|person:BP0717|person:BP1674	speech	certain
+MAT 17:10	MAT 17:10	person:BP2740|person:BP0717|person:BP1674	person:BD0002	speech	certain
+MAT 17:11	MAT 17:12	person:BD0002	person:BP2740|person:BP0717|person:BP1674	speech	certain
+MAT 17:15	MAT 17:16	person:BP3140	person:BD0002	prayer	certain
+MAT 17:17	MAT 17:17	person:BD0002	person:BP3140|“la foule”|group:G32	speech	probable
+MAT 17:19	MAT 17:19	group:G32	person:BD0002	speech	certain
+MAT 17:20	MAT 17:20	person:BD0002	group:G32	speech	certain
+MAT 17:20	MAT 17:21	person:BD0002	group:G32	speech	certain
+MAT 17:20	MAT 17:20	group:G32	“cette montagne”	reported_speech	certain
+MAT 17:22	MAT 17:23	person:BD0002	group:G32	speech	certain
+MAT 17:24	MAT 17:24	“ceux qui percevaient les deux drachmes”	person:BP2740	speech	certain
+MAT 17:25	MAT 17:25	person:BP2740	“ceux qui percevaient les deux drachmes”	speech	certain
+MAT 17:25	MAT 17:25	person:BD0002	person:BP2740	speech	certain
+MAT 17:26	MAT 17:26	person:BP2740	person:BD0002	speech	certain
+MAT 17:26	MAT 17:27	person:BD0002	person:BP2740	speech	certain
+MAT 18:1	MAT 18:1	group:G32	person:BD0002	speech	certain
+MAT 18:3	MAT 18:20	person:BD0002	group:G32	speech	certain
+MAT 18:21	MAT 18:21	person:BP2740	person:BD0002	speech	certain
+MAT 18:22	MAT 18:34	person:BD0002	person:BP2740	speech	certain
+MAT 18:26	MAT 18:26	“le serviteur qui devait dix mille talents”	“le roi de la parabole”	reported_speech	certain
+MAT 18:28	MAT 18:28	“le serviteur qui devait dix mille talents”	“le compagnon qui devait cent deniers”	reported_speech	certain
+MAT 18:29	MAT 18:29	“le compagnon qui devait cent deniers”	“le serviteur qui devait dix mille talents”	reported_speech	certain
+MAT 18:32	MAT 18:33	“le roi de la parabole”	“le serviteur qui devait dix mille talents”	reported_speech	certain
+MAT 18:35	MAT 18:35	person:BD0002	group:G32	speech	certain
+MAT 19:3	MAT 19:3	group:G40	person:BD0002	speech	certain
+MAT 19:4	MAT 19:6	person:BD0002	group:G40	speech	certain
+MAT 19:5	MAT 19:5	person:BD0001		scripture_quotation	certain
+MAT 19:7	MAT 19:7	group:G40	person:BD0002	speech	certain
+MAT 19:8	MAT 19:9	person:BD0002	group:G40	speech	certain
+MAT 19:10	MAT 19:10	group:G32	person:BD0002	speech	certain
+MAT 19:11	MAT 19:12	person:BD0002	group:G32	speech	certain
+MAT 19:14	MAT 19:14	person:BD0002	group:G32	speech	certain
+MAT 19:16	MAT 19:16	person:BP3163	person:BD0002	speech	certain
+MAT 19:17	MAT 19:17	person:BD0002	person:BP3163	speech	certain
+MAT 19:18	MAT 19:18	person:BP3163	person:BD0002	speech	certain
+MAT 19:18	MAT 19:19	person:BD0002	person:BP3163	speech	certain
+MAT 19:18	MAT 19:19	person:BD0001		scripture_quotation	certain
+MAT 19:20	MAT 19:20	person:BP3163	person:BD0002	speech	certain
+MAT 19:21	MAT 19:21	person:BD0002	person:BP3163	speech	certain
+MAT 19:23	MAT 19:24	person:BD0002	group:G32	speech	certain
+MAT 19:25	MAT 19:25	group:G32	person:BD0002	speech	certain
+MAT 19:26	MAT 19:26	person:BD0002	group:G32	speech	certain
+MAT 19:27	MAT 19:27	person:BP2740	person:BD0002	speech	certain
+MAT 19:28	MAT 20:16	person:BD0002	group:G32	speech	certain
+MAT 20:4	MAT 20:4	“le maître de la vigne”	“les ouvriers de la troisième heure”	reported_speech	certain
+MAT 20:6	MAT 20:6	“le maître de la vigne”	“les ouvriers de la onzième heure”	reported_speech	certain
+MAT 20:7	MAT 20:7	“les ouvriers de la onzième heure”	“le maître de la vigne”	reported_speech	certain
+MAT 20:7	MAT 20:7	“le maître de la vigne”	“les ouvriers de la onzième heure”	reported_speech	certain
+MAT 20:8	MAT 20:8	“le maître de la vigne”	“son intendant”	reported_speech	certain
+MAT 20:12	MAT 20:12	“les premiers ouvriers”	“le maître de la vigne”	reported_speech	certain
+MAT 20:13	MAT 20:15	“le maître de la vigne”	“l'un des premiers ouvriers”	reported_speech	certain
+MAT 20:18	MAT 20:19	person:BD0002	group:G33	speech	certain
+MAT 20:21	MAT 20:21	person:BD0002	person:BP2109	speech	certain
+MAT 20:21	MAT 20:21	person:BP2109	person:BD0002	prayer	certain
+MAT 20:22	MAT 20:22	person:BD0002	person:BP0717|person:BP1674	speech	certain
+MAT 20:22	MAT 20:22	person:BP0717|person:BP1674	person:BD0002	speech	certain
+MAT 20:23	MAT 20:23	person:BD0002	person:BP0717|person:BP1674	speech	certain
+MAT 20:25	MAT 20:28	person:BD0002	group:G33	speech	probable
+MAT 20:30	MAT 20:30	person:BP3165|person:BP3166	person:BD0002	prayer	certain
+MAT 20:31	MAT 20:31	person:BP3165|person:BP3166	person:BD0002	prayer	certain
+MAT 20:32	MAT 20:32	person:BD0002	person:BP3165|person:BP3166	speech	certain
+MAT 20:33	MAT 20:33	person:BP3165|person:BP3166	person:BD0002	prayer	certain
+MAT 21:2	MAT 21:3	person:BD0002	“les deux disciples envoyés”	speech	certain
+MAT 21:3	MAT 21:3	“les deux disciples envoyés”	“la personne qui les interrogerait”	reported_speech	certain
+MAT 21:5	MAT 21:5	“le prophète”		scripture_quotation	certain
+MAT 21:5	MAT 21:5	“ceux qui doivent porter le message”	“la fille de Sion”	reported_speech	certain
+MAT 21:9	MAT 21:9	“la foule”	person:BD0002	speech	certain
+MAT 21:10	MAT 21:10	“des gens”		speech	disputed
+MAT 21:11	MAT 21:11	“la foule”	“des gens”	speech	certain
+MAT 21:13	MAT 21:13	person:BD0002	“ceux qui vendent dans le temple”|“ceux qui achètent dans le temple”	speech	certain
+MAT 21:13	MAT 21:13	person:BD0001		scripture_quotation	certain
+MAT 21:15	MAT 21:15	“les enfants”	person:BD0002	speech	certain
+MAT 21:16	MAT 21:16	group:G45|group:G42	person:BD0002	speech	certain
+MAT 21:16	MAT 21:16	person:BD0002	group:G45|group:G42	speech	certain
+MAT 21:16	MAT 21:16	person:BD0002	group:G45|group:G42	speech	certain
+MAT 21:16	MAT 21:16	“le psalmiste”	person:BD0001	scripture_quotation	certain
+MAT 21:19	MAT 21:19	person:BD0002	“le figuier”	speech	certain
+MAT 21:20	MAT 21:20	group:G32	person:BD0002	speech	certain
+MAT 21:21	MAT 21:22	person:BD0002	group:G32	speech	certain
+MAT 21:21	MAT 21:21	group:G32	“cette montagne”	reported_speech	certain
+MAT 21:23	MAT 21:23	group:G45|group:G46	person:BD0002	speech	certain
+MAT 21:24	MAT 21:25	person:BD0002	group:G45|group:G46	speech	certain
+MAT 21:25	MAT 21:26	group:G45|group:G46	group:G45|group:G46	speech	certain
+MAT 21:25	MAT 21:25	group:G45|group:G46	person:BD0002	reported_speech	certain
+MAT 21:25	MAT 21:25	person:BD0002	group:G45|group:G46	reported_speech	certain
+MAT 21:26	MAT 21:26	group:G45|group:G46	person:BD0002	reported_speech	certain
+MAT 21:27	MAT 21:27	group:G45|group:G46	person:BD0002	speech	certain
+MAT 21:27	MAT 21:31	person:BD0002	group:G45|group:G46	speech	certain
+MAT 21:28	MAT 21:28	“le père des deux fils”	“son premier fils”	reported_speech	certain
+MAT 21:29	MAT 21:29	“le premier fils”	“le père des deux fils”	reported_speech	certain
+MAT 21:30	MAT 21:30	“le second fils”	“le père des deux fils”	reported_speech	certain
+MAT 21:31	MAT 21:31	group:G45|group:G46	person:BD0002	speech	certain
+MAT 21:31	MAT 21:40	person:BD0002	group:G45|group:G46	speech	certain
+MAT 21:37	MAT 21:37	“le maître de la vigne”		reported_speech	certain
+MAT 21:38	MAT 21:38	“les vignerons”	“les vignerons”	reported_speech	certain
+MAT 21:41	MAT 21:41	group:G45|group:G46	person:BD0002	speech	probable
+MAT 21:42	MAT 21:44	person:BD0002	group:G45|group:G46	speech	probable
+MAT 21:42	MAT 21:42	“le psalmiste”		scripture_quotation	certain
+MAT 22:2	MAT 22:14	person:BD0002	group:G45|group:G40	speech	probable
+MAT 22:4	MAT 22:4	“le roi de la parabole des noces”	“les serviteurs du roi”	reported_speech	certain
+MAT 22:4	MAT 22:4	“le roi de la parabole des noces”	“les conviés aux noces”	reported_speech	certain
+MAT 22:8	MAT 22:9	“le roi de la parabole des noces”	“les serviteurs du roi”	reported_speech	certain
+MAT 22:12	MAT 22:12	“le roi de la parabole des noces”	“l'homme sans habit de noces”	reported_speech	certain
+MAT 22:13	MAT 22:13	“le roi de la parabole des noces”	“les serviteurs du roi”	reported_speech	certain
+MAT 22:16	MAT 22:17	“les disciples des pharisiens”|group:G44	person:BD0002	speech	certain
+MAT 22:18	MAT 22:19	person:BD0002	“les disciples des pharisiens”|group:G44	speech	certain
+MAT 22:20	MAT 22:20	person:BD0002	“les disciples des pharisiens”|group:G44	speech	certain
+MAT 22:21	MAT 22:21	“les disciples des pharisiens”|group:G44	person:BD0002	speech	certain
+MAT 22:21	MAT 22:21	person:BD0002	“les disciples des pharisiens”|group:G44	speech	certain
+MAT 22:24	MAT 22:28	group:G41	person:BD0002	speech	certain
+MAT 22:24	MAT 22:24	“Moïse”		scripture_quotation	certain
+MAT 22:29	MAT 22:32	person:BD0002	group:G41	speech	certain
+MAT 22:32	MAT 22:32	person:BD0001		scripture_quotation	certain
+MAT 22:36	MAT 22:36	person:BP3148	person:BD0002	speech	certain
+MAT 22:37	MAT 22:40	person:BD0002	person:BP3148	speech	certain
+MAT 22:37	MAT 22:37	person:BD0001		scripture_quotation	certain
+MAT 22:39	MAT 22:39	person:BD0001		scripture_quotation	certain
+MAT 22:42	MAT 22:42	person:BD0002	group:G40	speech	certain
+MAT 22:42	MAT 22:42	group:G40	person:BD0002	speech	certain
+MAT 22:43	MAT 22:45	person:BD0002	group:G40	speech	certain
+MAT 22:44	MAT 22:44	“David”		scripture_quotation	certain
+MAT 22:44	MAT 22:44	person:BD0001	person:BD0002	scripture_quotation	certain
+MAT 23:2	MAT 23:12	person:BD0002	“la foule”|group:G32	speech	certain
+MAT 23:7	MAT 23:7	“les hommes qui les saluent”	group:G42|group:G40	reported_speech	certain
+MAT 23:13	MAT 23:36	person:BD0002	group:G42|group:G40	speech	certain
+MAT 23:16	MAT 23:16	group:G42|group:G40		reported_speech	certain
+MAT 23:18	MAT 23:18	group:G42|group:G40		reported_speech	certain
+MAT 23:30	MAT 23:30	group:G42|group:G40		reported_speech	certain
+MAT 23:37	MAT 23:39	person:BD0002	“les habitants de Jérusalem”	speech	certain
+MAT 23:39	MAT 23:39	“les habitants de Jérusalem”	person:BD0002	reported_speech	certain
+MAT 24:2	MAT 24:2	person:BD0002	group:G32	speech	certain
+MAT 24:3	MAT 24:3	group:G32	person:BD0002	speech	certain
+MAT 24:4	MAT 24:15	person:BD0002	group:G32	speech	disputed
+MAT 24:5	MAT 24:5	“ceux qui viendront sous le nom de Jésus”		reported_speech	certain
+MAT 24:15	MAT 24:15	“le narrateur”	“le lecteur”	speech	disputed
+MAT 24:16	MAT 25:46	person:BD0002	group:G32	speech	certain
+MAT 24:23	MAT 24:23	“celui qui ferait cette annonce”	group:G32	reported_speech	certain
+MAT 24:23	MAT 24:23	“celui qui ferait cette annonce”	group:G32	reported_speech	certain
+MAT 24:26	MAT 24:26	“des gens”	group:G32	reported_speech	certain
+MAT 24:26	MAT 24:26	“des gens”	group:G32	reported_speech	certain
+MAT 24:48	MAT 24:48	“le méchant serviteur”		thought	certain
+MAT 25:6	MAT 25:6	“des gens”	“les dix vierges”	reported_speech	certain
+MAT 25:8	MAT 25:8	“les vierges folles”	“les vierges sages”	reported_speech	certain
+MAT 25:9	MAT 25:9	“les vierges sages”	“les vierges folles”	reported_speech	certain
+MAT 25:11	MAT 25:11	“les vierges folles”	“l'époux”	reported_speech	certain
+MAT 25:12	MAT 25:12	“l'époux”	“les vierges folles”	reported_speech	certain
+MAT 25:20	MAT 25:20	“le serviteur qui a reçu cinq talents”	“le maître des serviteurs”	reported_speech	certain
+MAT 25:21	MAT 25:21	“le maître des serviteurs”	“le serviteur qui a reçu cinq talents”	reported_speech	certain
+MAT 25:22	MAT 25:22	“le serviteur qui a reçu deux talents”	“le maître des serviteurs”	reported_speech	certain
+MAT 25:23	MAT 25:23	“le maître des serviteurs”	“le serviteur qui a reçu deux talents”	reported_speech	certain
+MAT 25:24	MAT 25:25	“le serviteur qui a reçu un talent”	“le maître des serviteurs”	reported_speech	certain
+MAT 25:26	MAT 25:27	“le maître des serviteurs”	“le serviteur qui a reçu un talent”	reported_speech	certain
+MAT 25:28	MAT 25:30	“le maître des serviteurs”		reported_speech	disputed
+MAT 25:34	MAT 25:36	person:BD0002	“les justes à la droite du roi”	reported_speech	certain
+MAT 25:37	MAT 25:39	“les justes à la droite du roi”	person:BD0002	reported_speech	certain
+MAT 25:40	MAT 25:40	person:BD0002	“les justes à la droite du roi”	reported_speech	certain
+MAT 25:41	MAT 25:43	person:BD0002	“ceux qui sont à la gauche du roi”	reported_speech	certain
+MAT 25:44	MAT 25:44	“ceux qui sont à la gauche du roi”	person:BD0002	reported_speech	certain
+MAT 25:45	MAT 25:45	person:BD0002	“ceux qui sont à la gauche du roi”	reported_speech	certain
+MAT 26:2	MAT 26:2	person:BD0002	group:G32	speech	certain
+MAT 26:5	MAT 26:5	group:G45|group:G46	group:G45|group:G46	speech	certain
+MAT 26:8	MAT 26:9	group:G32		speech	certain
+MAT 26:10	MAT 26:13	person:BD0002	group:G32	speech	certain
+MAT 26:15	MAT 26:15	person:BP1757	group:G45	speech	certain
+MAT 26:17	MAT 26:17	group:G32	person:BD0002	speech	certain
+MAT 26:18	MAT 26:18	person:BD0002	group:G32	speech	certain
+MAT 26:18	MAT 26:18	group:G32	person:BP3185	reported_speech	certain
+MAT 26:18	MAT 26:18	person:BD0002	person:BP3185	reported_speech	certain
+MAT 26:21	MAT 26:21	person:BD0002	group:G33	speech	certain
+MAT 26:22	MAT 26:22	group:G33	person:BD0002	speech	certain
+MAT 26:23	MAT 26:24	person:BD0002	group:G33	speech	certain
+MAT 26:25	MAT 26:25	person:BP1757	person:BD0002	speech	certain
+MAT 26:25	MAT 26:25	person:BD0002	person:BP1757	speech	certain
+MAT 26:26	MAT 26:26	person:BD0002	group:G33	speech	certain
+MAT 26:27	MAT 26:29	person:BD0002	group:G33	speech	certain
+MAT 26:31	MAT 26:32	person:BD0002	group:G32	speech	certain
+MAT 26:31	MAT 26:31	person:BD0001		scripture_quotation	certain
+MAT 26:33	MAT 26:33	person:BP2740	person:BD0002	speech	certain
+MAT 26:34	MAT 26:34	person:BD0002	person:BP2740	speech	certain
+MAT 26:35	MAT 26:35	person:BP2740	person:BD0002	speech	certain
+MAT 26:36	MAT 26:36	person:BD0002	group:G32	speech	certain
+MAT 26:38	MAT 26:38	person:BD0002	person:BP2740|person:BP0717|person:BP1674	speech	certain
+MAT 26:39	MAT 26:39	person:BD0002	person:BD0001	prayer	certain
+MAT 26:40	MAT 26:41	person:BD0002	person:BP2740|person:BP0717|person:BP1674	speech	certain
+MAT 26:42	MAT 26:42	person:BD0002	person:BD0001	prayer	certain
+MAT 26:45	MAT 26:46	person:BD0002	person:BP2740|person:BP0717|person:BP1674	speech	certain
+MAT 26:48	MAT 26:48	person:BP1757	“la foule envoyée pour saisir Jésus”	reported_speech	certain
+MAT 26:49	MAT 26:49	person:BP1757	person:BD0002	speech	certain
+MAT 26:50	MAT 26:50	person:BD0002	person:BP1757	speech	certain
+MAT 26:52	MAT 26:54	person:BD0002	person:BP2740	speech	probable
+MAT 26:55	MAT 26:56	person:BD0002	“la foule envoyée pour saisir Jésus”	speech	disputed
+MAT 26:61	MAT 26:61	“les deux faux témoins”	group:G47	speech	certain
+MAT 26:61	MAT 26:61	person:BD0002		reported_speech	certain
+MAT 26:62	MAT 26:62	person:BP0532	person:BD0002	speech	certain
+MAT 26:63	MAT 26:63	person:BP0532	person:BD0002	speech	certain
+MAT 26:64	MAT 26:64	person:BD0002	person:BP0532	speech	certain
+MAT 26:64	MAT 26:64	person:BD0002	group:G47	speech	certain
+MAT 26:65	MAT 26:66	person:BP0532	group:G47	speech	certain
+MAT 26:66	MAT 26:66	group:G47	person:BP0532	speech	certain
+MAT 26:68	MAT 26:68	“des gens”	person:BD0002	speech	disputed
+MAT 26:69	MAT 26:69	person:BP3120	person:BP2740	speech	certain
+MAT 26:70	MAT 26:70	person:BP2740	person:BP3120|“ceux qui se trouvaient dans la cour”	speech	certain
+MAT 26:71	MAT 26:71	person:BP3122	“ceux qui se trouvaient dans la cour”	speech	certain
+MAT 26:72	MAT 26:72	person:BP2740	“ceux qui se trouvaient dans la cour”	speech	certain
+MAT 26:73	MAT 26:73	“ceux qui se trouvaient dans la cour”	person:BP2740	speech	certain
+MAT 26:74	MAT 26:74	person:BP2740	“ceux qui se trouvaient dans la cour”	speech	certain
+MAT 26:75	MAT 26:75	person:BD0002	person:BP2740	reported_speech	certain
+MAT 27:4	MAT 27:4	person:BP1757	group:G45|group:G46	speech	certain
+MAT 27:4	MAT 27:4	group:G45|group:G46	person:BP1757	speech	certain
+MAT 27:6	MAT 27:6	group:G45	group:G45	speech	certain
+MAT 27:9	MAT 27:10	“Jérémie, le prophète”		scripture_quotation	certain
+MAT 27:11	MAT 27:11	person:BP2360	person:BD0002	speech	certain
+MAT 27:11	MAT 27:11	person:BD0002	person:BP2360	speech	certain
+MAT 27:13	MAT 27:13	person:BP2360	person:BD0002	speech	certain
+MAT 27:17	MAT 27:17	person:BP2360	“la foule”	speech	certain
+MAT 27:19	MAT 27:19	person:BP3196	person:BP2360	reported_speech	certain
+MAT 27:21	MAT 27:21	person:BP2360	“la foule”	speech	certain
+MAT 27:21	MAT 27:21	“la foule”	person:BP2360	speech	certain
+MAT 27:22	MAT 27:22	person:BP2360	“la foule”	speech	certain
+MAT 27:22	MAT 27:22	“la foule”	person:BP2360	speech	certain
+MAT 27:23	MAT 27:23	person:BP2360	“la foule”	speech	certain
+MAT 27:23	MAT 27:23	“la foule”	person:BP2360	speech	certain
+MAT 27:24	MAT 27:24	person:BP2360	“la foule”	speech	certain
+MAT 27:25	MAT 27:25	“la foule”	person:BP2360	speech	certain
+MAT 27:29	MAT 27:29	“les soldats du gouverneur”	person:BD0002	speech	certain
+MAT 27:35	MAT 27:35	“le prophète”		scripture_quotation	certain
+MAT 27:37	MAT 27:37	“ceux qui rédigent l'inscription”		reported_speech	certain
+MAT 27:40	MAT 27:40	“les passants”	person:BD0002	speech	certain
+MAT 27:42	MAT 27:43	group:G45|group:G42|group:G46	group:G45|group:G42|group:G46	speech	certain
+MAT 27:43	MAT 27:43	person:BD0002		reported_speech	certain
+MAT 27:46	MAT 27:46	person:BD0002	person:BD0001	prayer	certain
+MAT 27:47	MAT 27:47	“quelques-uns de ceux qui étaient là”		speech	certain
+MAT 27:49	MAT 27:49	“les autres personnes présentes”	person:BP3187	speech	probable
+MAT 27:54	MAT 27:54	person:BP3173|“ceux qui gardaient Jésus avec le centenier”		speech	certain
+MAT 27:63	MAT 27:64	group:G45|group:G40	person:BP2360	speech	certain
+MAT 27:63	MAT 27:63	person:BD0002		reported_speech	certain
+MAT 27:64	MAT 27:64	group:G32	“le peuple”	reported_speech	certain
+MAT 27:65	MAT 27:65	person:BP2360	group:G45|group:G40	speech	certain
+MAT 28:5	MAT 28:7	person:BP3189	person:BP1940|person:BP1937	speech	certain
+MAT 28:9	MAT 28:9	person:BD0002	person:BP1940|person:BP1937	speech	certain
+MAT 28:10	MAT 28:10	person:BD0002	person:BP1940|person:BP1937	speech	certain
+MAT 28:13	MAT 28:14	group:G45|group:G46	“les hommes de la garde”	speech	certain
+MAT 28:13	MAT 28:13	“les hommes de la garde”		reported_speech	certain
+MAT 28:18	MAT 28:20	person:BD0002	group:G33	speech	certain
+MRK 1:2	MRK 1:3	“Ésaïe, le prophète”		scripture_quotation	certain
+MRK 1:7	MRK 1:8	person:BP1673	“les habitants de la Judée et de Jérusalem”	speech	certain
+MRK 1:11	MRK 1:11	person:BD0001	person:BD0002	speech	certain
+MRK 1:15	MRK 1:15	person:BD0002		speech	certain
+MRK 1:17	MRK 1:17	person:BD0002	person:BP2740|person:BP0264	speech	certain
+MRK 1:24	MRK 1:24	person:BP3096	person:BD0002	speech	certain
+MRK 1:25	MRK 1:25	person:BD0002	“l'esprit impur”	speech	certain
+MRK 1:27	MRK 1:27	“l'assemblée de la synagogue”	“l'assemblée de la synagogue”	speech	certain
+MRK 1:37	MRK 1:37	person:BP2740|“ceux qui étaient avec Simon”	person:BD0002	speech	certain
+MRK 1:38	MRK 1:38	person:BD0002	person:BP2740|“ceux qui étaient avec Simon”	speech	certain
+MRK 1:40	MRK 1:40	person:BP3097	person:BD0002	prayer	certain
+MRK 1:41	MRK 1:41	person:BD0002	person:BP3097	speech	certain
+MRK 1:44	MRK 1:44	person:BD0002	person:BP3097	speech	certain
+MRK 2:5	MRK 2:5	person:BD0002	person:BP3098	speech	certain
+MRK 2:7	MRK 2:7	group:G42		thought	certain
+MRK 2:8	MRK 2:10	person:BD0002	group:G42	speech	certain
+MRK 2:11	MRK 2:11	person:BD0002	person:BP3098	speech	certain
+MRK 2:12	MRK 2:12	“tous les présents”		speech	certain
+MRK 2:14	MRK 2:14	person:BD0002	person:BP1968	speech	certain
+MRK 2:16	MRK 2:16	group:G42|group:G40	group:G32	speech	certain
+MRK 2:17	MRK 2:17	person:BD0002	group:G42|group:G40	speech	certain
+MRK 2:18	MRK 2:18	“des gens”	person:BD0002	speech	disputed
+MRK 2:19	MRK 2:22	person:BD0002	“des gens”	speech	certain
+MRK 2:24	MRK 2:24	group:G40	person:BD0002	speech	certain
+MRK 2:25	MRK 2:26	person:BD0002	group:G40	speech	certain
+MRK 2:27	MRK 2:28	person:BD0002	group:G40	speech	certain
+MRK 3:3	MRK 3:3	person:BD0002	person:BP3099	speech	certain
+MRK 3:4	MRK 3:4	person:BD0002	group:G40	speech	probable
+MRK 3:5	MRK 3:5	person:BD0002	person:BP3099	speech	certain
+MRK 3:11	MRK 3:11	“les esprits impurs”	person:BD0002	speech	certain
+MRK 3:21	MRK 3:21	group:G38		speech	probable
+MRK 3:22	MRK 3:22	group:G42		speech	certain
+MRK 3:23	MRK 3:29	person:BD0002	group:G42	speech	certain
+MRK 3:32	MRK 3:32	“la foule”	person:BD0002	speech	certain
+MRK 3:33	MRK 3:35	person:BD0002	“la foule”	speech	certain
+MRK 4:3	MRK 4:8	person:BD0002	“la foule”	speech	certain
+MRK 4:9	MRK 4:9	person:BD0002	“la foule”	speech	certain
+MRK 4:11	MRK 4:12	person:BD0002	group:G33|“ceux qui entouraient Jésus”	speech	certain
+MRK 4:13	MRK 4:20	person:BD0002	group:G33|“ceux qui entouraient Jésus”	speech	certain
+MRK 4:21	MRK 4:23	person:BD0002	group:G33|“ceux qui entouraient Jésus”	speech	certain
+MRK 4:24	MRK 4:25	person:BD0002	group:G33|“ceux qui entouraient Jésus”	speech	certain
+MRK 4:26	MRK 4:29	person:BD0002	“la foule”	speech	disputed
+MRK 4:30	MRK 4:32	person:BD0002	“la foule”	speech	disputed
+MRK 4:35	MRK 4:35	person:BD0002	group:G32	speech	certain
+MRK 4:38	MRK 4:38	group:G32	person:BD0002	prayer	certain
+MRK 4:39	MRK 4:39	person:BD0002	“la mer”	speech	certain
+MRK 4:40	MRK 4:40	person:BD0002	group:G32	speech	certain
+MRK 4:41	MRK 4:41	group:G32	group:G32	speech	certain
+MRK 5:7	MRK 5:7	person:BP3133	person:BD0002	prayer	certain
+MRK 5:8	MRK 5:8	person:BD0002	“l'esprit impur”	speech	certain
+MRK 5:9	MRK 5:9	person:BD0002	“l'esprit impur”	speech	certain
+MRK 5:9	MRK 5:9	person:BP3133	person:BD0002	speech	certain
+MRK 5:12	MRK 5:12	“les démons”	person:BD0002	prayer	certain
+MRK 5:19	MRK 5:19	person:BD0002	person:BP3133	speech	certain
+MRK 5:23	MRK 5:23	person:BP0711	person:BD0002	prayer	certain
+MRK 5:28	MRK 5:28	person:BP3136		thought	disputed
+MRK 5:30	MRK 5:30	person:BD0002	“la foule”	speech	certain
+MRK 5:31	MRK 5:31	group:G32	person:BD0002	speech	certain
+MRK 5:31	MRK 5:31	person:BD0002	“la foule”	reported_speech	certain
+MRK 5:34	MRK 5:34	person:BD0002	person:BP3136	speech	certain
+MRK 5:35	MRK 5:35	“des gens de la maison de Jaïrus”	person:BP0711	speech	certain
+MRK 5:36	MRK 5:36	person:BD0002	person:BP0711	speech	certain
+MRK 5:39	MRK 5:39	person:BD0002	“la foule qui pleure”	speech	certain
+MRK 5:41	MRK 5:41	person:BD0002	person:BP3137	speech	certain
+MRK 6:2	MRK 6:3	“les gens de la synagogue”		speech	certain
+MRK 6:4	MRK 6:4	person:BD0002	“les gens de la synagogue”	speech	certain
+MRK 6:10	MRK 6:11	person:BD0002	group:G33	speech	certain
+MRK 6:14	MRK 6:14	person:BP1503		speech	disputed
+MRK 6:15	MRK 6:15	“des gens”		speech	certain
+MRK 6:15	MRK 6:15	“d'autres gens”		speech	certain
+MRK 6:16	MRK 6:16	person:BP1503		speech	certain
+MRK 6:18	MRK 6:18	person:BP1673	person:BP1503	speech	certain
+MRK 6:22	MRK 6:22	person:BP1503	person:BP0982	speech	certain
+MRK 6:23	MRK 6:23	person:BP1503	person:BP0982	speech	certain
+MRK 6:24	MRK 6:24	person:BP0982	person:BP1505	speech	certain
+MRK 6:24	MRK 6:24	person:BP1505	person:BP0982	speech	certain
+MRK 6:25	MRK 6:25	person:BP0982	person:BP1503	speech	certain
+MRK 6:31	MRK 6:31	person:BD0002	group:G33	speech	certain
+MRK 6:35	MRK 6:36	group:G32	person:BD0002	speech	certain
+MRK 6:37	MRK 6:37	person:BD0002	group:G32	speech	certain
+MRK 6:37	MRK 6:37	group:G32	person:BD0002	speech	certain
+MRK 6:38	MRK 6:38	person:BD0002	group:G32	speech	certain
+MRK 6:38	MRK 6:38	group:G32	person:BD0002	speech	certain
+MRK 6:50	MRK 6:50	person:BD0002	group:G32	speech	certain
+MRK 7:5	MRK 7:5	group:G40|group:G42	person:BD0002	speech	certain
+MRK 7:6	MRK 7:8	person:BD0002	group:G40|group:G42	speech	certain
+MRK 7:6	MRK 7:7	“Ésaïe, le prophète”		scripture_quotation	certain
+MRK 7:9	MRK 7:13	person:BD0002	group:G40|group:G42	speech	certain
+MRK 7:10	MRK 7:10	“Moïse”		scripture_quotation	certain
+MRK 7:10	MRK 7:10	“Moïse”		scripture_quotation	certain
+MRK 7:11	MRK 7:11	group:G40|group:G42		reported_speech	certain
+MRK 7:11	MRK 7:11	“celui qui fait cette déclaration”	“son père ou sa mère”	reported_speech	certain
+MRK 7:14	MRK 7:16	person:BD0002	“la foule”	speech	certain
+MRK 7:18	MRK 7:19	person:BD0002	group:G32	speech	certain
+MRK 7:20	MRK 7:23	person:BD0002	group:G32	speech	certain
+MRK 7:27	MRK 7:27	person:BD0002	person:BP3178	speech	certain
+MRK 7:28	MRK 7:28	person:BP3178	person:BD0002	speech	certain
+MRK 7:29	MRK 7:29	person:BD0002	person:BP3178	speech	certain
+MRK 7:34	MRK 7:34	person:BD0002	person:BP3180	speech	certain
+MRK 7:37	MRK 7:37	“ceux qui publient la guérison”		speech	probable
+MRK 8:2	MRK 8:3	person:BD0002	group:G32	speech	certain
+MRK 8:4	MRK 8:4	group:G32	person:BD0002	speech	certain
+MRK 8:5	MRK 8:5	person:BD0002	group:G32	speech	certain
+MRK 8:5	MRK 8:5	group:G32	person:BD0002	speech	certain
+MRK 8:12	MRK 8:12	person:BD0002	group:G40	speech	certain
+MRK 8:15	MRK 8:15	person:BD0002	group:G32	speech	certain
+MRK 8:16	MRK 8:16	group:G32	group:G32	speech	certain
+MRK 8:17	MRK 8:19	person:BD0002	group:G32	speech	certain
+MRK 8:19	MRK 8:19	group:G32	person:BD0002	speech	certain
+MRK 8:20	MRK 8:20	person:BD0002	group:G32	speech	certain
+MRK 8:20	MRK 8:20	group:G32	person:BD0002	speech	certain
+MRK 8:21	MRK 8:21	person:BD0002	group:G32	speech	certain
+MRK 8:24	MRK 8:24	person:BP3181	person:BD0002	speech	certain
+MRK 8:26	MRK 8:26	person:BD0002	person:BP3181	speech	certain
+MRK 8:27	MRK 8:27	person:BD0002	group:G32	speech	certain
+MRK 8:28	MRK 8:28	group:G32	person:BD0002	speech	certain
+MRK 8:29	MRK 8:29	person:BD0002	group:G32	speech	certain
+MRK 8:29	MRK 8:29	person:BP2740	person:BD0002	speech	certain
+MRK 8:33	MRK 8:33	person:BD0002	person:BP2740	speech	certain
+MRK 8:34	MRK 8:38	person:BD0002	“la foule”|group:G32	speech	certain
+MRK 9:1	MRK 9:1	person:BD0002	“la foule”|group:G32	speech	certain
+MRK 9:5	MRK 9:5	person:BP2740	person:BD0002	speech	certain
+MRK 9:7	MRK 9:7	person:BD0001	person:BP2740|person:BP0717|person:BP1674	speech	certain
+MRK 9:11	MRK 9:11	person:BP2740|person:BP0717|person:BP1674	person:BD0002	speech	certain
+MRK 9:12	MRK 9:13	person:BD0002	person:BP2740|person:BP0717|person:BP1674	speech	certain
+MRK 9:16	MRK 9:16	person:BD0002	group:G42	speech	disputed
+MRK 9:17	MRK 9:18	person:BP3140	person:BD0002	speech	certain
+MRK 9:19	MRK 9:19	person:BD0002	person:BP3140|group:G32|“la foule”	speech	probable
+MRK 9:21	MRK 9:21	person:BD0002	person:BP3140	speech	certain
+MRK 9:21	MRK 9:22	person:BP3140	person:BD0002	prayer	certain
+MRK 9:23	MRK 9:23	person:BD0002	person:BP3140	speech	certain
+MRK 9:24	MRK 9:24	person:BP3140	person:BD0002	prayer	certain
+MRK 9:25	MRK 9:25	person:BD0002	“l'esprit muet et sourd”	speech	certain
+MRK 9:28	MRK 9:28	group:G32	person:BD0002	speech	certain
+MRK 9:29	MRK 9:29	person:BD0002	group:G32	speech	certain
+MRK 9:31	MRK 9:31	person:BD0002	group:G32	speech	certain
+MRK 9:33	MRK 9:33	person:BD0002	group:G32	speech	certain
+MRK 9:35	MRK 9:35	person:BD0002	group:G33	speech	certain
+MRK 9:37	MRK 9:37	person:BD0002	group:G33	speech	certain
+MRK 9:38	MRK 9:38	person:BP1674	person:BD0002	speech	certain
+MRK 9:39	MRK 9:50	person:BD0002	group:G33	speech	certain
+MRK 10:3	MRK 10:3	person:BD0002	group:G40	speech	certain
+MRK 10:4	MRK 10:4	group:G40	person:BD0002	speech	certain
+MRK 10:5	MRK 10:9	person:BD0002	group:G40	speech	certain
+MRK 10:7	MRK 10:8	“l'auteur du récit de la création”		scripture_quotation	certain
+MRK 10:11	MRK 10:12	person:BD0002	group:G32	speech	certain
+MRK 10:14	MRK 10:15	person:BD0002	group:G32	speech	certain
+MRK 10:17	MRK 10:17	person:BP3163	person:BD0002	speech	certain
+MRK 10:18	MRK 10:19	person:BD0002	person:BP3163	speech	certain
+MRK 10:19	MRK 10:19	person:BD0001		scripture_quotation	certain
+MRK 10:19	MRK 10:19	person:BD0001		scripture_quotation	certain
+MRK 10:20	MRK 10:20	person:BP3163	person:BD0002	speech	certain
+MRK 10:21	MRK 10:21	person:BD0002	person:BP3163	speech	certain
+MRK 10:23	MRK 10:23	person:BD0002	group:G32	speech	certain
+MRK 10:24	MRK 10:25	person:BD0002	group:G32	speech	certain
+MRK 10:26	MRK 10:26	group:G32	group:G32	speech	certain
+MRK 10:27	MRK 10:27	person:BD0002	group:G32	speech	certain
+MRK 10:28	MRK 10:28	person:BP2740	person:BD0002	speech	certain
+MRK 10:29	MRK 10:31	person:BD0002	group:G32	speech	certain
+MRK 10:33	MRK 10:34	person:BD0002	group:G33	speech	certain
+MRK 10:35	MRK 10:35	person:BP0717|person:BP1674	person:BD0002	speech	certain
+MRK 10:36	MRK 10:36	person:BD0002	person:BP0717|person:BP1674	speech	certain
+MRK 10:37	MRK 10:37	person:BP0717|person:BP1674	person:BD0002	prayer	certain
+MRK 10:38	MRK 10:38	person:BD0002	person:BP0717|person:BP1674	speech	certain
+MRK 10:39	MRK 10:39	person:BP0717|person:BP1674	person:BD0002	speech	certain
+MRK 10:39	MRK 10:40	person:BD0002	person:BP0717|person:BP1674	speech	certain
+MRK 10:42	MRK 10:45	person:BD0002	group:G33	speech	probable
+MRK 10:47	MRK 10:47	person:BP0406	person:BD0002	prayer	certain
+MRK 10:48	MRK 10:48	person:BP0406	person:BD0002	prayer	certain
+MRK 10:49	MRK 10:49	person:BD0002	“des gens”	speech	disputed
+MRK 10:49	MRK 10:49	“des gens”	person:BP0406	speech	disputed
+MRK 10:51	MRK 10:51	person:BD0002	person:BP0406	speech	certain
+MRK 10:51	MRK 10:51	person:BP0406	person:BD0002	prayer	certain
+MRK 10:52	MRK 10:52	person:BD0002	person:BP0406	speech	certain
+MRK 11:2	MRK 11:3	person:BD0002	“les deux disciples envoyés”	speech	certain
+MRK 11:3	MRK 11:3	“celui qui les interrogerait”	“les deux disciples envoyés”	reported_speech	certain
+MRK 11:3	MRK 11:3	“les deux disciples envoyés”	“celui qui les interrogerait”	reported_speech	certain
+MRK 11:5	MRK 11:5	“des gens”	“les deux disciples envoyés”	speech	certain
+MRK 11:9	MRK 11:10	“la foule”	person:BD0002	speech	certain
+MRK 11:14	MRK 11:14	person:BD0002	“le figuier”	speech	certain
+MRK 11:17	MRK 11:17	person:BD0002	“la foule”	speech	probable
+MRK 11:17	MRK 11:17	person:BD0001		scripture_quotation	certain
+MRK 11:21	MRK 11:21	person:BP2740	person:BD0002	speech	certain
+MRK 11:22	MRK 11:26	person:BD0002	group:G32	speech	certain
+MRK 11:23	MRK 11:23	“celui qui parlerait avec foi”	“cette montagne”	reported_speech	certain
+MRK 11:28	MRK 11:28	group:G45|group:G42|group:G46	person:BD0002	speech	certain
+MRK 11:29	MRK 11:30	person:BD0002	group:G45|group:G42|group:G46	speech	certain
+MRK 11:31	MRK 11:32	group:G45|group:G42|group:G46	group:G45|group:G42|group:G46	speech	certain
+MRK 11:31	MRK 11:31	group:G45|group:G42|group:G46	person:BD0002	reported_speech	certain
+MRK 11:31	MRK 11:31	person:BD0002	group:G45|group:G42|group:G46	reported_speech	certain
+MRK 11:32	MRK 11:32	group:G45|group:G42|group:G46	person:BD0002	reported_speech	certain
+MRK 11:33	MRK 11:33	group:G45|group:G42|group:G46	person:BD0002	speech	certain
+MRK 11:33	MRK 11:33	person:BD0002	group:G45|group:G42|group:G46	speech	certain
+MRK 12:1	MRK 12:11	person:BD0002	group:G45|group:G42|group:G46	speech	certain
+MRK 12:6	MRK 12:6	“le maître de la vigne”		reported_speech	certain
+MRK 12:7	MRK 12:7	“les vignerons”	“les vignerons”	reported_speech	certain
+MRK 12:10	MRK 12:11	“le psalmiste”		scripture_quotation	certain
+MRK 12:14	MRK 12:14	group:G40|group:G44	person:BD0002	speech	certain
+MRK 12:15	MRK 12:15	person:BD0002	group:G40|group:G44	speech	certain
+MRK 12:16	MRK 12:16	person:BD0002	group:G40|group:G44	speech	certain
+MRK 12:16	MRK 12:16	group:G40|group:G44	person:BD0002	speech	certain
+MRK 12:17	MRK 12:17	person:BD0002	group:G40|group:G44	speech	certain
+MRK 12:19	MRK 12:23	group:G41	person:BD0002	speech	certain
+MRK 12:19	MRK 12:19	“Moïse”		scripture_quotation	certain
+MRK 12:24	MRK 12:27	person:BD0002	group:G41	speech	certain
+MRK 12:26	MRK 12:26	person:BD0001	person:BP2105	scripture_quotation	certain
+MRK 12:28	MRK 12:28	person:BP3148	person:BD0002	speech	certain
+MRK 12:29	MRK 12:31	person:BD0002	person:BP3148	speech	certain
+MRK 12:29	MRK 12:29	“Moïse”	group:G50	scripture_quotation	certain
+MRK 12:30	MRK 12:30	“Moïse”	group:G50	scripture_quotation	certain
+MRK 12:31	MRK 12:31	person:BD0001		scripture_quotation	certain
+MRK 12:32	MRK 12:33	person:BP3148	person:BD0002	speech	certain
+MRK 12:34	MRK 12:34	person:BD0002	person:BP3148	speech	certain
+MRK 12:35	MRK 12:37	person:BD0002	“la foule”	speech	probable
+MRK 12:36	MRK 12:36	“David”		scripture_quotation	certain
+MRK 12:36	MRK 12:36	person:BD0001	person:BD0002	scripture_quotation	certain
+MRK 12:38	MRK 12:40	person:BD0002	“la foule”	speech	certain
+MRK 12:43	MRK 12:44	person:BD0002	group:G32	speech	certain
+MRK 13:1	MRK 13:1	person:BP3182	person:BD0002	speech	certain
+MRK 13:2	MRK 13:2	person:BD0002	person:BP3182	speech	certain
+MRK 13:4	MRK 13:4	person:BP2740|person:BP0717|person:BP1674|person:BP0264	person:BD0002	speech	certain
+MRK 13:5	MRK 13:14	person:BD0002	person:BP2740|person:BP0717|person:BP1674|person:BP0264	speech	disputed
+MRK 13:6	MRK 13:6	“ceux qui viendront sous le nom de Jésus”		reported_speech	certain
+MRK 13:14	MRK 13:14	“le narrateur”	“le lecteur”	speech	disputed
+MRK 13:14	MRK 13:37	person:BD0002	person:BP2740|person:BP0717|person:BP1674|person:BP0264	speech	certain
+MRK 13:21	MRK 13:21	“celui qui ferait cette annonce”	person:BP2740|person:BP0717|person:BP1674|person:BP0264	reported_speech	certain
+MRK 13:21	MRK 13:21	“celui qui ferait cette annonce”	person:BP2740|person:BP0717|person:BP1674|person:BP0264	reported_speech	certain
+MRK 14:2	MRK 14:2	group:G45|group:G42	group:G45|group:G42	speech	certain
+MRK 14:4	MRK 14:5	“quelques-uns des présents”	“quelques-uns des présents”	speech	certain
+MRK 14:6	MRK 14:9	person:BD0002	“quelques-uns des présents”	speech	certain
+MRK 14:12	MRK 14:12	group:G32	person:BD0002	speech	certain
+MRK 14:13	MRK 14:15	person:BD0002	“les deux disciples envoyés”	speech	certain
+MRK 14:14	MRK 14:14	“les deux disciples envoyés”	person:BP3185	reported_speech	certain
+MRK 14:14	MRK 14:14	person:BD0002	person:BP3185	reported_speech	certain
+MRK 14:18	MRK 14:18	person:BD0002	group:G33	speech	certain
+MRK 14:19	MRK 14:19	group:G33	person:BD0002	speech	certain
+MRK 14:20	MRK 14:21	person:BD0002	group:G33	speech	certain
+MRK 14:22	MRK 14:22	person:BD0002	group:G33	speech	certain
+MRK 14:24	MRK 14:25	person:BD0002	group:G33	speech	certain
+MRK 14:27	MRK 14:28	person:BD0002	group:G32	speech	certain
+MRK 14:27	MRK 14:27	person:BD0001		scripture_quotation	certain
+MRK 14:29	MRK 14:29	person:BP2740	person:BD0002	speech	certain
+MRK 14:30	MRK 14:30	person:BD0002	person:BP2740	speech	certain
+MRK 14:31	MRK 14:31	person:BP2740	person:BD0002	speech	certain
+MRK 14:32	MRK 14:32	person:BD0002	group:G32	speech	certain
+MRK 14:34	MRK 14:34	person:BD0002	person:BP2740|person:BP0717|person:BP1674	speech	certain
+MRK 14:36	MRK 14:36	person:BD0002	person:BD0001	prayer	certain
+MRK 14:37	MRK 14:37	person:BD0002	person:BP2740	speech	certain
+MRK 14:38	MRK 14:38	person:BD0002	person:BP2740|person:BP0717|person:BP1674	speech	certain
+MRK 14:41	MRK 14:42	person:BD0002	person:BP2740|person:BP0717|person:BP1674	speech	certain
+MRK 14:44	MRK 14:44	person:BP1757	“la foule envoyée pour saisir Jésus”	reported_speech	certain
+MRK 14:45	MRK 14:45	person:BP1757	person:BD0002	speech	certain
+MRK 14:48	MRK 14:49	person:BD0002	“la foule envoyée pour saisir Jésus”	speech	certain
+MRK 14:58	MRK 14:58	“quelques faux témoins”	group:G47	speech	certain
+MRK 14:58	MRK 14:58	person:BD0002		reported_speech	certain
+MRK 14:60	MRK 14:60	person:BP0532	person:BD0002	speech	probable
+MRK 14:61	MRK 14:61	person:BP0532	person:BD0002	speech	probable
+MRK 14:62	MRK 14:62	person:BD0002	person:BP0532	speech	certain
+MRK 14:62	MRK 14:62	person:BD0002	group:G47	speech	certain
+MRK 14:63	MRK 14:64	person:BP0532	group:G47	speech	probable
+MRK 14:65	MRK 14:65	“des gens”	person:BD0002	speech	certain
+MRK 14:67	MRK 14:67	person:BP3120	person:BP2740	speech	certain
+MRK 14:68	MRK 14:68	person:BP2740	person:BP3120	speech	certain
+MRK 14:69	MRK 14:69	person:BP3120	“les gens présents”	speech	certain
+MRK 14:70	MRK 14:70	“les gens présents”	person:BP2740	speech	certain
+MRK 14:71	MRK 14:71	person:BP2740	“les gens présents”	speech	certain
+MRK 14:72	MRK 14:72	person:BD0002	person:BP2740	reported_speech	certain
+MRK 15:2	MRK 15:2	person:BP2360	person:BD0002	speech	certain
+MRK 15:2	MRK 15:2	person:BD0002	person:BP2360	speech	certain
+MRK 15:4	MRK 15:4	person:BP2360	person:BD0002	speech	certain
+MRK 15:9	MRK 15:9	person:BP2360	“la foule”	speech	certain
+MRK 15:12	MRK 15:12	person:BP2360	“la foule”	speech	certain
+MRK 15:13	MRK 15:13	“la foule”	person:BP2360	speech	certain
+MRK 15:14	MRK 15:14	person:BP2360	“la foule”	speech	certain
+MRK 15:14	MRK 15:14	“la foule”	person:BP2360	speech	certain
+MRK 15:18	MRK 15:18	“les soldats”	person:BD0002	speech	certain
+MRK 15:26	MRK 15:26	“ceux qui rédigent l'inscription”		reported_speech	certain
+MRK 15:28	MRK 15:28	“le prophète”		scripture_quotation	certain
+MRK 15:29	MRK 15:30	“les passants”	person:BD0002	speech	certain
+MRK 15:31	MRK 15:32	group:G45|group:G42	group:G45|group:G42	speech	certain
+MRK 15:34	MRK 15:34	person:BD0002	person:BD0001	prayer	certain
+MRK 15:35	MRK 15:35	“quelques-uns de ceux qui étaient là”		speech	certain
+MRK 15:36	MRK 15:36	person:BP3187	“ceux qui étaient là”	speech	certain
+MRK 15:39	MRK 15:39	person:BP3173		speech	certain
+MRK 16:3	MRK 16:3	person:BP1940|person:BP1937|person:BP2459	person:BP1940|person:BP1937|person:BP2459	speech	certain
+MRK 16:6	MRK 16:7	person:BP3188	person:BP1940|person:BP1937|person:BP2459	speech	certain
+MRK 16:15	MRK 16:18	person:BD0002	group:G33	speech	certain
+LUK 1:13	LUK 1:17	person:BP1260	person:BP2940	speech	certain
+LUK 1:18	LUK 1:18	person:BP2940	person:BP1260	speech	certain
+LUK 1:19	LUK 1:20	person:BP1260	person:BP2940	speech	certain
+LUK 1:25	LUK 1:25	person:BP1151		speech	certain
+LUK 1:28	LUK 1:28	person:BP1260	person:BP1935	speech	certain
+LUK 1:30	LUK 1:33	person:BP1260	person:BP1935	speech	certain
+LUK 1:34	LUK 1:34	person:BP1935	person:BP1260	speech	certain
+LUK 1:35	LUK 1:37	person:BP1260	person:BP1935	speech	certain
+LUK 1:38	LUK 1:38	person:BP1935	person:BP1260	speech	certain
+LUK 1:42	LUK 1:45	person:BP1151	person:BP1935	speech	certain
+LUK 1:46	LUK 1:55	person:BP1935		speech	certain
+LUK 1:60	LUK 1:60	person:BP1151	“ses voisins et ses parents”	speech	certain
+LUK 1:61	LUK 1:61	“ses voisins et ses parents”	person:BP1151	speech	certain
+LUK 1:63	LUK 1:63	person:BP2940	“ses voisins et ses parents”	reported_speech	certain
+LUK 1:66	LUK 1:66	“ceux qui apprennent la nouvelle”		speech	disputed
+LUK 1:68	LUK 1:75	person:BP2940		speech	certain
+LUK 1:76	LUK 1:79	person:BP2940	person:BP1673	speech	certain
+LUK 2:10	LUK 2:12	person:BP3126	group:G62	speech	certain
+LUK 2:14	LUK 2:14	“la multitude de l'armée céleste”	person:BD0001	prayer	certain
+LUK 2:15	LUK 2:15	group:G62	group:G62	speech	certain
+LUK 2:23	LUK 2:23	person:BD0001		scripture_quotation	certain
+LUK 2:29	LUK 2:32	person:BP2737	person:BD0001	prayer	certain
+LUK 2:34	LUK 2:35	person:BP2737	person:BP1935	speech	certain
+LUK 2:48	LUK 2:48	person:BP1935	person:BD0002	speech	certain
+LUK 2:49	LUK 2:49	person:BD0002	person:BP1712|person:BP1935	speech	certain
+LUK 3:4	LUK 3:6	“Ésaïe, le prophète”		scripture_quotation	certain
+LUK 3:4	LUK 3:6	“celui qui crie dans le désert”		scripture_quotation	certain
+LUK 3:7	LUK 3:9	person:BP1673	“la foule”	speech	certain
+LUK 3:8	LUK 3:8	“la foule”		reported_speech	certain
+LUK 3:10	LUK 3:10	“la foule”	person:BP1673	speech	certain
+LUK 3:11	LUK 3:11	person:BP1673	“la foule”	speech	certain
+LUK 3:12	LUK 3:12	group:G60	person:BP1673	speech	certain
+LUK 3:13	LUK 3:13	person:BP1673	group:G60	speech	certain
+LUK 3:14	LUK 3:14	“les soldats”	person:BP1673	speech	certain
+LUK 3:14	LUK 3:14	person:BP1673	“les soldats”	speech	certain
+LUK 3:16	LUK 3:17	person:BP1673	“la foule”|group:G60|“les soldats”	speech	certain
+LUK 3:22	LUK 3:22	person:BD0001	person:BD0002	speech	certain
+LUK 4:3	LUK 4:3	person:BP2471	person:BD0002	speech	certain
+LUK 4:4	LUK 4:4	person:BD0002	person:BP2471	speech	certain
+LUK 4:4	LUK 4:4	“l'auteur du texte de la Loi cité”		scripture_quotation	certain
+LUK 4:6	LUK 4:7	person:BP2471	person:BD0002	speech	certain
+LUK 4:8	LUK 4:8	person:BD0002	person:BP2471	speech	certain
+LUK 4:8	LUK 4:8	“l'auteur du texte de la Loi cité”		scripture_quotation	certain
+LUK 4:9	LUK 4:11	person:BP2471	person:BD0002	speech	certain
+LUK 4:10	LUK 4:10	“le psalmiste”		scripture_quotation	certain
+LUK 4:11	LUK 4:11	“le psalmiste”		scripture_quotation	certain
+LUK 4:12	LUK 4:12	person:BD0002	person:BP2471	speech	certain
+LUK 4:12	LUK 4:12	“l'auteur du texte de la Loi cité”		scripture_quotation	certain
+LUK 4:18	LUK 4:19	person:BD0002	“l'assemblée de la synagogue”	speech	certain
+LUK 4:18	LUK 4:19	“Ésaïe, le prophète”		scripture_quotation	certain
+LUK 4:21	LUK 4:21	person:BD0002	“l'assemblée de la synagogue”	speech	certain
+LUK 4:22	LUK 4:22	“l'assemblée de la synagogue”		speech	certain
+LUK 4:23	LUK 4:23	person:BD0002	“l'assemblée de la synagogue”	speech	certain
+LUK 4:23	LUK 4:23	“l'assemblée de la synagogue”	person:BD0002	reported_speech	certain
+LUK 4:23	LUK 4:23	“l'assemblée de la synagogue”	person:BD0002	reported_speech	certain
+LUK 4:24	LUK 4:27	person:BD0002	“l'assemblée de la synagogue”	speech	certain
+LUK 4:34	LUK 4:34	person:BP3096	person:BD0002	speech	certain
+LUK 4:35	LUK 4:35	person:BD0002	“l'esprit impur”	speech	certain
+LUK 4:36	LUK 4:36	“l'assemblée de la synagogue”	“l'assemblée de la synagogue”	speech	certain
+LUK 4:41	LUK 4:41	“les démons”	person:BD0002	speech	certain
+LUK 4:43	LUK 4:43	person:BD0002	“la foule”	speech	certain
+LUK 5:4	LUK 5:4	person:BD0002	person:BP2740	speech	certain
+LUK 5:5	LUK 5:5	person:BP2740	person:BD0002	speech	certain
+LUK 5:8	LUK 5:8	person:BP2740	person:BD0002	prayer	certain
+LUK 5:10	LUK 5:10	person:BD0002	person:BP2740	speech	certain
+LUK 5:12	LUK 5:12	person:BP3097	person:BD0002	prayer	certain
+LUK 5:13	LUK 5:13	person:BD0002	person:BP3097	speech	certain
+LUK 5:14	LUK 5:14	person:BD0002	person:BP3097	speech	certain
+LUK 5:20	LUK 5:20	person:BD0002	person:BP3098	speech	certain
+LUK 5:21	LUK 5:21	group:G42|group:G40		thought	probable
+LUK 5:22	LUK 5:24	person:BD0002	group:G42|group:G40	speech	certain
+LUK 5:23	LUK 5:23	person:BD0002	person:BP3098	reported_speech	certain
+LUK 5:23	LUK 5:23	person:BD0002	person:BP3098	reported_speech	certain
+LUK 5:24	LUK 5:24	person:BD0002	person:BP3098	speech	certain
+LUK 5:26	LUK 5:26	“tous les présents”		speech	certain
+LUK 5:27	LUK 5:27	person:BD0002	person:BP1968	speech	certain
+LUK 5:30	LUK 5:30	group:G40|group:G42	group:G32	speech	certain
+LUK 5:31	LUK 5:32	person:BD0002	group:G40|group:G42	speech	certain
+LUK 5:33	LUK 5:33	“des gens”	person:BD0002	speech	disputed
+LUK 5:34	LUK 5:35	person:BD0002	“des gens”	speech	certain
+LUK 5:36	LUK 5:39	person:BD0002	“des gens”	speech	certain
+LUK 5:39	LUK 5:39	“celui qui a bu du vin vieux”		reported_speech	certain
+LUK 6:2	LUK 6:2	group:G40	group:G32	speech	certain
+LUK 6:3	LUK 6:4	person:BD0002	group:G40	speech	certain
+LUK 6:5	LUK 6:5	person:BD0002	group:G40	speech	certain
+LUK 6:8	LUK 6:8	person:BD0002	person:BP3099	speech	certain
+LUK 6:9	LUK 6:9	person:BD0002	group:G42|group:G40	speech	certain
+LUK 6:10	LUK 6:10	person:BD0002	person:BP3099	speech	certain
+LUK 6:20	LUK 6:26	person:BD0002	group:G32	speech	certain
+LUK 6:27	LUK 6:38	person:BD0002	group:G32|“la foule”	speech	probable
+LUK 6:39	LUK 6:49	person:BD0002	group:G32|“la foule”	speech	certain
+LUK 6:42	LUK 6:42	“celui qui a une poutre dans son œil”	“son frère”	reported_speech	certain
+LUK 6:46	LUK 6:46	“ceux qui appellent Jésus Seigneur”	person:BD0002	reported_speech	certain
+LUK 7:4	LUK 7:5	“les anciens des Juifs envoyés par le centenier”	person:BD0002	prayer	certain
+LUK 7:6	LUK 7:8	“les amis du centenier”	person:BD0002	speech	certain
+LUK 7:6	LUK 7:8	person:BP3128	person:BD0002	reported_speech	certain
+LUK 7:8	LUK 7:8	person:BP3128	“un de ses soldats”	reported_speech	certain
+LUK 7:8	LUK 7:8	person:BP3128	“un autre de ses soldats”	reported_speech	certain
+LUK 7:8	LUK 7:8	person:BP3128	“son serviteur dans l'exemple”	reported_speech	certain
+LUK 7:9	LUK 7:9	person:BD0002	“la foule”	speech	certain
+LUK 7:13	LUK 7:13	person:BD0002	person:BP3130	speech	certain
+LUK 7:14	LUK 7:14	person:BD0002	person:BP3131	speech	certain
+LUK 7:16	LUK 7:16	“tous les présents”		speech	certain
+LUK 7:19	LUK 7:19	person:BP1673	person:BD0002	reported_speech	certain
+LUK 7:20	LUK 7:20	“les deux disciples envoyés par Jean”	person:BD0002	speech	certain
+LUK 7:20	LUK 7:20	person:BP1673	person:BD0002	reported_speech	certain
+LUK 7:22	LUK 7:23	person:BD0002	“les deux disciples envoyés par Jean”	speech	certain
+LUK 7:24	LUK 7:28	person:BD0002	“la foule”	speech	disputed
+LUK 7:27	LUK 7:27	person:BD0001		scripture_quotation	certain
+LUK 7:31	LUK 7:35	person:BD0002	“la foule”	speech	disputed
+LUK 7:32	LUK 7:32	“les enfants sur la place publique”	“les autres enfants”	reported_speech	certain
+LUK 7:33	LUK 7:33	“les gens de cette génération”		reported_speech	certain
+LUK 7:34	LUK 7:34	“les gens de cette génération”		reported_speech	certain
+LUK 7:39	LUK 7:39	“Simon, le pharisien”		thought	certain
+LUK 7:40	LUK 7:40	person:BD0002	“Simon, le pharisien”	speech	certain
+LUK 7:40	LUK 7:40	“Simon, le pharisien”	person:BD0002	speech	certain
+LUK 7:41	LUK 7:42	person:BD0002	“Simon, le pharisien”	speech	certain
+LUK 7:43	LUK 7:43	“Simon, le pharisien”	person:BD0002	speech	certain
+LUK 7:43	LUK 7:43	person:BD0002	“Simon, le pharisien”	speech	certain
+LUK 7:44	LUK 7:47	person:BD0002	“Simon, le pharisien”	speech	certain
+LUK 7:48	LUK 7:48	person:BD0002	person:BP3132	speech	certain
+LUK 7:49	LUK 7:49	“ceux qui sont à table avec Jésus”		thought	certain
+LUK 7:50	LUK 7:50	person:BD0002	person:BP3132	speech	certain
+LUK 8:5	LUK 8:8	person:BD0002	“la foule”	speech	certain
+LUK 8:8	LUK 8:8	person:BD0002	“la foule”	speech	certain
+LUK 8:10	LUK 8:18	person:BD0002	group:G32	speech	certain
+LUK 8:20	LUK 8:20	“des gens”	person:BD0002	speech	certain
+LUK 8:21	LUK 8:21	person:BD0002	“des gens”	speech	probable
+LUK 8:22	LUK 8:22	person:BD0002	group:G32	speech	certain
+LUK 8:24	LUK 8:24	group:G32	person:BD0002	prayer	certain
+LUK 8:25	LUK 8:25	person:BD0002	group:G32	speech	certain
+LUK 8:25	LUK 8:25	group:G32	group:G32	speech	certain
+LUK 8:28	LUK 8:28	person:BP3133	person:BD0002	prayer	certain
+LUK 8:30	LUK 8:30	person:BD0002	“l'esprit impur”	speech	certain
+LUK 8:30	LUK 8:30	person:BP3133	person:BD0002	speech	certain
+LUK 8:39	LUK 8:39	person:BD0002	person:BP3133	speech	certain
+LUK 8:45	LUK 8:45	person:BD0002	“la foule”	speech	certain
+LUK 8:45	LUK 8:45	person:BP2740|“ceux qui étaient avec Pierre”	person:BD0002	speech	certain
+LUK 8:45	LUK 8:45	person:BD0002	“la foule”	reported_speech	certain
+LUK 8:46	LUK 8:46	person:BD0002	person:BP2740|“ceux qui étaient avec Pierre”	speech	certain
+LUK 8:48	LUK 8:48	person:BD0002	person:BP3136	speech	certain
+LUK 8:49	LUK 8:49	person:BP3139	person:BP0711	speech	certain
+LUK 8:50	LUK 8:50	person:BD0002	person:BP0711	speech	certain
+LUK 8:52	LUK 8:52	person:BD0002	“ceux qui pleurent”	speech	certain
+LUK 8:54	LUK 8:54	person:BD0002	person:BP3137	speech	certain
+LUK 9:3	LUK 9:5	person:BD0002	group:G33	speech	certain
+LUK 9:9	LUK 9:9	person:BP1503		speech	certain
+LUK 9:12	LUK 9:12	group:G33	person:BD0002	speech	certain
+LUK 9:13	LUK 9:13	person:BD0002	group:G33	speech	certain
+LUK 9:13	LUK 9:13	group:G33	person:BD0002	speech	certain
+LUK 9:14	LUK 9:14	person:BD0002	group:G32	speech	certain
+LUK 9:18	LUK 9:18	person:BD0002	group:G32	speech	certain
+LUK 9:19	LUK 9:19	group:G32	person:BD0002	speech	certain
+LUK 9:20	LUK 9:20	person:BD0002	group:G32	speech	certain
+LUK 9:20	LUK 9:20	person:BP2740	person:BD0002	speech	certain
+LUK 9:23	LUK 9:27	person:BD0002	group:G32	speech	probable
+LUK 9:33	LUK 9:33	person:BP2740	person:BD0002	speech	certain
+LUK 9:35	LUK 9:35	person:BD0001	person:BP2740|person:BP1674|person:BP0717	speech	certain
+LUK 9:38	LUK 9:40	person:BP3140	person:BD0002	prayer	certain
+LUK 9:41	LUK 9:41	person:BD0002	“la foule”|group:G32|person:BP3140	speech	probable
+LUK 9:41	LUK 9:41	person:BD0002	person:BP3140	speech	certain
+LUK 9:44	LUK 9:44	person:BD0002	group:G32	speech	certain
+LUK 9:48	LUK 9:48	person:BD0002	group:G32	speech	certain
+LUK 9:49	LUK 9:49	person:BP1674	person:BD0002	speech	certain
+LUK 9:50	LUK 9:50	person:BD0002	group:G32	speech	certain
+LUK 9:54	LUK 9:54	person:BP0717|person:BP1674	person:BD0002	speech	certain
+LUK 9:55	LUK 9:56	person:BD0002	person:BP0717|person:BP1674	speech	certain
+LUK 9:57	LUK 9:57	person:BP3144	person:BD0002	speech	certain
+LUK 9:58	LUK 9:58	person:BD0002	person:BP3144	speech	certain
+LUK 9:59	LUK 9:59	person:BD0002	person:BP3145	speech	certain
+LUK 9:59	LUK 9:59	person:BP3145	person:BD0002	speech	certain
+LUK 9:60	LUK 9:60	person:BD0002	person:BP3145	speech	certain
+LUK 9:61	LUK 9:61	person:BP3146	person:BD0002	speech	certain
+LUK 9:62	LUK 9:62	person:BD0002	person:BP3146	speech	certain
+LUK 10:2	LUK 10:12	person:BD0002	group:G35	speech	certain
+LUK 10:5	LUK 10:5	group:G35	“les gens de la maison”	reported_speech	certain
+LUK 10:9	LUK 10:9	group:G35	“les habitants de la ville qui les accueille”	reported_speech	certain
+LUK 10:11	LUK 10:11	group:G35	“les habitants de la ville qui les refuse”	reported_speech	certain
+LUK 10:13	LUK 10:14	person:BD0002	“les habitants de Chorazin”|“les habitants de Bethsaïda”	speech	certain
+LUK 10:15	LUK 10:15	person:BD0002	“les habitants de Capernaüm”	speech	certain
+LUK 10:16	LUK 10:16	person:BD0002	group:G35	speech	certain
+LUK 10:17	LUK 10:17	group:G35	person:BD0002	speech	certain
+LUK 10:18	LUK 10:20	person:BD0002	group:G35	speech	certain
+LUK 10:21	LUK 10:21	person:BD0002	person:BD0001	prayer	certain
+LUK 10:22	LUK 10:22	person:BD0002		speech	certain
+LUK 10:23	LUK 10:24	person:BD0002	group:G32	speech	certain
+LUK 10:25	LUK 10:25	person:BP3147	person:BD0002	speech	certain
+LUK 10:26	LUK 10:26	person:BD0002	person:BP3147	speech	certain
+LUK 10:27	LUK 10:27	person:BP3147	person:BD0002	speech	certain
+LUK 10:27	LUK 10:27	“l'auteur du précepte cité”		scripture_quotation	certain
+LUK 10:27	LUK 10:27	“l'auteur du précepte cité”		scripture_quotation	certain
+LUK 10:28	LUK 10:28	person:BD0002	person:BP3147	speech	certain
+LUK 10:29	LUK 10:29	person:BP3147	person:BD0002	speech	certain
+LUK 10:30	LUK 10:36	person:BD0002	person:BP3147	speech	certain
+LUK 10:35	LUK 10:35	“le Samaritain de la parabole”	“l'hôte de la parabole”	reported_speech	certain
+LUK 10:37	LUK 10:37	person:BP3147	person:BD0002	speech	certain
+LUK 10:37	LUK 10:37	person:BD0002	person:BP3147	speech	certain
+LUK 10:40	LUK 10:40	person:BP1934	person:BD0002	speech	certain
+LUK 10:41	LUK 10:42	person:BD0002	person:BP1934	speech	certain
+LUK 11:1	LUK 11:1	person:BP3149	person:BD0002	speech	certain
+LUK 11:2	LUK 11:4	person:BD0002	group:G32	speech	certain
+LUK 11:2	LUK 11:4	person:BD0002	person:BD0001	prayer	certain
+LUK 11:5	LUK 11:13	person:BD0002	group:G32	speech	certain
+LUK 11:5	LUK 11:6	“l'homme qui demande des pains”	“son ami resté dans la maison”	reported_speech	certain
+LUK 11:7	LUK 11:7	“l'ami resté dans la maison”	“l'homme qui demande des pains”	reported_speech	certain
+LUK 11:15	LUK 11:15	“ceux qui accusent Jésus”		speech	certain
+LUK 11:17	LUK 11:26	person:BD0002	“ceux qui accusent Jésus”|“ceux qui demandent un signe”	speech	probable
+LUK 11:24	LUK 11:24	“l'esprit impur de l'exemple”		reported_speech	certain
+LUK 11:27	LUK 11:27	person:BP3152	person:BD0002	speech	certain
+LUK 11:28	LUK 11:28	person:BD0002	person:BP3152	speech	certain
+LUK 11:29	LUK 11:36	person:BD0002	“la foule”	speech	certain
+LUK 11:39	LUK 11:44	person:BD0002	person:BP3153|group:G40	speech	certain
+LUK 11:45	LUK 11:45	person:BP3154	person:BD0002	speech	certain
+LUK 11:46	LUK 11:52	person:BD0002	person:BP3154|group:G43	speech	certain
+LUK 11:49	LUK 11:51	“la sagesse de Dieu”		reported_speech	probable
+LUK 12:1	LUK 12:12	person:BD0002	group:G32	speech	certain
+LUK 12:13	LUK 12:13	person:BP3155	person:BD0002	speech	certain
+LUK 12:14	LUK 12:14	person:BD0002	person:BP3155	speech	certain
+LUK 12:15	LUK 12:15	person:BD0002	“la foule”	speech	probable
+LUK 12:16	LUK 12:21	person:BD0002	“la foule”	speech	probable
+LUK 12:17	LUK 12:17	“l'homme riche de la parabole”		thought	certain
+LUK 12:18	LUK 12:19	“l'homme riche de la parabole”		thought	certain
+LUK 12:19	LUK 12:19	“l'homme riche de la parabole”	“son âme”	reported_speech	certain
+LUK 12:20	LUK 12:20	person:BD0001	“l'homme riche de la parabole”	reported_speech	certain
+LUK 12:22	LUK 12:40	person:BD0002	group:G32	speech	certain
+LUK 12:41	LUK 12:41	person:BP2740	person:BD0002	speech	certain
+LUK 12:42	LUK 12:53	person:BD0002	group:G32	speech	probable
+LUK 12:45	LUK 12:45	“le serviteur de l'exemple”		thought	certain
+LUK 12:54	LUK 12:59	person:BD0002	“la foule”	speech	certain
+LUK 12:54	LUK 12:54	“la foule”		reported_speech	certain
+LUK 12:55	LUK 12:55	“la foule”		reported_speech	certain
+LUK 13:2	LUK 13:5	person:BD0002	“ceux qui rapportent le sort des Galiléens”	speech	certain
+LUK 13:6	LUK 13:9	person:BD0002	“ceux qui rapportent le sort des Galiléens”	speech	certain
+LUK 13:7	LUK 13:7	“le propriétaire du figuier”	“le vigneron”	reported_speech	certain
+LUK 13:8	LUK 13:9	“le vigneron”	“le propriétaire du figuier”	reported_speech	certain
+LUK 13:12	LUK 13:12	person:BD0002	person:BP3156	speech	certain
+LUK 13:14	LUK 13:14	person:BP3157	“la foule”	speech	certain
+LUK 13:15	LUK 13:16	person:BD0002	person:BP3157|“les adversaires de Jésus dans la synagogue”	speech	certain
+LUK 13:18	LUK 13:19	person:BD0002	“la foule”	speech	probable
+LUK 13:20	LUK 13:21	person:BD0002	“la foule”	speech	probable
+LUK 13:23	LUK 13:23	person:BP3158	person:BD0002	speech	certain
+LUK 13:24	LUK 13:30	person:BD0002	“les auditeurs de Jésus”	speech	certain
+LUK 13:25	LUK 13:25	“ceux qui restent dehors”	“le maître de la maison”	reported_speech	certain
+LUK 13:25	LUK 13:25	“le maître de la maison”	“ceux qui restent dehors”	reported_speech	certain
+LUK 13:26	LUK 13:26	“ceux qui restent dehors”	“le maître de la maison”	reported_speech	certain
+LUK 13:27	LUK 13:27	“le maître de la maison”	“ceux qui restent dehors”	reported_speech	certain
+LUK 13:31	LUK 13:31	group:G40	person:BD0002	speech	certain
+LUK 13:32	LUK 13:33	person:BD0002	group:G40	speech	certain
+LUK 13:32	LUK 13:33	person:BD0002	person:BP1503	reported_speech	probable
+LUK 13:34	LUK 13:35	person:BD0002	“les habitants de Jérusalem”	speech	certain
+LUK 13:35	LUK 13:35	“les habitants de Jérusalem”	person:BD0002	reported_speech	certain
+LUK 14:3	LUK 14:3	person:BD0002	group:G43|group:G40	speech	certain
+LUK 14:5	LUK 14:5	person:BD0002	group:G43|group:G40	speech	certain
+LUK 14:8	LUK 14:11	person:BD0002	“les conviés”	speech	certain
+LUK 14:9	LUK 14:9	“celui qui invite aux noces”	“l'invité qui a pris la première place”	reported_speech	certain
+LUK 14:10	LUK 14:10	“celui qui invite aux noces”	“l'invité à la dernière place”	reported_speech	certain
+LUK 14:12	LUK 14:14	person:BD0002	person:BP3159	speech	certain
+LUK 14:15	LUK 14:15	person:BP3161	person:BD0002	speech	certain
+LUK 14:16	LUK 14:23	person:BD0002	person:BP3161	speech	certain
+LUK 14:17	LUK 14:17	“le serviteur de la parabole”	“les conviés au souper”	reported_speech	certain
+LUK 14:18	LUK 14:18	“le premier convié”	“le serviteur de la parabole”	reported_speech	certain
+LUK 14:19	LUK 14:19	“le convié qui a acheté des bœufs”	“le serviteur de la parabole”	reported_speech	certain
+LUK 14:20	LUK 14:20	“le convié qui vient de se marier”	“le serviteur de la parabole”	reported_speech	certain
+LUK 14:21	LUK 14:21	“le maître de la maison de la parabole”	“le serviteur de la parabole”	reported_speech	certain
+LUK 14:22	LUK 14:22	“le serviteur de la parabole”	“le maître de la maison de la parabole”	reported_speech	certain
+LUK 14:23	LUK 14:23	“le maître de la maison de la parabole”	“le serviteur de la parabole”	reported_speech	certain
+LUK 14:24	LUK 14:24	person:BD0002	“les conviés”	speech	disputed
+LUK 14:26	LUK 14:35	person:BD0002	“la foule”	speech	certain
+LUK 14:30	LUK 14:30	“ceux qui verraient la tour inachevée”		reported_speech	certain
+LUK 15:2	LUK 15:2	group:G40|group:G42		speech	certain
+LUK 15:4	LUK 15:10	person:BD0002	group:G40|group:G42	speech	certain
+LUK 15:6	LUK 15:6	“l'homme aux cent brebis (parabole)”	“ses amis et ses voisins (parabole)”	reported_speech	certain
+LUK 15:9	LUK 15:9	“la femme aux dix drachmes (parabole)”	“ses amies et ses voisines (parabole)”	reported_speech	certain
+LUK 15:11	LUK 15:32	person:BD0002	group:G40|group:G42	speech	certain
+LUK 15:12	LUK 15:12	“le fils cadet (parabole)”	“le père (parabole)”	reported_speech	certain
+LUK 15:17	LUK 15:19	“le fils cadet (parabole)”		reported_speech	certain
+LUK 15:21	LUK 15:21	“le fils cadet (parabole)”	“le père (parabole)”	reported_speech	certain
+LUK 15:22	LUK 15:24	“le père (parabole)”	“ses serviteurs (parabole)”	reported_speech	certain
+LUK 15:27	LUK 15:27	“un serviteur (parabole)”	“le fils aîné (parabole)”	reported_speech	certain
+LUK 15:29	LUK 15:30	“le fils aîné (parabole)”	“le père (parabole)”	reported_speech	certain
+LUK 15:31	LUK 15:32	“le père (parabole)”	“le fils aîné (parabole)”	reported_speech	certain
+LUK 16:1	LUK 16:13	person:BD0002	group:G32	speech	certain
+LUK 16:2	LUK 16:2	“l'homme riche (parabole de l'économe)”	“l'économe (parabole)”	reported_speech	certain
+LUK 16:3	LUK 16:4	“l'économe (parabole)”		reported_speech	certain
+LUK 16:5	LUK 16:5	“l'économe (parabole)”	“le premier débiteur (parabole)”	reported_speech	certain
+LUK 16:6	LUK 16:6	“le premier débiteur (parabole)”	“l'économe (parabole)”	reported_speech	certain
+LUK 16:6	LUK 16:6	“l'économe (parabole)”	“le premier débiteur (parabole)”	reported_speech	certain
+LUK 16:7	LUK 16:7	“l'économe (parabole)”	“un autre débiteur (parabole)”	reported_speech	certain
+LUK 16:7	LUK 16:7	“un autre débiteur (parabole)”	“l'économe (parabole)”	reported_speech	certain
+LUK 16:7	LUK 16:7	“l'économe (parabole)”	“un autre débiteur (parabole)”	reported_speech	certain
+LUK 16:15	LUK 16:31	person:BD0002	group:G40	speech	certain
+LUK 16:24	LUK 16:24	“l'homme riche (récit de Lazare)”	person:BP0058	reported_speech	certain
+LUK 16:25	LUK 16:26	person:BP0058	“l'homme riche (récit de Lazare)”	reported_speech	certain
+LUK 16:27	LUK 16:28	“l'homme riche (récit de Lazare)”	person:BP0058	reported_speech	certain
+LUK 16:29	LUK 16:29	person:BP0058	“l'homme riche (récit de Lazare)”	reported_speech	certain
+LUK 16:30	LUK 16:30	“l'homme riche (récit de Lazare)”	person:BP0058	reported_speech	certain
+LUK 16:31	LUK 16:31	person:BP0058	“l'homme riche (récit de Lazare)”	reported_speech	certain
+LUK 17:1	LUK 17:4	person:BD0002	group:G32	speech	certain
+LUK 17:4	LUK 17:4	“ton frère (cas supposé)”		reported_speech	certain
+LUK 17:5	LUK 17:5	group:G34	person:BD0002	speech	certain
+LUK 17:6	LUK 17:10	person:BD0002	group:G34	speech	certain
+LUK 17:6	LUK 17:6	group:G34	“ce sycomore”	reported_speech	certain
+LUK 17:7	LUK 17:7	“un maître (exemple)”	“son serviteur (exemple)”	reported_speech	certain
+LUK 17:8	LUK 17:8	“un maître (exemple)”	“son serviteur (exemple)”	reported_speech	certain
+LUK 17:10	LUK 17:10	group:G34		reported_speech	certain
+LUK 17:13	LUK 17:13	“dix lépreux”	person:BD0002	prayer	certain
+LUK 17:14	LUK 17:14	person:BD0002	“dix lépreux”	speech	certain
+LUK 17:17	LUK 17:18	person:BD0002		speech	certain
+LUK 17:19	LUK 17:19	person:BD0002	person:BP3162	speech	certain
+LUK 17:20	LUK 17:21	person:BD0002	group:G40	speech	certain
+LUK 17:21	LUK 17:21	“des gens”		reported_speech	certain
+LUK 17:22	LUK 17:36	person:BD0002	group:G32	speech	certain
+LUK 17:23	LUK 17:23	“des gens”	group:G32	reported_speech	certain
+LUK 17:37	LUK 17:37	group:G32	person:BD0002	speech	certain
+LUK 17:37	LUK 17:37	person:BD0002	group:G32	speech	certain
+LUK 18:2	LUK 18:5	person:BD0002	group:G32	speech	probable
+LUK 18:3	LUK 18:3	“la veuve (parabole)”	“le juge inique (parabole)”	reported_speech	certain
+LUK 18:4	LUK 18:5	“le juge inique (parabole)”		reported_speech	certain
+LUK 18:6	LUK 18:8	person:BD0002	group:G32	speech	probable
+LUK 18:10	LUK 18:14	person:BD0002	“certaines personnes qui se croyaient justes”	speech	certain
+LUK 18:11	LUK 18:12	“le pharisien (parabole)”	person:BD0001	reported_speech	certain
+LUK 18:13	LUK 18:13	“le publicain (parabole)”	person:BD0001	reported_speech	certain
+LUK 18:16	LUK 18:17	person:BD0002	group:G32	speech	certain
+LUK 18:18	LUK 18:18	person:BP3163	person:BD0002	speech	certain
+LUK 18:19	LUK 18:20	person:BD0002	person:BP3163	speech	certain
+LUK 18:20	LUK 18:20	“les commandements”		scripture_quotation	certain
+LUK 18:21	LUK 18:21	person:BP3163	person:BD0002	speech	certain
+LUK 18:22	LUK 18:22	person:BD0002	person:BP3163	speech	certain
+LUK 18:24	LUK 18:25	person:BD0002		speech	certain
+LUK 18:26	LUK 18:26	“ceux qui l'écoutaient”	person:BD0002	speech	certain
+LUK 18:27	LUK 18:27	person:BD0002	“ceux qui l'écoutaient”	speech	certain
+LUK 18:28	LUK 18:28	person:BP2740	person:BD0002	speech	certain
+LUK 18:29	LUK 18:30	person:BD0002	person:BP2740|group:G32	speech	certain
+LUK 18:31	LUK 18:33	person:BD0002	group:G33	speech	certain
+LUK 18:37	LUK 18:37	“des gens”	person:BP3164	speech	disputed
+LUK 18:38	LUK 18:38	person:BP3164	person:BD0002	prayer	certain
+LUK 18:39	LUK 18:39	person:BP3164	person:BD0002	prayer	certain
+LUK 18:41	LUK 18:41	person:BD0002	person:BP3164	speech	certain
+LUK 18:41	LUK 18:41	person:BP3164	person:BD0002	speech	certain
+LUK 18:42	LUK 18:42	person:BD0002	person:BP3164	speech	certain
+LUK 19:5	LUK 19:5	person:BD0002	person:BP2930	speech	certain
+LUK 19:7	LUK 19:7	“la foule”		speech	certain
+LUK 19:8	LUK 19:8	person:BP2930	person:BD0002	speech	certain
+LUK 19:9	LUK 19:10	person:BD0002	person:BP2930	speech	certain
+LUK 19:12	LUK 19:27	person:BD0002	“ceux qui écoutaient”	speech	certain
+LUK 19:13	LUK 19:13	“l'homme de haute naissance (parabole)”	“dix serviteurs (parabole)”	reported_speech	certain
+LUK 19:14	LUK 19:14	“ses concitoyens (parabole)”		reported_speech	certain
+LUK 19:16	LUK 19:16	“le premier serviteur (parabole)”	“l'homme de haute naissance (parabole)”	reported_speech	certain
+LUK 19:17	LUK 19:17	“l'homme de haute naissance (parabole)”	“le premier serviteur (parabole)”	reported_speech	certain
+LUK 19:18	LUK 19:18	“le second serviteur (parabole)”	“l'homme de haute naissance (parabole)”	reported_speech	certain
+LUK 19:19	LUK 19:19	“l'homme de haute naissance (parabole)”	“le second serviteur (parabole)”	reported_speech	certain
+LUK 19:20	LUK 19:21	“un autre serviteur (parabole)”	“l'homme de haute naissance (parabole)”	reported_speech	certain
+LUK 19:22	LUK 19:23	“l'homme de haute naissance (parabole)”	“un autre serviteur (parabole)”	reported_speech	certain
+LUK 19:24	LUK 19:24	“l'homme de haute naissance (parabole)”	“ceux qui étaient là (parabole)”	reported_speech	certain
+LUK 19:25	LUK 19:25	“ceux qui étaient là (parabole)”	“l'homme de haute naissance (parabole)”	reported_speech	certain
+LUK 19:26	LUK 19:27	“l'homme de haute naissance (parabole)”	“ceux qui étaient là (parabole)”	reported_speech	probable
+LUK 19:30	LUK 19:31	person:BD0002	“deux disciples”	speech	certain
+LUK 19:31	LUK 19:31	“quelqu'un (cas supposé)”	“deux disciples”	reported_speech	certain
+LUK 19:31	LUK 19:31	“deux disciples”	“quelqu'un (cas supposé)”	reported_speech	certain
+LUK 19:33	LUK 19:33	“les maîtres de l'ânon”	“deux disciples”	speech	certain
+LUK 19:34	LUK 19:34	“deux disciples”	“les maîtres de l'ânon”	speech	certain
+LUK 19:38	LUK 19:38	group:G32		speech	certain
+LUK 19:39	LUK 19:39	group:G40	person:BD0002	speech	certain
+LUK 19:40	LUK 19:40	person:BD0002	group:G40	speech	certain
+LUK 19:42	LUK 19:44	person:BD0002	“la ville de Jérusalem”	speech	certain
+LUK 19:46	LUK 19:46	person:BD0002	“ceux qui vendaient”	speech	certain
+LUK 19:46	LUK 19:46	person:BD0001		scripture_quotation	certain
+LUK 20:2	LUK 20:2	group:G45|group:G42|group:G46	person:BD0002	speech	certain
+LUK 20:3	LUK 20:4	person:BD0002	group:G45|group:G42|group:G46	speech	certain
+LUK 20:5	LUK 20:6	group:G45|group:G42|group:G46	group:G45|group:G42|group:G46	speech	certain
+LUK 20:5	LUK 20:5	person:BD0002	group:G45|group:G42|group:G46	reported_speech	certain
+LUK 20:8	LUK 20:8	person:BD0002	group:G45|group:G42|group:G46	speech	certain
+LUK 20:9	LUK 20:16	person:BD0002	“le peuple”	speech	certain
+LUK 20:13	LUK 20:13	“le maître de la vigne (parabole)”		reported_speech	certain
+LUK 20:14	LUK 20:14	“les vignerons (parabole)”	“les vignerons (parabole)”	reported_speech	certain
+LUK 20:16	LUK 20:16	“le peuple”	person:BD0002	speech	probable
+LUK 20:17	LUK 20:18	person:BD0002	“le peuple”	speech	probable
+LUK 20:17	LUK 20:17	“l'Écriture”		scripture_quotation	certain
+LUK 20:21	LUK 20:22	“des gens qui feignaient d'être justes”	person:BD0002	speech	certain
+LUK 20:24	LUK 20:24	person:BD0002	“des gens qui feignaient d'être justes”	speech	certain
+LUK 20:24	LUK 20:24	“des gens qui feignaient d'être justes”	person:BD0002	speech	certain
+LUK 20:25	LUK 20:25	person:BD0002	“des gens qui feignaient d'être justes”	speech	certain
+LUK 20:28	LUK 20:33	group:G41	person:BD0002	speech	certain
+LUK 20:28	LUK 20:28	“Moïse”		scripture_quotation	certain
+LUK 20:34	LUK 20:38	person:BD0002	group:G41	speech	certain
+LUK 20:39	LUK 20:39	group:G42	person:BD0002	speech	certain
+LUK 20:41	LUK 20:44	person:BD0002	group:G42	speech	probable
+LUK 20:42	LUK 20:43	“David”		scripture_quotation	certain
+LUK 20:46	LUK 20:47	person:BD0002	group:G32	speech	certain
+LUK 21:3	LUK 21:4	person:BD0002		speech	certain
+LUK 21:6	LUK 21:6	person:BD0002	“quelques-uns qui parlaient du temple”	speech	certain
+LUK 21:7	LUK 21:7	“quelques-uns qui parlaient du temple”	person:BD0002	speech	certain
+LUK 21:8	LUK 21:9	person:BD0002	“quelques-uns qui parlaient du temple”	speech	certain
+LUK 21:8	LUK 21:8	“plusieurs qui viendront en son nom”		reported_speech	certain
+LUK 21:10	LUK 21:28	person:BD0002	“quelques-uns qui parlaient du temple”	speech	certain
+LUK 21:29	LUK 21:36	person:BD0002	“quelques-uns qui parlaient du temple”	speech	certain
+LUK 22:8	LUK 22:8	person:BD0002	person:BP2740|person:BP1674	speech	certain
+LUK 22:9	LUK 22:9	person:BP2740|person:BP1674	person:BD0002	speech	certain
+LUK 22:10	LUK 22:12	person:BD0002	person:BP2740|person:BP1674	speech	certain
+LUK 22:11	LUK 22:11	person:BP2740|person:BP1674	“le maître de la maison”	reported_speech	certain
+LUK 22:15	LUK 22:16	person:BD0002	group:G34	speech	certain
+LUK 22:17	LUK 22:18	person:BD0002	group:G34	speech	certain
+LUK 22:19	LUK 22:19	person:BD0002	group:G34	speech	certain
+LUK 22:20	LUK 22:22	person:BD0002	group:G34	speech	certain
+LUK 22:25	LUK 22:30	person:BD0002	group:G34	speech	certain
+LUK 22:31	LUK 22:32	person:BD0002	person:BP2740	speech	certain
+LUK 22:33	LUK 22:33	person:BP2740	person:BD0002	speech	certain
+LUK 22:34	LUK 22:34	person:BD0002	person:BP2740	speech	certain
+LUK 22:35	LUK 22:35	person:BD0002	group:G34	speech	certain
+LUK 22:35	LUK 22:35	group:G34	person:BD0002	speech	certain
+LUK 22:36	LUK 22:37	person:BD0002	group:G34	speech	certain
+LUK 22:37	LUK 22:37	“l'Écriture”		scripture_quotation	certain
+LUK 22:38	LUK 22:38	group:G34	person:BD0002	speech	certain
+LUK 22:38	LUK 22:38	person:BD0002	group:G34	speech	certain
+LUK 22:40	LUK 22:40	person:BD0002	group:G32	speech	certain
+LUK 22:42	LUK 22:42	person:BD0002	person:BD0001	prayer	certain
+LUK 22:46	LUK 22:46	person:BD0002	group:G32	speech	certain
+LUK 22:48	LUK 22:48	person:BD0002	person:BP1757	speech	certain
+LUK 22:49	LUK 22:49	group:G32	person:BD0002	speech	certain
+LUK 22:51	LUK 22:51	person:BD0002		speech	certain
+LUK 22:52	LUK 22:53	person:BD0002	group:G45|“les chefs des gardes du temple”|group:G46	speech	certain
+LUK 22:56	LUK 22:56	person:BP3120		speech	certain
+LUK 22:57	LUK 22:57	person:BP2740	person:BP3120	speech	certain
+LUK 22:58	LUK 22:58	person:BP3121	person:BP2740	speech	certain
+LUK 22:58	LUK 22:58	person:BP2740	person:BP3121	speech	certain
+LUK 22:59	LUK 22:59	person:BP3123		speech	certain
+LUK 22:60	LUK 22:60	person:BP2740	person:BP3123	speech	certain
+LUK 22:61	LUK 22:61	person:BD0002	person:BP2740	reported_speech	certain
+LUK 22:64	LUK 22:64	“les hommes qui tenaient Jésus”	person:BD0002	speech	certain
+LUK 22:67	LUK 22:67	group:G47	person:BD0002	speech	certain
+LUK 22:67	LUK 22:69	person:BD0002	group:G47	speech	certain
+LUK 22:70	LUK 22:70	group:G47	person:BD0002	speech	certain
+LUK 22:70	LUK 22:70	person:BD0002	group:G47	speech	certain
+LUK 22:71	LUK 22:71	group:G47	group:G47	speech	certain
+LUK 23:2	LUK 23:2	group:G47	person:BP2360	speech	certain
+LUK 23:3	LUK 23:3	person:BP2360	person:BD0002	speech	certain
+LUK 23:3	LUK 23:3	person:BD0002	person:BP2360	speech	certain
+LUK 23:4	LUK 23:4	person:BP2360	group:G45|“la foule”	speech	certain
+LUK 23:5	LUK 23:5	group:G45|“la foule”	person:BP2360	speech	probable
+LUK 23:14	LUK 23:16	person:BP2360	group:G45|“les magistrats”|“le peuple”	speech	certain
+LUK 23:18	LUK 23:18	group:G45|“les magistrats”|“le peuple”	person:BP2360	speech	certain
+LUK 23:21	LUK 23:21	group:G45|“les magistrats”|“le peuple”	person:BP2360	speech	certain
+LUK 23:22	LUK 23:22	person:BP2360	group:G45|“les magistrats”|“le peuple”	speech	certain
+LUK 23:28	LUK 23:31	person:BD0002	“des femmes qui se lamentaient”	speech	certain
+LUK 23:29	LUK 23:29	“des gens”		reported_speech	certain
+LUK 23:30	LUK 23:30	“des gens”	“les montagnes”|“les collines”	reported_speech	certain
+LUK 23:34	LUK 23:34	person:BD0002	person:BD0001	prayer	certain
+LUK 23:35	LUK 23:35	“les magistrats”		speech	certain
+LUK 23:37	LUK 23:37	“les soldats”	person:BD0002	speech	certain
+LUK 23:38	LUK 23:38			reported_speech	certain
+LUK 23:39	LUK 23:39	person:BP3172	person:BD0002	speech	certain
+LUK 23:40	LUK 23:41	person:BP3171	person:BP3172	speech	certain
+LUK 23:42	LUK 23:42	person:BP3171	person:BD0002	prayer	certain
+LUK 23:43	LUK 23:43	person:BD0002	person:BP3171	speech	certain
+LUK 23:46	LUK 23:46	person:BD0002	person:BD0001	prayer	certain
+LUK 23:47	LUK 23:47	person:BP3173		speech	certain
+LUK 24:5	LUK 24:7	“deux hommes en habits resplendissants”	person:BP1940|person:BP1626|person:BP1937|“les autres femmes”	speech	certain
+LUK 24:7	LUK 24:7	person:BD0002	person:BP1940|person:BP1626|person:BP1937|“les autres femmes”	reported_speech	certain
+LUK 24:17	LUK 24:17	person:BD0002	person:BP0949|person:BP3174	speech	certain
+LUK 24:18	LUK 24:18	person:BP0949	person:BD0002	speech	certain
+LUK 24:19	LUK 24:19	person:BD0002	person:BP0949|person:BP3174	speech	certain
+LUK 24:19	LUK 24:24	person:BP0949|person:BP3174	person:BD0002	speech	certain
+LUK 24:25	LUK 24:26	person:BD0002	person:BP0949|person:BP3174	speech	certain
+LUK 24:29	LUK 24:29	person:BP0949|person:BP3174	person:BD0002	speech	certain
+LUK 24:32	LUK 24:32	person:BP0949|person:BP3174	person:BP0949|person:BP3174	speech	certain
+LUK 24:34	LUK 24:34	group:G33|“ceux qui étaient avec eux”	person:BP0949|person:BP3174	speech	certain
+LUK 24:36	LUK 24:36	person:BD0002	group:G33|“ceux qui étaient avec eux”	speech	certain
+LUK 24:38	LUK 24:39	person:BD0002	group:G33|“ceux qui étaient avec eux”	speech	certain
+LUK 24:41	LUK 24:41	person:BD0002	group:G33|“ceux qui étaient avec eux”	speech	certain
+LUK 24:44	LUK 24:44	person:BD0002	group:G33|“ceux qui étaient avec eux”	speech	certain
+LUK 24:46	LUK 24:49	person:BD0002	group:G33|“ceux qui étaient avec eux”	speech	certain
+JHN 1:15	JHN 1:15	person:BP1673		speech	certain
+JHN 1:19	JHN 1:19	group:G48|group:G49	person:BP1673	speech	certain
+JHN 1:21	JHN 1:21	group:G48|group:G49	person:BP1673	speech	certain
+JHN 1:21	JHN 1:21	person:BP1673	group:G48|group:G49	speech	certain
+JHN 1:21	JHN 1:21	group:G48|group:G49	person:BP1673	speech	certain
+JHN 1:21	JHN 1:21	person:BP1673	group:G48|group:G49	speech	certain
+JHN 1:22	JHN 1:22	group:G48|group:G49	person:BP1673	speech	certain
+JHN 1:23	JHN 1:23	person:BP1673	group:G48|group:G49	speech	certain
+JHN 1:23	JHN 1:23	person:BP0617		scripture_quotation	certain
+JHN 1:25	JHN 1:25	group:G40	person:BP1673	speech	probable
+JHN 1:26	JHN 1:27	person:BP1673	group:G40	speech	probable
+JHN 1:29	JHN 1:31	person:BP1673		speech	certain
+JHN 1:32	JHN 1:34	person:BP1673		speech	certain
+JHN 1:33	JHN 1:33	person:BD0001	person:BP1673	reported_speech	certain
+JHN 1:36	JHN 1:36	person:BP1673	group:G36	speech	certain
+JHN 1:38	JHN 1:38	person:BD0002	group:G36	speech	certain
+JHN 1:38	JHN 1:38	group:G36	person:BD0002	speech	certain
+JHN 1:39	JHN 1:39	person:BD0002	group:G36	speech	certain
+JHN 1:41	JHN 1:41	person:BP0264	person:BP2740	speech	certain
+JHN 1:42	JHN 1:42	person:BD0002	person:BP2740	speech	certain
+JHN 1:43	JHN 1:43	person:BD0002	person:BP2339	speech	certain
+JHN 1:45	JHN 1:45	person:BP2339	person:BP2155	speech	certain
+JHN 1:46	JHN 1:46	person:BP2155	person:BP2339	speech	certain
+JHN 1:46	JHN 1:46	person:BP2339	person:BP2155	speech	certain
+JHN 1:47	JHN 1:47	person:BD0002		speech	certain
+JHN 1:48	JHN 1:48	person:BP2155	person:BD0002	speech	certain
+JHN 1:48	JHN 1:48	person:BD0002	person:BP2155	speech	certain
+JHN 1:49	JHN 1:49	person:BP2155	person:BD0002	speech	certain
+JHN 1:50	JHN 1:50	person:BD0002	person:BP2155	speech	certain
+JHN 1:51	JHN 1:51	person:BD0002	person:BP2155	speech	certain
+JHN 2:3	JHN 2:3	person:BP1935	person:BD0002	speech	certain
+JHN 2:4	JHN 2:4	person:BD0002	person:BP1935	speech	certain
+JHN 2:5	JHN 2:5	person:BP1935	“les serviteurs”	speech	certain
+JHN 2:7	JHN 2:7	person:BD0002	“les serviteurs”	speech	certain
+JHN 2:8	JHN 2:8	person:BD0002	“les serviteurs”	speech	certain
+JHN 2:10	JHN 2:10	person:BP3113	person:BP3114	speech	certain
+JHN 2:16	JHN 2:16	person:BD0002	“les vendeurs de pigeons”	speech	certain
+JHN 2:17	JHN 2:17	“l'Écriture”		scripture_quotation	certain
+JHN 2:18	JHN 2:18	group:G51	person:BD0002	speech	certain
+JHN 2:19	JHN 2:19	person:BD0002	group:G51	speech	certain
+JHN 2:20	JHN 2:20	group:G51	person:BD0002	speech	certain
+JHN 3:2	JHN 3:2	person:BP2199	person:BD0002	speech	certain
+JHN 3:3	JHN 3:3	person:BD0002	person:BP2199	speech	certain
+JHN 3:4	JHN 3:4	person:BP2199	person:BD0002	speech	certain
+JHN 3:5	JHN 3:8	person:BD0002	person:BP2199	speech	certain
+JHN 3:9	JHN 3:9	person:BP2199	person:BD0002	speech	certain
+JHN 3:10	JHN 3:21	person:BD0002	person:BP2199	speech	disputed
+JHN 3:26	JHN 3:26	group:G36	person:BP1673	speech	certain
+JHN 3:27	JHN 3:36	person:BP1673	group:G36	speech	disputed
+JHN 4:7	JHN 4:7	person:BD0002	person:BP3093	speech	certain
+JHN 4:9	JHN 4:9	person:BP3093	person:BD0002	speech	certain
+JHN 4:10	JHN 4:10	person:BD0002	person:BP3093	speech	certain
+JHN 4:11	JHN 4:12	person:BP3093	person:BD0002	speech	certain
+JHN 4:13	JHN 4:14	person:BD0002	person:BP3093	speech	certain
+JHN 4:15	JHN 4:15	person:BP3093	person:BD0002	speech	certain
+JHN 4:16	JHN 4:16	person:BD0002	person:BP3093	speech	certain
+JHN 4:17	JHN 4:17	person:BP3093	person:BD0002	speech	certain
+JHN 4:17	JHN 4:18	person:BD0002	person:BP3093	speech	certain
+JHN 4:19	JHN 4:20	person:BP3093	person:BD0002	speech	certain
+JHN 4:21	JHN 4:24	person:BD0002	person:BP3093	speech	certain
+JHN 4:25	JHN 4:25	person:BP3093	person:BD0002	speech	certain
+JHN 4:26	JHN 4:26	person:BD0002	person:BP3093	speech	certain
+JHN 4:29	JHN 4:29	person:BP3093	“les gens de la ville”	speech	certain
+JHN 4:31	JHN 4:31	group:G32	person:BD0002	speech	certain
+JHN 4:32	JHN 4:32	person:BD0002	group:G32	speech	certain
+JHN 4:33	JHN 4:33	group:G32	group:G32	speech	certain
+JHN 4:34	JHN 4:38	person:BD0002	group:G32	speech	certain
+JHN 4:39	JHN 4:39	person:BP3093	group:G52	speech	certain
+JHN 4:42	JHN 4:42	group:G52	person:BP3093	speech	certain
+JHN 4:48	JHN 4:48	person:BD0002	person:BP3094	speech	certain
+JHN 4:49	JHN 4:49	person:BP3094	person:BD0002	speech	certain
+JHN 4:50	JHN 4:50	person:BD0002	person:BP3094	speech	certain
+JHN 4:51	JHN 4:51	“ses serviteurs”	person:BP3094	speech	certain
+JHN 4:52	JHN 4:52	“ses serviteurs”	person:BP3094	speech	certain
+JHN 5:6	JHN 5:6	person:BD0002	person:BP3115	speech	certain
+JHN 5:7	JHN 5:7	person:BP3115	person:BD0002	speech	certain
+JHN 5:8	JHN 5:8	person:BD0002	person:BP3115	speech	certain
+JHN 5:10	JHN 5:10	group:G51	person:BP3115	speech	certain
+JHN 5:11	JHN 5:11	person:BP3115	group:G51	speech	certain
+JHN 5:11	JHN 5:11	person:BD0002	person:BP3115	reported_speech	certain
+JHN 5:12	JHN 5:12	group:G51	person:BP3115	speech	certain
+JHN 5:14	JHN 5:14	person:BD0002	person:BP3115	speech	certain
+JHN 5:17	JHN 5:17	person:BD0002	group:G51	speech	certain
+JHN 5:19	JHN 5:47	person:BD0002	group:G51	speech	certain
+JHN 6:5	JHN 6:5	person:BD0002	person:BP2339	speech	certain
+JHN 6:7	JHN 6:7	person:BP2339	person:BD0002	speech	certain
+JHN 6:9	JHN 6:9	person:BP0264	person:BD0002	speech	certain
+JHN 6:10	JHN 6:10	person:BD0002	group:G32	speech	probable
+JHN 6:12	JHN 6:12	person:BD0002	group:G32	speech	certain
+JHN 6:14	JHN 6:14	“la foule”		speech	certain
+JHN 6:20	JHN 6:20	person:BD0002	group:G32	speech	certain
+JHN 6:25	JHN 6:25	“la foule”	person:BD0002	speech	certain
+JHN 6:26	JHN 6:27	person:BD0002	“la foule”	speech	certain
+JHN 6:28	JHN 6:28	“la foule”	person:BD0002	speech	certain
+JHN 6:29	JHN 6:29	person:BD0002	“la foule”	speech	certain
+JHN 6:30	JHN 6:31	“la foule”	person:BD0002	speech	certain
+JHN 6:31	JHN 6:31	“l'Écriture”		scripture_quotation	certain
+JHN 6:32	JHN 6:33	person:BD0002	“la foule”	speech	certain
+JHN 6:34	JHN 6:34	“la foule”	person:BD0002	speech	certain
+JHN 6:35	JHN 6:40	person:BD0002	“la foule”	speech	certain
+JHN 6:41	JHN 6:41	person:BD0002		reported_speech	certain
+JHN 6:42	JHN 6:42	group:G51		speech	certain
+JHN 6:43	JHN 6:51	person:BD0002	group:G51	speech	certain
+JHN 6:45	JHN 6:45	“les prophètes”		scripture_quotation	certain
+JHN 6:52	JHN 6:52	group:G51	group:G51	speech	certain
+JHN 6:53	JHN 6:58	person:BD0002	group:G51	speech	certain
+JHN 6:60	JHN 6:60	group:G32		speech	certain
+JHN 6:61	JHN 6:64	person:BD0002	group:G32	speech	certain
+JHN 6:65	JHN 6:65	person:BD0002	group:G32	speech	certain
+JHN 6:67	JHN 6:67	person:BD0002	group:G33	speech	certain
+JHN 6:68	JHN 6:69	person:BP2740	person:BD0002	speech	certain
+JHN 6:70	JHN 6:70	person:BD0002	group:G33	speech	certain
+JHN 7:3	JHN 7:4	group:G38	person:BD0002	speech	certain
+JHN 7:6	JHN 7:8	person:BD0002	group:G38	speech	certain
+JHN 7:11	JHN 7:11	group:G51		speech	certain
+JHN 7:12	JHN 7:12	“les uns (dans la foule)”		speech	certain
+JHN 7:12	JHN 7:12	“d'autres (dans la foule)”		speech	certain
+JHN 7:15	JHN 7:15	group:G51		speech	certain
+JHN 7:16	JHN 7:19	person:BD0002	group:G51	speech	certain
+JHN 7:20	JHN 7:20	“la foule”	person:BD0002	speech	certain
+JHN 7:21	JHN 7:24	person:BD0002	“la foule”	speech	certain
+JHN 7:25	JHN 7:27	“quelques habitants de Jérusalem”		speech	certain
+JHN 7:28	JHN 7:29	person:BD0002		speech	certain
+JHN 7:31	JHN 7:31	“plusieurs parmi la foule”		speech	certain
+JHN 7:33	JHN 7:34	person:BD0002		speech	certain
+JHN 7:35	JHN 7:36	group:G51	group:G51	speech	certain
+JHN 7:36	JHN 7:36	person:BD0002		reported_speech	certain
+JHN 7:37	JHN 7:38	person:BD0002		speech	certain
+JHN 7:40	JHN 7:40	“des gens de la foule”		speech	certain
+JHN 7:41	JHN 7:41	“d'autres (dans la foule)”		speech	certain
+JHN 7:41	JHN 7:42	“d'autres (dans la foule)”		speech	certain
+JHN 7:45	JHN 7:45	group:G45|group:G40	“les huissiers”	speech	certain
+JHN 7:46	JHN 7:46	“les huissiers”	group:G45|group:G40	speech	certain
+JHN 7:47	JHN 7:49	group:G40	“les huissiers”	speech	certain
+JHN 7:51	JHN 7:51	person:BP2199	group:G40	speech	certain
+JHN 7:52	JHN 7:52	group:G40	person:BP2199	speech	certain
+JHN 8:4	JHN 8:5	group:G42|group:G40	person:BD0002	speech	certain
+JHN 8:7	JHN 8:7	person:BD0002	group:G42|group:G40	speech	certain
+JHN 8:10	JHN 8:10	person:BD0002	person:BP3116	speech	certain
+JHN 8:11	JHN 8:11	person:BP3116	person:BD0002	speech	certain
+JHN 8:11	JHN 8:11	person:BD0002	person:BP3116	speech	certain
+JHN 8:12	JHN 8:12	person:BD0002	group:G40	speech	probable
+JHN 8:13	JHN 8:13	group:G40	person:BD0002	speech	certain
+JHN 8:14	JHN 8:18	person:BD0002	group:G40	speech	certain
+JHN 8:19	JHN 8:19	group:G40	person:BD0002	speech	certain
+JHN 8:19	JHN 8:19	person:BD0002	group:G40	speech	certain
+JHN 8:21	JHN 8:21	person:BD0002	group:G51	speech	certain
+JHN 8:22	JHN 8:22	group:G51		speech	certain
+JHN 8:23	JHN 8:24	person:BD0002	group:G51	speech	certain
+JHN 8:25	JHN 8:25	group:G51	person:BD0002	speech	certain
+JHN 8:25	JHN 8:26	person:BD0002	group:G51	speech	certain
+JHN 8:28	JHN 8:29	person:BD0002	group:G51	speech	certain
+JHN 8:31	JHN 8:32	person:BD0002	group:G51	speech	certain
+JHN 8:33	JHN 8:33	group:G51	person:BD0002	speech	certain
+JHN 8:34	JHN 8:38	person:BD0002	group:G51	speech	certain
+JHN 8:39	JHN 8:39	group:G51	person:BD0002	speech	certain
+JHN 8:39	JHN 8:41	person:BD0002	group:G51	speech	certain
+JHN 8:41	JHN 8:41	group:G51	person:BD0002	speech	certain
+JHN 8:42	JHN 8:47	person:BD0002	group:G51	speech	certain
+JHN 8:48	JHN 8:48	group:G51	person:BD0002	speech	certain
+JHN 8:49	JHN 8:51	person:BD0002	group:G51	speech	certain
+JHN 8:52	JHN 8:53	group:G51	person:BD0002	speech	certain
+JHN 8:52	JHN 8:52	person:BD0002		reported_speech	certain
+JHN 8:54	JHN 8:56	person:BD0002	group:G51	speech	certain
+JHN 8:57	JHN 8:57	group:G51	person:BD0002	speech	certain
+JHN 8:58	JHN 8:58	person:BD0002	group:G51	speech	certain
+JHN 9:2	JHN 9:2	group:G32	person:BD0002	speech	certain
+JHN 9:3	JHN 9:5	person:BD0002	group:G32	speech	certain
+JHN 9:7	JHN 9:7	person:BD0002	person:BP3117	speech	certain
+JHN 9:8	JHN 9:8	“ses voisins”|“ceux qui l'avaient connu”		speech	certain
+JHN 9:9	JHN 9:9	“les uns”		speech	certain
+JHN 9:9	JHN 9:9	“d'autres”		speech	certain
+JHN 9:9	JHN 9:9	person:BP3117		speech	certain
+JHN 9:10	JHN 9:10	“ses voisins”|“ceux qui l'avaient connu”	person:BP3117	speech	certain
+JHN 9:11	JHN 9:11	person:BP3117	“ses voisins”|“ceux qui l'avaient connu”	speech	certain
+JHN 9:11	JHN 9:11	person:BD0002	person:BP3117	reported_speech	certain
+JHN 9:12	JHN 9:12	“ses voisins”|“ceux qui l'avaient connu”	person:BP3117	speech	certain
+JHN 9:12	JHN 9:12	person:BP3117	“ses voisins”|“ceux qui l'avaient connu”	speech	certain
+JHN 9:15	JHN 9:15	person:BP3117	group:G40	speech	certain
+JHN 9:16	JHN 9:16	group:G40		speech	certain
+JHN 9:16	JHN 9:16	group:G40		speech	certain
+JHN 9:17	JHN 9:17	group:G40	person:BP3117	speech	certain
+JHN 9:17	JHN 9:17	person:BP3117	group:G40	speech	certain
+JHN 9:19	JHN 9:19	group:G51	“ses parents”	speech	certain
+JHN 9:20	JHN 9:21	“ses parents”	group:G51	speech	certain
+JHN 9:23	JHN 9:23	“ses parents”	group:G51	reported_speech	certain
+JHN 9:24	JHN 9:24	group:G40	person:BP3117	speech	certain
+JHN 9:25	JHN 9:25	person:BP3117	group:G40	speech	certain
+JHN 9:26	JHN 9:26	group:G40	person:BP3117	speech	certain
+JHN 9:27	JHN 9:27	person:BP3117	group:G40	speech	certain
+JHN 9:28	JHN 9:29	group:G40	person:BP3117	speech	certain
+JHN 9:30	JHN 9:33	person:BP3117	group:G40	speech	certain
+JHN 9:34	JHN 9:34	group:G40	person:BP3117	speech	certain
+JHN 9:35	JHN 9:35	person:BD0002	person:BP3117	speech	certain
+JHN 9:36	JHN 9:36	person:BP3117	person:BD0002	speech	certain
+JHN 9:37	JHN 9:37	person:BD0002	person:BP3117	speech	certain
+JHN 9:38	JHN 9:38	person:BP3117	person:BD0002	speech	certain
+JHN 9:39	JHN 9:39	person:BD0002		speech	certain
+JHN 9:40	JHN 9:40	group:G40	person:BD0002	speech	certain
+JHN 9:41	JHN 10:5	person:BD0002	group:G40	speech	certain
+JHN 10:7	JHN 10:18	person:BD0002	group:G40	speech	certain
+JHN 10:20	JHN 10:20	group:G51	group:G51	speech	certain
+JHN 10:21	JHN 10:21	group:G51	group:G51	speech	certain
+JHN 10:24	JHN 10:24	group:G51	person:BD0002	speech	certain
+JHN 10:25	JHN 10:30	person:BD0002	group:G51	speech	certain
+JHN 10:32	JHN 10:32	person:BD0002	group:G51	speech	certain
+JHN 10:33	JHN 10:33	group:G51	person:BD0002	speech	certain
+JHN 10:34	JHN 10:38	person:BD0002	group:G51	speech	certain
+JHN 10:34	JHN 10:34	person:BD0001		scripture_quotation	certain
+JHN 10:41	JHN 10:41	“beaucoup de gens”		speech	certain
+JHN 11:3	JHN 11:3	person:BP1934|person:BP1936	person:BD0002	reported_speech	certain
+JHN 11:4	JHN 11:4	person:BD0002		speech	certain
+JHN 11:7	JHN 11:7	person:BD0002	group:G32	speech	certain
+JHN 11:8	JHN 11:8	group:G32	person:BD0002	speech	certain
+JHN 11:9	JHN 11:10	person:BD0002	group:G32	speech	certain
+JHN 11:11	JHN 11:11	person:BD0002	group:G32	speech	certain
+JHN 11:12	JHN 11:12	group:G32	person:BD0002	speech	certain
+JHN 11:14	JHN 11:15	person:BD0002	group:G32	speech	certain
+JHN 11:16	JHN 11:16	person:BP2820	group:G32	speech	certain
+JHN 11:21	JHN 11:22	person:BP1934	person:BD0002	speech	certain
+JHN 11:23	JHN 11:23	person:BD0002	person:BP1934	speech	certain
+JHN 11:24	JHN 11:24	person:BP1934	person:BD0002	speech	certain
+JHN 11:25	JHN 11:26	person:BD0002	person:BP1934	speech	certain
+JHN 11:27	JHN 11:27	person:BP1934	person:BD0002	speech	certain
+JHN 11:28	JHN 11:28	person:BP1934	person:BP1936	speech	certain
+JHN 11:31	JHN 11:31	group:G51		thought	certain
+JHN 11:32	JHN 11:32	person:BP1936	person:BD0002	speech	certain
+JHN 11:34	JHN 11:34	person:BD0002	person:BP1936|group:G51	speech	certain
+JHN 11:34	JHN 11:34	person:BP1936|group:G51	person:BD0002	speech	probable
+JHN 11:36	JHN 11:36	group:G51		speech	certain
+JHN 11:37	JHN 11:37	group:G51		speech	certain
+JHN 11:39	JHN 11:39	person:BD0002		speech	certain
+JHN 11:39	JHN 11:39	person:BP1934	person:BD0002	speech	certain
+JHN 11:40	JHN 11:40	person:BD0002	person:BP1934	speech	certain
+JHN 11:41	JHN 11:42	person:BD0002	person:BD0001	prayer	certain
+JHN 11:43	JHN 11:43	person:BD0002	person:BP1809	speech	certain
+JHN 11:44	JHN 11:44	person:BD0002	“la foule”	speech	probable
+JHN 11:47	JHN 11:48	group:G45|group:G40	group:G47	speech	certain
+JHN 11:49	JHN 11:50	person:BP0532	group:G47	speech	certain
+JHN 11:56	JHN 11:56	“beaucoup de gens du pays”	“beaucoup de gens du pays”	speech	certain
+JHN 12:5	JHN 12:5	person:BP1757		speech	certain
+JHN 12:7	JHN 12:8	person:BD0002	person:BP1757	speech	certain
+JHN 12:13	JHN 12:13	“la foule”	person:BD0002	speech	certain
+JHN 12:15	JHN 12:15	“l'Écriture”		scripture_quotation	certain
+JHN 12:19	JHN 12:19	group:G40	group:G40	speech	certain
+JHN 12:21	JHN 12:21	group:G54	person:BP2339	speech	certain
+JHN 12:23	JHN 12:27	person:BD0002	person:BP2339|person:BP0264|group:G54	speech	probable
+JHN 12:28	JHN 12:28	person:BD0002	person:BD0001	prayer	certain
+JHN 12:28	JHN 12:28	person:BD0001	person:BD0002	speech	certain
+JHN 12:29	JHN 12:29	“d'autres (dans la foule)”		speech	certain
+JHN 12:30	JHN 12:32	person:BD0002	“la foule”	speech	certain
+JHN 12:34	JHN 12:34	“la foule”	person:BD0002	speech	certain
+JHN 12:34	JHN 12:34	person:BD0002		reported_speech	certain
+JHN 12:35	JHN 12:36	person:BD0002	“la foule”	speech	certain
+JHN 12:38	JHN 12:38	person:BP0617		scripture_quotation	certain
+JHN 12:40	JHN 12:40	person:BP0617		scripture_quotation	certain
+JHN 12:44	JHN 12:50	person:BD0002		speech	certain
+JHN 13:6	JHN 13:6	person:BP2740	person:BD0002	speech	certain
+JHN 13:7	JHN 13:7	person:BD0002	person:BP2740	speech	certain
+JHN 13:8	JHN 13:8	person:BP2740	person:BD0002	speech	certain
+JHN 13:8	JHN 13:8	person:BD0002	person:BP2740	speech	certain
+JHN 13:9	JHN 13:9	person:BP2740	person:BD0002	speech	certain
+JHN 13:10	JHN 13:10	person:BD0002	person:BP2740	speech	certain
+JHN 13:11	JHN 13:11	person:BD0002	group:G32	reported_speech	certain
+JHN 13:12	JHN 13:20	person:BD0002	group:G32	speech	certain
+JHN 13:18	JHN 13:18	“l'Écriture”		scripture_quotation	certain
+JHN 13:21	JHN 13:21	person:BD0002	group:G32	speech	certain
+JHN 13:25	JHN 13:25	person:BP3118	person:BD0002	speech	certain
+JHN 13:26	JHN 13:26	person:BD0002	person:BP3118	speech	certain
+JHN 13:27	JHN 13:27	person:BD0002	person:BP1757	speech	certain
+JHN 13:29	JHN 13:29	person:BD0002	person:BP1757	reported_speech	certain
+JHN 13:31	JHN 13:35	person:BD0002	group:G32	speech	certain
+JHN 13:36	JHN 13:36	person:BP2740	person:BD0002	speech	certain
+JHN 13:36	JHN 13:36	person:BD0002	person:BP2740	speech	certain
+JHN 13:37	JHN 13:37	person:BP2740	person:BD0002	speech	certain
+JHN 13:38	JHN 14:4	person:BD0002	person:BP2740|group:G32	speech	certain
+JHN 14:5	JHN 14:5	person:BP2820	person:BD0002	speech	certain
+JHN 14:6	JHN 14:7	person:BD0002	person:BP2820|group:G32	speech	certain
+JHN 14:8	JHN 14:8	person:BP2339	person:BD0002	speech	certain
+JHN 14:9	JHN 14:21	person:BD0002	person:BP2339|group:G32	speech	certain
+JHN 14:22	JHN 14:22	person:BP1812	person:BD0002	speech	certain
+JHN 14:23	JHN 16:16	person:BD0002	person:BP1812|group:G32	speech	certain
+JHN 15:25	JHN 15:25	“l'Écriture”		scripture_quotation	certain
+JHN 16:17	JHN 16:17	group:G32	group:G32	speech	certain
+JHN 16:18	JHN 16:18	group:G32	group:G32	speech	certain
+JHN 16:19	JHN 16:28	person:BD0002	group:G32	speech	certain
+JHN 16:29	JHN 16:30	group:G32	person:BD0002	speech	certain
+JHN 16:31	JHN 16:33	person:BD0002	group:G32	speech	certain
+JHN 17:1	JHN 17:26	person:BD0002	person:BD0001	prayer	certain
+JHN 18:4	JHN 18:4	person:BD0002	“la cohorte”|“des huissiers”	speech	certain
+JHN 18:5	JHN 18:5	“la cohorte”|“des huissiers”	person:BD0002	speech	certain
+JHN 18:5	JHN 18:5	person:BD0002	“la cohorte”|“des huissiers”	speech	certain
+JHN 18:6	JHN 18:6	person:BD0002	“la cohorte”|“des huissiers”	reported_speech	certain
+JHN 18:7	JHN 18:7	person:BD0002	“la cohorte”|“des huissiers”	speech	certain
+JHN 18:7	JHN 18:7	“la cohorte”|“des huissiers”	person:BD0002	speech	certain
+JHN 18:8	JHN 18:8	person:BD0002	“la cohorte”|“des huissiers”	speech	certain
+JHN 18:9	JHN 18:9	person:BD0002	person:BD0001	reported_speech	certain
+JHN 18:11	JHN 18:11	person:BD0002	person:BP2740	speech	certain
+JHN 18:14	JHN 18:14	person:BP0532	group:G51	reported_speech	certain
+JHN 18:17	JHN 18:17	person:BP3120	person:BP2740	speech	certain
+JHN 18:17	JHN 18:17	person:BP2740	person:BP3120	speech	certain
+JHN 18:20	JHN 18:21	person:BD0002	person:BP0269	speech	certain
+JHN 18:22	JHN 18:22	person:BP3125	person:BD0002	speech	certain
+JHN 18:23	JHN 18:23	person:BD0002	person:BP3125	speech	certain
+JHN 18:25	JHN 18:25	“des gens”	person:BP2740	speech	disputed
+JHN 18:25	JHN 18:25	person:BP2740	“des gens”	speech	certain
+JHN 18:26	JHN 18:26	person:BP3124	person:BP2740	speech	certain
+JHN 18:29	JHN 18:29	person:BP2360	group:G51	speech	certain
+JHN 18:30	JHN 18:30	group:G51	person:BP2360	speech	certain
+JHN 18:31	JHN 18:31	person:BP2360	group:G51	speech	certain
+JHN 18:31	JHN 18:31	group:G51	person:BP2360	speech	certain
+JHN 18:33	JHN 18:33	person:BP2360	person:BD0002	speech	certain
+JHN 18:34	JHN 18:34	person:BD0002	person:BP2360	speech	certain
+JHN 18:35	JHN 18:35	person:BP2360	person:BD0002	speech	certain
+JHN 18:36	JHN 18:36	person:BD0002	person:BP2360	speech	certain
+JHN 18:37	JHN 18:37	person:BP2360	person:BD0002	speech	certain
+JHN 18:37	JHN 18:37	person:BD0002	person:BP2360	speech	certain
+JHN 18:38	JHN 18:38	person:BP2360	person:BD0002	speech	certain
+JHN 18:38	JHN 18:39	person:BP2360	group:G51	speech	certain
+JHN 18:40	JHN 18:40	group:G51	person:BP2360	speech	certain
+JHN 19:3	JHN 19:3	“les soldats”	person:BD0002	speech	certain
+JHN 19:4	JHN 19:4	person:BP2360	group:G51	speech	certain
+JHN 19:5	JHN 19:5	person:BP2360	group:G51	speech	certain
+JHN 19:6	JHN 19:6	group:G45|“les huissiers”	person:BP2360	speech	certain
+JHN 19:6	JHN 19:6	person:BP2360	group:G45|“les huissiers”	speech	certain
+JHN 19:7	JHN 19:7	group:G51	person:BP2360	speech	certain
+JHN 19:9	JHN 19:9	person:BP2360	person:BD0002	speech	certain
+JHN 19:10	JHN 19:10	person:BP2360	person:BD0002	speech	certain
+JHN 19:11	JHN 19:11	person:BD0002	person:BP2360	speech	certain
+JHN 19:12	JHN 19:12	group:G51	person:BP2360	speech	certain
+JHN 19:14	JHN 19:14	person:BP2360	group:G51	speech	certain
+JHN 19:15	JHN 19:15	group:G51	person:BP2360	speech	certain
+JHN 19:15	JHN 19:15	person:BP2360	group:G51	speech	certain
+JHN 19:15	JHN 19:15	group:G45	person:BP2360	speech	certain
+JHN 19:19	JHN 19:19	person:BP2360		reported_speech	certain
+JHN 19:21	JHN 19:21	group:G45	person:BP2360	speech	certain
+JHN 19:21	JHN 19:21	person:BD0002		reported_speech	certain
+JHN 19:22	JHN 19:22	person:BP2360	group:G45	speech	certain
+JHN 19:24	JHN 19:24	“les soldats”	“les soldats”	speech	certain
+JHN 19:24	JHN 19:24	“l'Écriture”		scripture_quotation	certain
+JHN 19:26	JHN 19:26	person:BD0002	person:BP1935	speech	certain
+JHN 19:27	JHN 19:27	person:BD0002	person:BP3118	speech	certain
+JHN 19:28	JHN 19:28	person:BD0002		speech	certain
+JHN 19:30	JHN 19:30	person:BD0002		speech	certain
+JHN 19:36	JHN 19:36	“l'Écriture”		scripture_quotation	certain
+JHN 19:37	JHN 19:37	“l'Écriture”		scripture_quotation	certain
+JHN 20:2	JHN 20:2	person:BP1940	person:BP2740|person:BP3118	speech	certain
+JHN 20:13	JHN 20:13	“deux anges vêtus de blanc”	person:BP1940	speech	certain
+JHN 20:13	JHN 20:13	person:BP1940	“deux anges vêtus de blanc”	speech	certain
+JHN 20:15	JHN 20:15	person:BD0002	person:BP1940	speech	certain
+JHN 20:15	JHN 20:15	person:BP1940	person:BD0002	speech	certain
+JHN 20:16	JHN 20:16	person:BD0002	person:BP1940	speech	certain
+JHN 20:16	JHN 20:16	person:BP1940	person:BD0002	speech	certain
+JHN 20:17	JHN 20:17	person:BD0002	person:BP1940	speech	certain
+JHN 20:19	JHN 20:19	person:BD0002	group:G32	speech	certain
+JHN 20:21	JHN 20:21	person:BD0002	group:G32	speech	certain
+JHN 20:22	JHN 20:23	person:BD0002	group:G32	speech	certain
+JHN 20:25	JHN 20:25	group:G32	person:BP2820	speech	certain
+JHN 20:25	JHN 20:25	person:BP2820	group:G32	speech	certain
+JHN 20:26	JHN 20:26	person:BD0002	group:G32	speech	certain
+JHN 20:27	JHN 20:27	person:BD0002	person:BP2820	speech	certain
+JHN 20:28	JHN 20:28	person:BP2820	person:BD0002	speech	certain
+JHN 20:29	JHN 20:29	person:BD0002	person:BP2820	speech	certain
+JHN 21:3	JHN 21:3	person:BP2740	group:G32	speech	certain
+JHN 21:3	JHN 21:3	group:G32	person:BP2740	speech	certain
+JHN 21:5	JHN 21:5	person:BD0002	group:G32	speech	certain
+JHN 21:5	JHN 21:5	group:G32	person:BD0002	speech	certain
+JHN 21:6	JHN 21:6	person:BD0002	group:G32	speech	certain
+JHN 21:7	JHN 21:7	person:BP3118	person:BP2740	speech	certain
+JHN 21:10	JHN 21:10	person:BD0002	group:G32	speech	certain
+JHN 21:12	JHN 21:12	person:BD0002	group:G32	speech	certain
+JHN 21:12	JHN 21:12	group:G32	person:BD0002	reported_speech	certain
+JHN 21:15	JHN 21:15	person:BD0002	person:BP2740	speech	certain
+JHN 21:15	JHN 21:15	person:BP2740	person:BD0002	speech	certain
+JHN 21:15	JHN 21:15	person:BD0002	person:BP2740	speech	certain
+JHN 21:16	JHN 21:16	person:BD0002	person:BP2740	speech	certain
+JHN 21:16	JHN 21:16	person:BP2740	person:BD0002	speech	certain
+JHN 21:16	JHN 21:16	person:BD0002	person:BP2740	speech	certain
+JHN 21:17	JHN 21:17	person:BD0002	person:BP2740	speech	certain
+JHN 21:17	JHN 21:17	person:BD0002	person:BP2740	reported_speech	certain
+JHN 21:17	JHN 21:17	person:BP2740	person:BD0002	speech	certain
+JHN 21:17	JHN 21:17	person:BD0002	person:BP2740	speech	certain
+JHN 21:18	JHN 21:18	person:BD0002	person:BP2740	speech	certain
+JHN 21:19	JHN 21:19	person:BD0002	person:BP2740	speech	certain
+JHN 21:20	JHN 21:20	person:BP3118	person:BD0002	reported_speech	certain
+JHN 21:21	JHN 21:21	person:BP2740	person:BD0002	speech	certain
+JHN 21:22	JHN 21:22	person:BD0002	person:BP2740	speech	certain
+JHN 21:23	JHN 21:23	person:BD0002	person:BP2740	reported_speech	certain
+ACT 1:4	ACT 1:5	person:BD0002	group:G34	speech	certain
+ACT 1:6	ACT 1:6	group:G34	person:BD0002	speech	certain
+ACT 1:7	ACT 1:8	person:BD0002	group:G34	speech	certain
+ACT 1:11	ACT 1:11	“deux hommes vêtus de blanc”	group:G34	speech	certain
+ACT 1:16	ACT 1:17	person:BP2740	group:G31	speech	certain
+ACT 1:20	ACT 1:22	person:BP2740	group:G31	speech	certain
+ACT 1:20	ACT 1:20	“le livre des Psaumes”		scripture_quotation	certain
+ACT 1:20	ACT 1:20	“le livre des Psaumes”		scripture_quotation	certain
+ACT 1:24	ACT 1:25	group:G31	person:BD0001	prayer	probable
+ACT 2:7	ACT 2:11	“la multitude”	“la multitude”	speech	certain
+ACT 2:12	ACT 2:12	“la multitude”	“la multitude”	speech	certain
+ACT 2:13	ACT 2:13	“d'autres”		speech	certain
+ACT 2:14	ACT 2:36	person:BP2740	group:G51|“la foule”	speech	certain
+ACT 2:17	ACT 2:21	person:BD0001		scripture_quotation	certain
+ACT 2:25	ACT 2:28	person:BP0993		scripture_quotation	certain
+ACT 2:34	ACT 2:35	person:BP0993		scripture_quotation	certain
+ACT 2:34	ACT 2:35	person:BD0001	person:BD0002	reported_speech	certain
+ACT 2:37	ACT 2:37	“la foule”	person:BP2740|group:G34	speech	certain
+ACT 2:38	ACT 2:39	person:BP2740	“la foule”	speech	certain
+ACT 2:40	ACT 2:40	person:BP2740	“la foule”	speech	certain
+ACT 3:4	ACT 3:4	person:BP2740	person:BP3100	speech	certain
+ACT 3:6	ACT 3:6	person:BP2740	person:BP3100	speech	certain
+ACT 3:12	ACT 3:26	person:BP2740	“le peuple”	speech	certain
+ACT 3:22	ACT 3:23	person:BP2105	group:G50	scripture_quotation	certain
+ACT 3:25	ACT 3:25	person:BD0001	person:BP0058	scripture_quotation	certain
+ACT 4:7	ACT 4:7	group:G47	person:BP2740|person:BP1674	speech	certain
+ACT 4:8	ACT 4:12	person:BP2740	group:G47	speech	certain
+ACT 4:11	ACT 4:11	“l'Écriture”		scripture_quotation	probable
+ACT 4:16	ACT 4:17	group:G47	group:G47	speech	certain
+ACT 4:19	ACT 4:20	person:BP2740|person:BP1674	group:G47	speech	certain
+ACT 4:24	ACT 4:30	group:G31	person:BD0001	prayer	certain
+ACT 4:25	ACT 4:26	person:BD0001		scripture_quotation	certain
+ACT 5:3	ACT 5:4	person:BP2740	person:BP0258	speech	certain
+ACT 5:8	ACT 5:8	person:BP2740	person:BP2467	speech	certain
+ACT 5:8	ACT 5:8	person:BP2467	person:BP2740	speech	certain
+ACT 5:9	ACT 5:9	person:BP2740	person:BP2467	speech	certain
+ACT 5:20	ACT 5:20	“un ange du Seigneur”	group:G34	speech	certain
+ACT 5:23	ACT 5:23	“les huissiers”	group:G47	speech	probable
+ACT 5:25	ACT 5:25	“quelqu'un”	“le commandant du temple”|group:G45	speech	certain
+ACT 5:28	ACT 5:28	“le souverain sacrificateur”	group:G34	speech	certain
+ACT 5:29	ACT 5:32	person:BP2740|group:G34	group:G47	speech	certain
+ACT 5:35	ACT 5:39	person:BP1276	group:G47	speech	certain
+ACT 6:2	ACT 6:4	group:G33	group:G31	speech	certain
+ACT 6:11	ACT 6:11	“des hommes subornés”		speech	certain
+ACT 6:13	ACT 6:14	“de faux témoins”	group:G47	speech	probable
+ACT 7:1	ACT 7:1	“le souverain sacrificateur”	person:BP2771	speech	certain
+ACT 7:2	ACT 7:53	person:BP2771	group:G47	speech	certain
+ACT 7:3	ACT 7:3	person:BD0001	person:BP0058	reported_speech	certain
+ACT 7:6	ACT 7:7	person:BD0001	person:BP0058	reported_speech	probable
+ACT 7:26	ACT 7:26	person:BP2105	“deux Hébreux qui se battaient”	reported_speech	certain
+ACT 7:27	ACT 7:28	“l'Hébreu qui maltraitait son prochain”	person:BP2105	reported_speech	certain
+ACT 7:32	ACT 7:32	person:BD0001	person:BP2105	reported_speech	certain
+ACT 7:33	ACT 7:34	person:BD0001	person:BP2105	reported_speech	certain
+ACT 7:35	ACT 7:35	group:G50	person:BP2105	reported_speech	certain
+ACT 7:37	ACT 7:37	person:BP2105	group:G50	scripture_quotation	certain
+ACT 7:40	ACT 7:40	group:G50	person:BP0001	reported_speech	certain
+ACT 7:42	ACT 7:43	person:BD0001	group:G50	scripture_quotation	certain
+ACT 7:49	ACT 7:50	person:BD0001		scripture_quotation	certain
+ACT 7:56	ACT 7:56	person:BP2771	group:G47	speech	certain
+ACT 7:59	ACT 7:59	person:BP2771	person:BD0002	prayer	certain
+ACT 7:60	ACT 7:60	person:BP2771	person:BD0002	prayer	probable
+ACT 8:10	ACT 8:10	group:G52		speech	certain
+ACT 8:19	ACT 8:19	person:BP2747	person:BP2740|person:BP1674	speech	certain
+ACT 8:20	ACT 8:23	person:BP2740	person:BP2747	speech	certain
+ACT 8:24	ACT 8:24	person:BP2747	person:BP2740|person:BP1674	speech	certain
+ACT 8:26	ACT 8:26	“un ange du Seigneur”	person:BP2342	speech	certain
+ACT 8:29	ACT 8:29	“l'Esprit”	person:BP2342	speech	certain
+ACT 8:30	ACT 8:30	person:BP2342	person:BP3101	speech	certain
+ACT 8:31	ACT 8:31	person:BP3101	person:BP2342	speech	certain
+ACT 8:32	ACT 8:33	person:BP0617		scripture_quotation	certain
+ACT 8:34	ACT 8:34	person:BP3101	person:BP2342	speech	certain
+ACT 8:36	ACT 8:36	person:BP3101	person:BP2342	speech	certain
+ACT 8:37	ACT 8:37	person:BP2342	person:BP3101	speech	certain
+ACT 8:37	ACT 8:37	person:BP3101	person:BP2342	speech	certain
+ACT 9:4	ACT 9:4	person:BD0002	person:BP2474	speech	certain
+ACT 9:5	ACT 9:5	person:BP2474	person:BD0002	speech	certain
+ACT 9:5	ACT 9:5	person:BD0002	person:BP2474	speech	certain
+ACT 9:6	ACT 9:6	person:BP2474	person:BD0002	speech	certain
+ACT 9:6	ACT 9:6	person:BD0002	person:BP2474	speech	certain
+ACT 9:10	ACT 9:10	person:BD0002	person:BP0259	speech	certain
+ACT 9:10	ACT 9:10	person:BP0259	person:BD0002	speech	certain
+ACT 9:11	ACT 9:12	person:BD0002	person:BP0259	speech	certain
+ACT 9:13	ACT 9:14	person:BP0259	person:BD0002	speech	certain
+ACT 9:15	ACT 9:16	person:BD0002	person:BP0259	speech	certain
+ACT 9:17	ACT 9:17	person:BP0259	person:BP2474	speech	certain
+ACT 9:21	ACT 9:21	“tous ceux qui l'entendaient”		speech	certain
+ACT 9:34	ACT 9:34	person:BP2740	person:BP0106	speech	certain
+ACT 9:40	ACT 9:40	person:BP2740	person:BP2779	speech	certain
+ACT 10:3	ACT 10:3	“un ange de Dieu”	person:BP0955	speech	certain
+ACT 10:4	ACT 10:4	person:BP0955	“un ange de Dieu”	speech	certain
+ACT 10:4	ACT 10:6	“un ange de Dieu”	person:BP0955	speech	certain
+ACT 10:13	ACT 10:13	“une voix”	person:BP2740	speech	certain
+ACT 10:14	ACT 10:14	person:BP2740	“une voix”	speech	certain
+ACT 10:15	ACT 10:15	“une voix”	person:BP2740	speech	certain
+ACT 10:19	ACT 10:20	“l'Esprit”	person:BP2740	speech	certain
+ACT 10:21	ACT 10:21	person:BP2740	“les hommes envoyés par Corneille”	speech	certain
+ACT 10:22	ACT 10:22	“les hommes envoyés par Corneille”	person:BP2740	speech	certain
+ACT 10:26	ACT 10:26	person:BP2740	person:BP0955	speech	certain
+ACT 10:28	ACT 10:29	person:BP2740	person:BP0955|“les parents et amis intimes de Corneille”	speech	certain
+ACT 10:30	ACT 10:33	person:BP0955	person:BP2740	speech	certain
+ACT 10:31	ACT 10:32	“un ange de Dieu”	person:BP0955	reported_speech	certain
+ACT 10:34	ACT 10:43	person:BP2740	person:BP0955|“les parents et amis intimes de Corneille”	speech	certain
+ACT 10:47	ACT 10:47	person:BP2740	“quelques frères de Joppé”	speech	probable
+ACT 11:3	ACT 11:3	“les fidèles circoncis”	person:BP2740	speech	certain
+ACT 11:5	ACT 11:17	person:BP2740	“les fidèles circoncis”	speech	certain
+ACT 11:7	ACT 11:7	“une voix”	person:BP2740	reported_speech	certain
+ACT 11:8	ACT 11:8	person:BP2740	“une voix”	reported_speech	certain
+ACT 11:9	ACT 11:9	“une voix”	person:BP2740	reported_speech	certain
+ACT 11:13	ACT 11:14	“un ange de Dieu”	person:BP0955	reported_speech	certain
+ACT 11:16	ACT 11:16	person:BD0002	group:G34	reported_speech	certain
+ACT 11:18	ACT 11:18	“les fidèles circoncis”		speech	certain
+ACT 12:7	ACT 12:7	“un ange du Seigneur”	person:BP2740	speech	certain
+ACT 12:8	ACT 12:8	“un ange du Seigneur”	person:BP2740	speech	certain
+ACT 12:8	ACT 12:8	“un ange du Seigneur”	person:BP2740	speech	certain
+ACT 12:11	ACT 12:11	person:BP2740		speech	certain
+ACT 12:15	ACT 12:15	“les personnes réunies chez Marie”	person:BP2434	speech	certain
+ACT 12:15	ACT 12:15	“les personnes réunies chez Marie”	person:BP2434	speech	certain
+ACT 12:17	ACT 12:17	person:BP2740	“les personnes réunies chez Marie”	speech	certain
+ACT 12:22	ACT 12:22	“le peuple”		speech	certain
+ACT 13:2	ACT 13:2	“le Saint-Esprit”	group:G02	speech	probable
+ACT 13:10	ACT 13:11	person:BP2474	person:BP0403	speech	certain
+ACT 13:15	ACT 13:15	“les chefs de la synagogue”	person:BP2474|person:BP1719	speech	certain
+ACT 13:16	ACT 13:41	person:BP2474	group:G50|“ceux qui craignent Dieu”	speech	certain
+ACT 13:22	ACT 13:22	person:BD0001		scripture_quotation	certain
+ACT 13:25	ACT 13:25	person:BP1673		reported_speech	certain
+ACT 13:33	ACT 13:33	person:BD0001	person:BD0002	scripture_quotation	certain
+ACT 13:34	ACT 13:34	person:BD0001		scripture_quotation	certain
+ACT 13:35	ACT 13:35	person:BD0001		scripture_quotation	certain
+ACT 13:41	ACT 13:41	person:BD0001		scripture_quotation	certain
+ACT 13:46	ACT 13:47	person:BP2474|person:BP1719	group:G51	speech	certain
+ACT 13:47	ACT 13:47	person:BD0001		scripture_quotation	certain
+ACT 14:10	ACT 14:10	person:BP2474	person:BP3102	speech	certain
+ACT 14:11	ACT 14:11	“la foule”		speech	certain
+ACT 14:15	ACT 14:17	person:BP1719|person:BP2474	“la foule”	speech	certain
+ACT 15:1	ACT 15:1	“quelques hommes venus de la Judée”	group:G31	speech	certain
+ACT 15:7	ACT 15:11	person:BP2740	group:G34|“les anciens”|group:G01	speech	certain
+ACT 15:13	ACT 15:21	person:BP0719	group:G34|“les anciens”|group:G01	speech	certain
+ACT 15:16	ACT 15:18	person:BD0001		scripture_quotation	certain
+ACT 15:23	ACT 15:29	group:G34|“les anciens”|group:G01	group:G02|group:G53	letter	certain
+ACT 15:36	ACT 15:36	person:BP2474	person:BP1719	speech	certain
+ACT 16:9	ACT 16:9	“un Macédonien”	person:BP2474	speech	certain
+ACT 16:15	ACT 16:15	person:BP1834	person:BP2474|person:BP2735|person:BP2832|“le narrateur”	speech	certain
+ACT 16:17	ACT 16:17	person:BP3103		speech	certain
+ACT 16:18	ACT 16:18	person:BP2474	“l'esprit de Python”	speech	certain
+ACT 16:20	ACT 16:21	“les maîtres de la servante”	“les préteurs”	speech	certain
+ACT 16:28	ACT 16:28	person:BP2474	person:BP3104	speech	certain
+ACT 16:30	ACT 16:30	person:BP3104	person:BP2474|person:BP2735	speech	certain
+ACT 16:31	ACT 16:31	person:BP2474|person:BP2735	person:BP3104	speech	certain
+ACT 16:35	ACT 16:35	“les préteurs”	person:BP3104	speech	certain
+ACT 16:36	ACT 16:36	person:BP3104	person:BP2474	speech	certain
+ACT 16:37	ACT 16:37	person:BP2474	“les licteurs”	speech	certain
+ACT 17:3	ACT 17:3	person:BP2474	group:G51	speech	certain
+ACT 17:6	ACT 17:7	group:G51|“des hommes de la populace”	“les magistrats de la ville”	speech	certain
+ACT 17:18	ACT 17:18	group:G63		speech	certain
+ACT 17:18	ACT 17:18	group:G63		speech	certain
+ACT 17:19	ACT 17:20	group:G63	person:BP2474	speech	certain
+ACT 17:22	ACT 17:31	person:BP2474	group:G57	speech	certain
+ACT 17:23	ACT 17:23	“une inscription sur un autel”		reported_speech	certain
+ACT 17:28	ACT 17:28	“quelques poètes athéniens”		reported_speech	certain
+ACT 17:32	ACT 17:32	group:G57	person:BP2474	speech	probable
+ACT 18:6	ACT 18:6	person:BP2474	group:G51	speech	certain
+ACT 18:9	ACT 18:10	person:BD0002	person:BP2474	speech	probable
+ACT 18:13	ACT 18:13	group:G51	person:BP1274	speech	certain
+ACT 18:14	ACT 18:15	person:BP1274	group:G51	speech	certain
+ACT 18:21	ACT 18:21	person:BP2474	group:G51	speech	certain
+ACT 19:2	ACT 19:2	person:BP2474	“environ douze disciples”	speech	certain
+ACT 19:2	ACT 19:2	“environ douze disciples”	person:BP2474	speech	certain
+ACT 19:3	ACT 19:3	person:BP2474	“environ douze disciples”	speech	certain
+ACT 19:3	ACT 19:3	“environ douze disciples”	person:BP2474	speech	certain
+ACT 19:4	ACT 19:4	person:BP2474	“environ douze disciples”	speech	certain
+ACT 19:13	ACT 19:13	“les sept fils de Scéva”	“les esprits malins”	speech	certain
+ACT 19:15	ACT 19:15	person:BP3107	“les sept fils de Scéva”	speech	certain
+ACT 19:21	ACT 19:21	person:BP2474		thought	certain
+ACT 19:25	ACT 19:27	person:BP1006	“les ouvriers de Démétrius”	speech	certain
+ACT 19:28	ACT 19:28	“les ouvriers de Démétrius”		speech	certain
+ACT 19:34	ACT 19:34	“la foule”		speech	certain
+ACT 19:35	ACT 19:40	person:BP3108	group:G58	speech	certain
+ACT 20:10	ACT 20:10	person:BP2474	group:G31	speech	certain
+ACT 20:18	ACT 20:35	person:BP2474	group:G39	speech	certain
+ACT 20:35	ACT 20:35	person:BD0002		reported_speech	certain
+ACT 21:11	ACT 21:11	person:BP0107	person:BP2474|“le narrateur”|“les compagnons de Paul”|person:BP2342|“les croyants de l'endroit”	speech	certain
+ACT 21:11	ACT 21:11	“le Saint-Esprit”		reported_speech	certain
+ACT 21:13	ACT 21:13	person:BP2474	“le narrateur”|“les compagnons de Paul”|“les croyants de l'endroit”	speech	certain
+ACT 21:14	ACT 21:14	“le narrateur”|“les compagnons de Paul”|“les croyants de l'endroit”		speech	certain
+ACT 21:20	ACT 21:25	person:BP0719|group:G39	person:BP2474	speech	certain
+ACT 21:28	ACT 21:28	“les Juifs d'Asie”	group:G50	speech	certain
+ACT 21:36	ACT 21:36	“la foule”		speech	certain
+ACT 21:37	ACT 21:37	person:BP2474	person:BP0947	speech	certain
+ACT 21:37	ACT 21:38	person:BP0947	person:BP2474	speech	certain
+ACT 21:39	ACT 21:39	person:BP2474	person:BP0947	speech	certain
+ACT 22:1	ACT 22:1	person:BP2474	group:G50	speech	certain
+ACT 22:3	ACT 22:21	person:BP2474	group:G50	speech	certain
+ACT 22:7	ACT 22:7	person:BD0002	person:BP2474	reported_speech	certain
+ACT 22:8	ACT 22:8	person:BP2474	person:BD0002	reported_speech	certain
+ACT 22:8	ACT 22:8	person:BD0002	person:BP2474	reported_speech	certain
+ACT 22:10	ACT 22:10	person:BP2474	person:BD0002	reported_speech	certain
+ACT 22:10	ACT 22:10	person:BD0002	person:BP2474	reported_speech	certain
+ACT 22:13	ACT 22:13	person:BP0259	person:BP2474	reported_speech	certain
+ACT 22:14	ACT 22:16	person:BP0259	person:BP2474	reported_speech	certain
+ACT 22:18	ACT 22:18	person:BD0002	person:BP2474	reported_speech	certain
+ACT 22:19	ACT 22:20	person:BP2474	person:BD0002	reported_speech	certain
+ACT 22:21	ACT 22:21	person:BD0002	person:BP2474	reported_speech	certain
+ACT 22:22	ACT 22:22	group:G50		speech	certain
+ACT 22:25	ACT 22:25	person:BP2474	person:BP3109	speech	certain
+ACT 22:26	ACT 22:26	person:BP3109	person:BP0947	speech	certain
+ACT 22:27	ACT 22:27	person:BP0947	person:BP2474	speech	certain
+ACT 22:27	ACT 22:27	person:BP2474	person:BP0947	speech	certain
+ACT 22:28	ACT 22:28	person:BP0947	person:BP2474	speech	certain
+ACT 22:28	ACT 22:28	person:BP2474	person:BP0947	speech	certain
+ACT 23:1	ACT 23:1	person:BP2474	group:G47	speech	certain
+ACT 23:3	ACT 23:3	person:BP2474	person:BP0260	speech	certain
+ACT 23:4	ACT 23:4	“ceux qui étaient près de lui”	person:BP2474	speech	certain
+ACT 23:5	ACT 23:5	person:BP2474	“ceux qui étaient près de lui”	speech	certain
+ACT 23:5	ACT 23:5	“la loi”		scripture_quotation	certain
+ACT 23:6	ACT 23:6	person:BP2474	group:G47	speech	certain
+ACT 23:9	ACT 23:9	“quelques scribes du parti des pharisiens”	group:G47	speech	certain
+ACT 23:11	ACT 23:11	person:BD0002	person:BP2474	speech	certain
+ACT 23:14	ACT 23:15	“plus de quarante Juifs conjurés”	group:G45|group:G46	speech	certain
+ACT 23:17	ACT 23:17	person:BP2474	person:BP3110	speech	certain
+ACT 23:18	ACT 23:18	person:BP3110	person:BP0947	speech	certain
+ACT 23:19	ACT 23:19	person:BP0947	person:BP3111	speech	certain
+ACT 23:20	ACT 23:21	person:BP3111	person:BP0947	speech	certain
+ACT 23:23	ACT 23:24	person:BP0947	“deux des centeniers”	speech	certain
+ACT 23:26	ACT 23:30	person:BP0947	person:BP1256	letter	certain
+ACT 23:35	ACT 23:35	person:BP1256	person:BP2474	speech	certain
+ACT 24:2	ACT 24:8	person:BP2813	person:BP1256	speech	certain
+ACT 24:10	ACT 24:21	person:BP2474	person:BP1256	speech	certain
+ACT 24:21	ACT 24:21	person:BP2474	group:G47	reported_speech	certain
+ACT 24:22	ACT 24:22	person:BP1256	person:BP2474|person:BP0260|“des anciens”|person:BP2813	speech	certain
+ACT 24:25	ACT 24:25	person:BP1256	person:BP2474	speech	certain
+ACT 25:5	ACT 25:5	person:BP2362	group:G45|“les principaux d'entre les Juifs”	speech	certain
+ACT 25:8	ACT 25:8	person:BP2474	person:BP2362	speech	certain
+ACT 25:9	ACT 25:9	person:BP2362	person:BP2474	speech	certain
+ACT 25:10	ACT 25:11	person:BP2474	person:BP2362	speech	certain
+ACT 25:12	ACT 25:12	person:BP2362	person:BP2474	speech	certain
+ACT 25:14	ACT 25:21	person:BP2362	person:BP0111	speech	certain
+ACT 25:22	ACT 25:22	person:BP0111	person:BP2362	speech	certain
+ACT 25:22	ACT 25:22	person:BP2362	person:BP0111	speech	certain
+ACT 25:24	ACT 25:27	person:BP2362	person:BP0111|person:BP0482|“les tribuns”|“les principaux de la ville”	speech	certain
+ACT 26:1	ACT 26:1	person:BP0111	person:BP2474	speech	certain
+ACT 26:2	ACT 26:23	person:BP2474	person:BP0111|person:BP2362|person:BP0482|“les tribuns”|“les principaux de la ville”	speech	certain
+ACT 26:14	ACT 26:14	person:BD0002	person:BP2474	reported_speech	certain
+ACT 26:15	ACT 26:15	person:BP2474	person:BD0002	reported_speech	certain
+ACT 26:15	ACT 26:18	person:BD0002	person:BP2474	reported_speech	certain
+ACT 26:24	ACT 26:24	person:BP2362	person:BP2474	speech	certain
+ACT 26:25	ACT 26:27	person:BP2474	person:BP2362|person:BP0111	speech	certain
+ACT 26:28	ACT 26:28	person:BP0111	person:BP2474	speech	certain
+ACT 26:29	ACT 26:29	person:BP2474	person:BP0111|“tous ceux qui m'écoutent”	speech	certain
+ACT 26:31	ACT 26:31	person:BP0111|person:BP2362|person:BP0482|“ceux qui étaient assis avec eux”	person:BP0111|person:BP2362|person:BP0482|“ceux qui étaient assis avec eux”	speech	certain
+ACT 26:32	ACT 26:32	person:BP0111	person:BP2362	speech	certain
+ACT 27:10	ACT 27:10	person:BP2474	“les autres”	speech	certain
+ACT 27:21	ACT 27:26	person:BP2474	“tous ceux du navire”	speech	certain
+ACT 27:24	ACT 27:24	“un ange de Dieu”	person:BP2474	reported_speech	certain
+ACT 27:31	ACT 27:31	person:BP2474	person:BP1760|“les soldats”	speech	certain
+ACT 27:33	ACT 27:34	person:BP2474	“tous ceux du navire”	speech	certain
+ACT 28:4	ACT 28:4	“les barbares”	“les barbares”	speech	certain
+ACT 28:17	ACT 28:20	person:BP2474	“les principaux des Juifs”	speech	certain
+ACT 28:21	ACT 28:22	“les principaux des Juifs”	person:BP2474	speech	certain
+ACT 28:25	ACT 28:28	person:BP2474	“plusieurs Juifs”	speech	certain
+ACT 28:26	ACT 28:27	“le Saint-Esprit”		scripture_quotation	certain
+ROM 1:17	ROM 1:17	“l’Écriture”		scripture_quotation	certain
+ROM 2:24	ROM 2:24	“l’Écriture”	group:G51	scripture_quotation	certain
+ROM 3:4	ROM 3:4	“l’Écriture”	person:BD0001	scripture_quotation	certain
+ROM 3:5	ROM 3:5	person:BP2474		reported_speech	certain
+ROM 3:7	ROM 3:7	“un objecteur”		reported_speech	disputed
+ROM 3:8	ROM 3:8	person:BP2474		reported_speech	certain
+ROM 3:10	ROM 3:18	“la loi”	“ceux qui sont sous la loi”	scripture_quotation	certain
+ROM 4:3	ROM 4:3	“l’Écriture”		scripture_quotation	certain
+ROM 4:7	ROM 4:8	person:BP0993		scripture_quotation	certain
+ROM 4:17	ROM 4:17	person:BD0001	person:BP0058	scripture_quotation	certain
+ROM 4:18	ROM 4:18	person:BD0001	person:BP0058	scripture_quotation	certain
+ROM 4:23	ROM 4:23	“l’Écriture”		scripture_quotation	certain
+ROM 6:1	ROM 6:1	person:BP2474		reported_speech	certain
+ROM 6:15	ROM 6:15	person:BP2474		reported_speech	certain
+ROM 7:7	ROM 7:7	person:BP2474		reported_speech	certain
+ROM 7:7	ROM 7:7	“la loi”		scripture_quotation	certain
+ROM 8:15	ROM 8:15	group:G31	person:BD0001	prayer	certain
+ROM 8:36	ROM 8:36	“l’Écriture”	person:BD0001	scripture_quotation	certain
+ROM 9:7	ROM 9:7	person:BD0001	person:BP0058	scripture_quotation	certain
+ROM 9:9	ROM 9:9	person:BD0001	person:BP0058	scripture_quotation	certain
+ROM 9:12	ROM 9:12	person:BD0001	person:BP2396	scripture_quotation	certain
+ROM 9:13	ROM 9:13	“l’Écriture”		scripture_quotation	certain
+ROM 9:14	ROM 9:14	person:BP2474		reported_speech	certain
+ROM 9:15	ROM 9:15	person:BD0001	person:BP2105	scripture_quotation	certain
+ROM 9:17	ROM 9:17	“l’Écriture”	person:BP2325	scripture_quotation	certain
+ROM 9:19	ROM 9:19	“un interlocuteur imaginé”	person:BP2474	reported_speech	certain
+ROM 9:20	ROM 9:20	“le vase d’argile”	“celui qui l’a formé”	reported_speech	certain
+ROM 9:25	ROM 9:26	person:BD0001		scripture_quotation	certain
+ROM 9:26	ROM 9:26	person:BD0001	“ceux que Dieu n’appelait pas son peuple”	speech	probable
+ROM 9:27	ROM 9:28	person:BP0617		scripture_quotation	certain
+ROM 9:29	ROM 9:29	person:BP0617		scripture_quotation	certain
+ROM 9:33	ROM 9:33	“l’Écriture”		scripture_quotation	certain
+ROM 10:5	ROM 10:5	person:BP2105		scripture_quotation	certain
+ROM 10:6	ROM 10:6	“la personne à qui parle la justice de la foi”		thought	certain
+ROM 10:6	ROM 10:7	“la justice qui vient de la foi”		scripture_quotation	certain
+ROM 10:7	ROM 10:7	“la personne à qui parle la justice de la foi”		thought	certain
+ROM 10:8	ROM 10:8	“la justice qui vient de la foi”		scripture_quotation	certain
+ROM 10:11	ROM 10:11	“l’Écriture”		scripture_quotation	certain
+ROM 10:13	ROM 10:13	“l’Écriture”		scripture_quotation	certain
+ROM 10:15	ROM 10:15	“l’Écriture”		scripture_quotation	certain
+ROM 10:16	ROM 10:16	person:BP0617	person:BD0001	scripture_quotation	certain
+ROM 10:18	ROM 10:18	“l’Écriture”		scripture_quotation	certain
+ROM 10:19	ROM 10:19	person:BP2105	group:G50	scripture_quotation	certain
+ROM 10:20	ROM 10:20	person:BP0617		scripture_quotation	certain
+ROM 10:21	ROM 10:21	person:BP0617		scripture_quotation	certain
+ROM 11:1	ROM 11:1	person:BP2474		reported_speech	certain
+ROM 11:3	ROM 11:3	person:BP1130	person:BD0001	scripture_quotation	certain
+ROM 11:4	ROM 11:4	person:BD0001	person:BP1130	scripture_quotation	certain
+ROM 11:8	ROM 11:8	“l’Écriture”		scripture_quotation	certain
+ROM 11:9	ROM 11:10	person:BP0993	person:BD0001	scripture_quotation	certain
+ROM 11:11	ROM 11:11	person:BP2474		reported_speech	certain
+ROM 11:19	ROM 11:19	“l’interlocuteur issu des païens”	person:BP2474	reported_speech	certain
+ROM 11:26	ROM 11:27	“l’Écriture”		scripture_quotation	certain
+ROM 11:34	ROM 11:34	“l’Écriture”		scripture_quotation	certain
+ROM 11:35	ROM 11:35	“l’Écriture”		scripture_quotation	certain
+ROM 12:19	ROM 12:19	person:BD0001		scripture_quotation	certain
+ROM 12:20	ROM 12:20	“l’Écriture”		scripture_quotation	certain
+ROM 13:9	ROM 13:9	“la loi”		scripture_quotation	certain
+ROM 13:9	ROM 13:9	“la loi”		scripture_quotation	certain
+ROM 14:11	ROM 14:11	person:BD0001		scripture_quotation	certain
+ROM 15:3	ROM 15:3	“l’Écriture”	person:BD0001	scripture_quotation	certain
+ROM 15:9	ROM 15:9	“l’Écriture”	person:BD0001	scripture_quotation	certain
+ROM 15:10	ROM 15:10	“l’Écriture”	group:G53	scripture_quotation	certain
+ROM 15:11	ROM 15:11	“l’Écriture”	group:G53	scripture_quotation	certain
+ROM 15:12	ROM 15:12	person:BP0617		scripture_quotation	certain
+ROM 15:21	ROM 15:21	“l’Écriture”		scripture_quotation	certain
+ROM 16:22	ROM 16:22	person:BP2812	group:G03	speech	certain
+1CO 1:12	1CO 1:12	“des Corinthiens”		speech	certain
+1CO 1:12	1CO 1:12	“des Corinthiens”		speech	certain
+1CO 1:12	1CO 1:12	“des Corinthiens”		speech	certain
+1CO 1:12	1CO 1:12	“des Corinthiens”		speech	certain
+1CO 1:19	1CO 1:19	“l’Écriture”		scripture_quotation	certain
+1CO 1:31	1CO 1:31	“l’Écriture”		scripture_quotation	certain
+1CO 2:9	1CO 2:9	“l’Écriture”		scripture_quotation	certain
+1CO 2:16	1CO 2:16	“l’Écriture”		scripture_quotation	certain
+1CO 3:4	1CO 3:4	“des Corinthiens”		speech	certain
+1CO 3:4	1CO 3:4	“des Corinthiens”		speech	certain
+1CO 3:19	1CO 3:19	“l’Écriture”		scripture_quotation	certain
+1CO 3:20	1CO 3:20	“l’Écriture”		scripture_quotation	certain
+1CO 4:6	1CO 4:6	“auteur de la formule non précisé”		quoted_saying	disputed
+1CO 5:13	1CO 5:13	“l’Écriture”		scripture_quotation	certain
+1CO 6:12	1CO 6:12	“des Corinthiens”		quoted_saying	disputed
+1CO 6:12	1CO 6:12	“des Corinthiens”		quoted_saying	disputed
+1CO 6:13	1CO 6:13	“des Corinthiens”		quoted_saying	disputed
+1CO 6:16	1CO 6:16	“l’Écriture”		scripture_quotation	certain
+1CO 6:18	1CO 6:18	“des Corinthiens”		quoted_saying	disputed
+1CO 7:1	1CO 7:1	“des Corinthiens”	person:BP2474	quoted_saying	disputed
+1CO 8:1	1CO 8:1	“des Corinthiens”		quoted_saying	disputed
+1CO 8:4	1CO 8:4	“des Corinthiens”		quoted_saying	disputed
+1CO 8:8	1CO 8:8	“des Corinthiens”		quoted_saying	disputed
+1CO 9:9	1CO 9:9	“la loi”		scripture_quotation	certain
+1CO 10:7	1CO 10:7	“l’Écriture”		scripture_quotation	certain
+1CO 10:23	1CO 10:23	“des Corinthiens”		quoted_saying	disputed
+1CO 10:26	1CO 10:26	“l’Écriture”		scripture_quotation	certain
+1CO 10:28	1CO 10:28	“la personne qui avertit”	group:G04	reported_speech	certain
+1CO 11:24	1CO 11:24	person:BD0002	group:G33	speech	probable
+1CO 11:25	1CO 11:25	person:BD0002	group:G33	speech	probable
+1CO 12:3	1CO 12:3	“un locuteur hypothétique”		reported_speech	certain
+1CO 12:3	1CO 12:3	“celui qui parle par le Saint-Esprit”		speech	certain
+1CO 12:15	1CO 12:15	“le pied”		reported_speech	certain
+1CO 12:16	1CO 12:16	“l’oreille”		reported_speech	certain
+1CO 12:21	1CO 12:21	“l’œil”	“la main”	reported_speech	certain
+1CO 12:21	1CO 12:21	“la tête”	“les pieds”	reported_speech	certain
+1CO 14:16	1CO 14:16	“la personne qui écoute l’action de grâces”		reported_speech	certain
+1CO 14:21	1CO 14:21	person:BD0001	group:G50	scripture_quotation	certain
+1CO 15:27	1CO 15:27	“l’Écriture”		scripture_quotation	certain
+1CO 15:32	1CO 15:32	“l’Écriture”		scripture_quotation	certain
+1CO 15:33	1CO 15:33	“auteur du proverbe non nommé”		speech	certain
+1CO 15:35	1CO 15:35	“un objecteur imaginé”	person:BP2474	reported_speech	certain
+1CO 15:45	1CO 15:45	“l’Écriture”		scripture_quotation	certain
+1CO 15:54	1CO 15:54	“l’Écriture”		scripture_quotation	certain
+1CO 15:55	1CO 15:55	“l’Écriture”	“la mort”	scripture_quotation	certain
+1CO 16:22	1CO 16:22	person:BP2474	person:BD0002	prayer	disputed
+2CO 1:20	2CO 1:20	person:BP2474|“ceux qui prononcent l’Amen avec Paul”	person:BD0001	prayer	certain
+2CO 4:6	2CO 4:6	person:BD0001		scripture_quotation	certain
+2CO 4:13	2CO 4:13	“l’Écriture”		scripture_quotation	certain
+2CO 6:2	2CO 6:2	person:BD0001		scripture_quotation	certain
+2CO 6:16	2CO 6:16	person:BD0001		scripture_quotation	certain
+2CO 6:17	2CO 6:17	person:BD0001		scripture_quotation	certain
+2CO 6:18	2CO 6:18	person:BD0001		scripture_quotation	certain
+2CO 8:15	2CO 8:15	“l’Écriture”		scripture_quotation	certain
+2CO 9:9	2CO 9:9	“l’Écriture”		scripture_quotation	certain
+2CO 9:10	2CO 9:10	“l’Écriture”		scripture_quotation	certain
+2CO 10:7	2CO 10:7	“celui qui se persuade qu’il est de Christ”		thought	certain
+2CO 10:10	2CO 10:10	“L'auteur de la remarque sur les lettres”		speech	certain
+2CO 10:17	2CO 10:17	“l’Écriture”		scripture_quotation	certain
+2CO 12:9	2CO 12:9	person:BD0002	person:BP2474	speech	certain
+2CO 12:16	2CO 12:16	person:BP2474		reported_speech	disputed
+2CO 13:1	2CO 13:1	“l’Écriture”		scripture_quotation	certain
+GAL 1:9	GAL 1:9	person:BP2474	group:G05	speech	certain
+GAL 1:23	GAL 1:23	“ceux qui rapportent la nouvelle”	group:G17	speech	certain
+GAL 2:14	GAL 2:14	person:BP2474	person:BP2740	speech	disputed
+GAL 2:14	GAL 2:14	person:BP2474	person:BP2740	speech	disputed
+GAL 3:6	GAL 3:6	“l’Écriture”		scripture_quotation	certain
+GAL 3:8	GAL 3:8	“l’Écriture”	person:BP0058	scripture_quotation	certain
+GAL 3:10	GAL 3:10	“l’Écriture”		scripture_quotation	certain
+GAL 3:11	GAL 3:11	“l’Écriture”		scripture_quotation	certain
+GAL 3:12	GAL 3:12	“la loi”		scripture_quotation	certain
+GAL 3:13	GAL 3:13	“l’Écriture”		scripture_quotation	certain
+GAL 3:16	GAL 3:16	“l’Écriture”	person:BP0058	scripture_quotation	certain
+GAL 3:21	GAL 3:21	person:BP2474		reported_speech	certain
+GAL 4:6	GAL 4:6	“l’Esprit saint”	person:BD0001	prayer	certain
+GAL 4:27	GAL 4:27	“l’Écriture”	“la femme stérile”	scripture_quotation	certain
+GAL 4:30	GAL 4:30	“l’Écriture”		scripture_quotation	certain
+GAL 5:14	GAL 5:14	“la loi”		scripture_quotation	certain
+EPH 4:8	EPH 4:8	“l’Écriture”		scripture_quotation	certain
+EPH 4:9	EPH 4:9	“l’Écriture”		scripture_quotation	certain
+EPH 4:26	EPH 4:26	“l’Écriture”		scripture_quotation	certain
+EPH 5:14	EPH 5:14	“voix de la citation non nommée”	“celui qui dort”	hymn	disputed
+EPH 5:31	EPH 5:31	“l’Écriture”		scripture_quotation	certain
+EPH 6:2	EPH 6:3	“la loi”	“les enfants”	scripture_quotation	certain
+PHP 2:6	PHP 2:11	“voix du passage sur le Christ”		hymn	disputed
+PHP 2:11	PHP 2:11	“toute langue appelée à confesser Jésus”		reported_speech	certain
+COL 1:15	COL 1:20	“voix du passage sur le Fils”		hymn	disputed
+COL 2:21	COL 2:21	“ceux qui imposent ces préceptes”	group:G08	speech	certain
+COL 4:10	COL 4:10	“auteur des instructions sur l’accueil de Marc”	group:G08	speech	disputed
+COL 4:17	COL 4:17	group:G08	person:BP0292	reported_speech	certain
+1TH 4:15	1TH 4:15	person:BD0002	group:G09	speech	disputed
+1TH 5:3	1TH 5:3	“les gens qui se croient en sûreté”		reported_speech	certain
+2TH 3:10	2TH 3:10	person:BP2474|person:BP2735|person:BP2832	group:G09	speech	certain
+1TI 1:15	1TI 1:15	“voix de la parole dite certaine”		speech	certain
+1TI 3:1	1TI 3:1	“voix de la parole dite certaine”		speech	certain
+1TI 3:16	1TI 3:16	“voix de la confession sur le mystère de la piété”		hymn	disputed
+1TI 4:1	1TI 4:1	“l’Esprit saint”		speech	disputed
+1TI 4:8	1TI 4:8	“voix de la parole dite certaine”		speech	disputed
+1TI 5:18	1TI 5:18	“l’Écriture”		scripture_quotation	certain
+1TI 5:18	1TI 5:18	“l’Écriture”		scripture_quotation	certain
+2TI 2:11	2TI 2:13	“voix de la parole dite certaine”		hymn	disputed
+2TI 2:19	2TI 2:19	“l’Écriture”		scripture_quotation	certain
+2TI 2:19	2TI 2:19	“voix de la seconde inscription du sceau”		speech	disputed
+TIT 1:12	TIT 1:12	“Le prophète crétois cité”		speech	certain
+TIT 3:4	TIT 3:7	“voix de la parole dite certaine”		speech	disputed
+HEB 1:5	HEB 1:5	person:BD0001	person:BD0002	scripture_quotation	certain
+HEB 1:5	HEB 1:5	person:BD0001		scripture_quotation	certain
+HEB 1:5	HEB 1:5	person:BD0001	person:BD0002	scripture_quotation	certain
+HEB 1:5	HEB 1:5	person:BD0001		scripture_quotation	certain
+HEB 1:6	HEB 1:6	person:BD0001	“les anges de Dieu”	scripture_quotation	certain
+HEB 1:7	HEB 1:7	person:BD0001		scripture_quotation	certain
+HEB 1:8	HEB 1:9	person:BD0001	person:BD0002	scripture_quotation	certain
+HEB 1:10	HEB 1:12	person:BD0001	person:BD0002	scripture_quotation	certain
+HEB 1:13	HEB 1:13	person:BD0001	person:BD0002	scripture_quotation	certain
+HEB 2:6	HEB 2:8	“Le témoin cité en Hébreux 2,6”	person:BD0001	scripture_quotation	certain
+HEB 2:12	HEB 2:12	person:BD0002	person:BD0001	scripture_quotation	certain
+HEB 2:13	HEB 2:13	person:BD0002	person:BD0001	scripture_quotation	certain
+HEB 2:13	HEB 2:13	person:BD0002		scripture_quotation	certain
+HEB 3:7	HEB 3:11	“l’Esprit saint”		scripture_quotation	certain
+HEB 3:10	HEB 3:10	person:BD0001		speech	certain
+HEB 3:11	HEB 3:11	person:BD0001		speech	certain
+HEB 3:15	HEB 3:15	“l’Esprit saint”		scripture_quotation	certain
+HEB 4:3	HEB 4:3	person:BD0001		scripture_quotation	certain
+HEB 4:4	HEB 4:4	“l’Écriture”		scripture_quotation	certain
+HEB 4:5	HEB 4:5	person:BD0001		scripture_quotation	certain
+HEB 4:7	HEB 4:7	person:BD0001		scripture_quotation	certain
+HEB 5:5	HEB 5:5	person:BD0001	person:BD0002	scripture_quotation	certain
+HEB 5:6	HEB 5:6	person:BD0001	person:BD0002	scripture_quotation	certain
+HEB 6:14	HEB 6:14	person:BD0001	person:BP0058	scripture_quotation	certain
+HEB 7:17	HEB 7:17	person:BD0001	person:BD0002	scripture_quotation	certain
+HEB 7:21	HEB 7:21	person:BD0001	person:BD0002	scripture_quotation	certain
+HEB 7:21	HEB 7:21	person:BD0001	person:BD0002	speech	certain
+HEB 8:5	HEB 8:5	person:BD0001	person:BP2105	scripture_quotation	certain
+HEB 8:8	HEB 8:12	person:BD0001	group:G50	scripture_quotation	certain
+HEB 8:11	HEB 8:11	“celui qui enseigne son concitoyen ou son frère”	“le concitoyen ou le frère”	reported_speech	certain
+HEB 9:20	HEB 9:20	person:BP2105	group:G50	scripture_quotation	certain
+HEB 10:5	HEB 10:6	person:BD0002	person:BD0001	scripture_quotation	certain
+HEB 10:7	HEB 10:7	person:BD0002	person:BD0001	scripture_quotation	certain
+HEB 10:8	HEB 10:8	person:BD0002	person:BD0001	scripture_quotation	certain
+HEB 10:9	HEB 10:9	person:BD0002	person:BD0001	scripture_quotation	certain
+HEB 10:16	HEB 10:16	“l’Esprit saint”		scripture_quotation	certain
+HEB 10:17	HEB 10:17	“l’Esprit saint”		scripture_quotation	certain
+HEB 10:30	HEB 10:30	person:BD0001		scripture_quotation	certain
+HEB 10:30	HEB 10:30	person:BD0001		scripture_quotation	certain
+HEB 10:37	HEB 10:38	“l’Écriture”		scripture_quotation	certain
+HEB 11:18	HEB 11:18	person:BD0001	person:BP0058	scripture_quotation	certain
+HEB 11:19	HEB 11:19	person:BP0058		thought	certain
+HEB 12:5	HEB 12:6	“l’Écriture”	group:G23	scripture_quotation	certain
+HEB 12:12	HEB 12:12	“l’Écriture”		scripture_quotation	certain
+HEB 12:20	HEB 12:20	person:BD0001	group:G50	scripture_quotation	probable
+HEB 12:21	HEB 12:21	person:BP2105		speech	certain
+HEB 12:26	HEB 12:26	person:BD0001		scripture_quotation	certain
+HEB 12:29	HEB 12:29	“l’Écriture”		scripture_quotation	certain
+HEB 13:5	HEB 13:5	person:BD0001		scripture_quotation	certain
+HEB 13:6	HEB 13:6	“l’auteur d’Hébreux”|group:G23		scripture_quotation	certain
+JAS 1:13	JAS 1:13	“la personne tentée”		reported_speech	certain
+JAS 2:3	JAS 2:3	group:G24	“l’homme en habit magnifique”	reported_speech	certain
+JAS 2:3	JAS 2:3	group:G24	“le pauvre misérablement vêtu”	reported_speech	certain
+JAS 2:3	JAS 2:3	group:G24	“le pauvre misérablement vêtu”	reported_speech	certain
+JAS 2:8	JAS 2:8	“l’Écriture”		scripture_quotation	certain
+JAS 2:11	JAS 2:11	person:BD0001		scripture_quotation	certain
+JAS 2:11	JAS 2:11	person:BD0001		scripture_quotation	certain
+JAS 2:16	JAS 2:16	“un membre de la communauté”	“le frère ou la sœur qui manque du nécessaire”	reported_speech	certain
+JAS 2:18	JAS 2:18	“un interlocuteur imaginé”	“la personne à qui l’interlocuteur oppose ses œuvres”	reported_speech	disputed
+JAS 2:23	JAS 2:23	“l’Écriture”		scripture_quotation	certain
+JAS 4:5	JAS 4:5	“l’Écriture”		scripture_quotation	disputed
+JAS 4:6	JAS 4:6	“l’Écriture”		scripture_quotation	certain
+JAS 4:13	JAS 4:13	“ceux qui projettent de faire du commerce”		speech	certain
+JAS 4:15	JAS 4:15	“ceux auxquels Jacques recommande cette formule”		reported_speech	certain
+1PE 1:16	1PE 1:16	person:BD0001		scripture_quotation	certain
+1PE 1:24	1PE 1:25	“l’Écriture”		scripture_quotation	certain
+1PE 2:6	1PE 2:6	“l’Écriture”		scripture_quotation	certain
+1PE 2:7	1PE 2:7	“l’Écriture”		scripture_quotation	certain
+1PE 2:8	1PE 2:8	“l’Écriture”		scripture_quotation	certain
+1PE 2:22	1PE 2:22	“l’Écriture”		scripture_quotation	certain
+1PE 2:24	1PE 2:24	“l’Écriture”		scripture_quotation	certain
+1PE 3:10	1PE 3:12	“l’Écriture”		scripture_quotation	certain
+1PE 3:14	1PE 3:15	“l’Écriture”		scripture_quotation	disputed
+1PE 4:8	1PE 4:8	“l’Écriture”		scripture_quotation	certain
+1PE 4:18	1PE 4:18	“l’Écriture”		scripture_quotation	certain
+1PE 5:5	1PE 5:5	“l’Écriture”		scripture_quotation	certain
+2PE 1:17	2PE 1:17	person:BD0001	person:BD0002|person:BP2740|“les autres témoins sur la montagne”	speech	certain
+2PE 2:22	2PE 2:22	“l’Écriture”		scripture_quotation	certain
+2PE 2:22	2PE 2:22	“voix du proverbe cité”		speech	certain
+2PE 3:4	2PE 3:4	“les moqueurs annoncés”		reported_speech	certain
+2PE 3:8	2PE 3:8	“l’Écriture”		scripture_quotation	disputed
+1JN 1:5	1JN 1:5	person:BD0002		speech	disputed
+1JN 1:6	1JN 1:6	“ceux à qui l’auteur prête cette affirmation”		reported_speech	certain
+1JN 1:8	1JN 1:8	“ceux à qui l’auteur prête cette affirmation”		reported_speech	certain
+1JN 1:10	1JN 1:10	“ceux à qui l’auteur prête cette affirmation”		reported_speech	certain
+1JN 2:4	1JN 2:4	“celui qui prétend connaître Dieu”		reported_speech	certain
+1JN 2:6	1JN 2:6	“celui qui dit demeurer en Dieu”		reported_speech	certain
+1JN 2:9	1JN 2:9	“celui qui affirme être dans la lumière”		reported_speech	certain
+1JN 4:15	1JN 4:15	“celui qui confessera Jésus”		reported_speech	certain
+1JN 4:20	1JN 4:20	“celui qui affirme aimer Dieu mais hait son frère”		reported_speech	certain
+2JN 1:10	2JN 1:10	group:G28	“celui qui vient sans apporter cette doctrine”	reported_speech	certain
+JUD 1:9	JUD 1:9	person:BP2065	person:BP2471	speech	certain
+JUD 1:14	JUD 1:15	person:BP1191		speech	certain
+JUD 1:18	JUD 1:18	group:G34	group:G29	speech	disputed
+REV 1:8	REV 1:8	person:BD0001		speech	certain
+REV 1:11	REV 1:11	person:BD0002	person:BP1674	speech	probable
+REV 1:17	REV 1:20	person:BD0002	person:BP1674	speech	certain
+REV 1:17	REV 1:20	person:BD0002	person:BP1674	speech	certain
+REV 2:1	REV 2:1	person:BD0002	person:BP1674	speech	certain
+REV 2:2	REV 2:7	person:BD0002	“l’ange de l’Église d’Éphèse”|group:G06	speech	certain
+REV 2:7	REV 2:7	“l’Esprit saint”	group:G06	speech	certain
+REV 2:8	REV 2:8	person:BD0002	person:BP1674	speech	certain
+REV 2:9	REV 2:11	person:BD0002	“l’ange de l’Église de Smyrne”|group:G11	speech	certain
+REV 2:11	REV 2:11	“l’Esprit saint”	group:G11	speech	certain
+REV 2:12	REV 2:12	person:BD0002	person:BP1674	speech	certain
+REV 2:13	REV 2:17	person:BD0002	“l’ange de l’Église de Pergame”|group:G12	speech	certain
+REV 2:17	REV 2:17	“l’Esprit saint”	group:G12	speech	certain
+REV 2:18	REV 2:18	person:BD0002	person:BP1674	speech	certain
+REV 2:19	REV 2:23	person:BD0002	“l’ange de l’Église de Thyatire”|group:G13	speech	certain
+REV 2:24	REV 2:24	“ceux qui parlent des profondeurs”		quoted_saying	disputed
+REV 2:24	REV 2:29	person:BD0002	“les autres fidèles de Thyatire qui ne reçoivent pas cette doctrine”	speech	certain
+REV 2:27	REV 2:27	person:BD0002		scripture_quotation	certain
+REV 3:1	REV 3:1	person:BD0002	person:BP1674	speech	certain
+REV 3:1	REV 3:6	person:BD0002	“l’ange de l’Église de Sardes”|group:G14	speech	certain
+REV 3:7	REV 3:7	person:BD0002	person:BP1674	speech	certain
+REV 3:8	REV 3:13	person:BD0002	“l’ange de l’Église de Philadelphie”|group:G15	speech	certain
+REV 3:14	REV 3:14	person:BD0002	person:BP1674	speech	certain
+REV 3:15	REV 3:22	person:BD0002	“l’ange de l’Église de Laodicée”|group:G10	speech	certain
+REV 3:17	REV 3:17	“l’ange de l’Église de Laodicée”|group:G10		speech	certain
+REV 4:1	REV 4:1	person:BD0002	person:BP1674	speech	probable
+REV 4:8	REV 4:8	“Le premier être vivant”|“Le deuxième être vivant”|“Le troisième être vivant”|“Le quatrième être vivant”	person:BD0001	speech	certain
+REV 4:11	REV 4:11	“les vingt-quatre vieillards”	person:BD0001	prayer	certain
+REV 5:2	REV 5:2	“L'ange qui demande qui peut ouvrir le livre”		speech	certain
+REV 5:5	REV 5:5	“Le vieillard qui console Jean”	person:BP1674	speech	certain
+REV 5:9	REV 5:10	“Le premier être vivant”|“Le deuxième être vivant”|“Le troisième être vivant”|“Le quatrième être vivant”|“les vingt-quatre vieillards”	person:BD0002	hymn	certain
+REV 5:12	REV 5:12	“les anges autour du trône”		speech	certain
+REV 5:13	REV 5:13	“toutes les créatures”	person:BD0001|person:BD0002	speech	certain
+REV 5:14	REV 5:14	“Le premier être vivant”|“Le deuxième être vivant”|“Le troisième être vivant”|“Le quatrième être vivant”	person:BD0001|person:BD0002	speech	certain
+REV 6:1	REV 6:1	“Le premier être vivant”	“Le cavalier du cheval blanc”	speech	disputed
+REV 6:3	REV 6:3	“Le deuxième être vivant”	“Le cavalier du cheval roux”	speech	disputed
+REV 6:5	REV 6:5	“Le troisième être vivant”	“Le cavalier du cheval noir”	speech	disputed
+REV 6:6	REV 6:6	“La voix au milieu des quatre êtres vivants”		speech	certain
+REV 6:7	REV 6:7	“Le quatrième être vivant”	“la Mort”	speech	disputed
+REV 6:10	REV 6:10	“les âmes des personnes immolées”	“le Maître saint et véritable”	prayer	certain
+REV 6:16	REV 6:17	“les hommes qui se cachent dans les cavernes”	“les montagnes et les rochers”	speech	certain
+REV 7:3	REV 7:3	“L'ange qui monte de l'orient”	“les quatre anges qui retiennent les vents”	speech	certain
+REV 7:10	REV 7:10	“la foule en robes blanches”	person:BD0001|person:BD0002	speech	certain
+REV 7:12	REV 7:12	“les anges autour du trône”	person:BD0001	prayer	certain
+REV 7:13	REV 7:13	“Le vieillard qui explique les robes blanches”	person:BP1674	speech	certain
+REV 7:14	REV 7:14	person:BP1674	“Le vieillard qui explique les robes blanches”	speech	certain
+REV 7:14	REV 7:17	“Le vieillard qui explique les robes blanches”	person:BP1674	speech	certain
+REV 8:13	REV 8:13	“L'aigle qui annonce trois malheurs”	“les habitants de la terre”	speech	certain
+REV 9:14	REV 9:14	“La voix des cornes de l'autel”	“Le sixième ange à la trompette”	speech	certain
+REV 10:4	REV 10:4	“La voix qui parle à Jean des tonnerres et du livre”	person:BP1674	speech	certain
+REV 10:6	REV 10:7	“L'ange puissant au petit livre”		speech	disputed
+REV 10:8	REV 10:8	“La voix qui parle à Jean des tonnerres et du livre”	person:BP1674	speech	certain
+REV 10:9	REV 10:9	“L'ange puissant au petit livre”	person:BP1674	speech	certain
+REV 10:11	REV 10:11	“ceux qui chargent Jean de prophétiser”	person:BP1674	speech	certain
+REV 11:1	REV 11:3	“La voix qui commande de mesurer le temple”	person:BP1674	speech	disputed
+REV 11:12	REV 11:12	“La voix qui appelle les deux témoins”	“Un des deux témoins”|“L'autre témoin”	speech	certain
+REV 11:15	REV 11:15	“les fortes voix dans le ciel”	person:BD0001|person:BD0002	speech	certain
+REV 11:17	REV 11:18	“les vingt-quatre vieillards”	person:BD0001	prayer	certain
+REV 12:10	REV 12:12	“La voix céleste qui annonce la chute de l'accusateur”	“ceux qui habitent dans les cieux”|“les habitants de la terre”	speech	certain
+REV 13:4	REV 13:4	“les habitants de la terre”		speech	certain
+REV 14:7	REV 14:7	“L'ange qui annonce l'Évangile éternel”	“les habitants de la terre”|“les nations de la vision”	speech	certain
+REV 14:8	REV 14:8	“Le deuxième ange annonciateur”		speech	certain
+REV 14:9	REV 14:11	“Le troisième ange annonciateur”	“les habitants de la terre”	speech	disputed
+REV 14:13	REV 14:13	“La voix qui dicte la béatitude des morts”	person:BP1674	speech	certain
+REV 14:13	REV 14:13	“La voix qui dicte la béatitude des morts”	person:BP1674	speech	certain
+REV 14:13	REV 14:13	“l’Esprit saint”		speech	certain
+REV 14:15	REV 14:15	“L'ange qui ordonne de moissonner”	“Celui qui moissonne depuis la nuée blanche”	speech	certain
+REV 14:18	REV 14:18	“L'ange qui a autorité sur le feu”	“L'ange à la faucille tranchante”	speech	certain
+REV 15:3	REV 15:4	“ceux qui ont vaincu la bête”	person:BD0001	hymn	certain
+REV 16:1	REV 16:1	“La voix qui ordonne de verser les coupes”	“Le premier ange aux coupes”|“Le deuxième ange aux coupes”|“Le troisième ange aux coupes”|“Le quatrième ange aux coupes”|“Le cinquième ange aux coupes”|“Le sixième ange aux coupes”|“Le septième ange aux coupes”	speech	certain
+REV 16:5	REV 16:6	“L'ange des eaux”	person:BD0001	prayer	certain
+REV 16:7	REV 16:7	“L'autel qui proclame la justice du jugement”	person:BD0001	prayer	certain
+REV 16:15	REV 16:15	person:BD0002		speech	probable
+REV 16:17	REV 16:17	“La voix qui clôt le versement des coupes”		speech	certain
+REV 17:1	REV 17:2	“L'ange aux coupes qui montre Babylone”	person:BP1674	speech	certain
+REV 17:7	REV 17:14	“L'ange aux coupes qui montre Babylone”	person:BP1674	speech	certain
+REV 17:15	REV 17:18	“L'ange aux coupes qui montre Babylone”	person:BP1674	speech	certain
+REV 18:2	REV 18:3	“L'autre ange qui annonce la chute de Babylone”		speech	certain
+REV 18:4	REV 18:5	“La voix qui ordonne de sortir de Babylone”	“le peuple invité à sortir de Babylone”	speech	certain
+REV 18:6	REV 18:8	“La voix qui ordonne de sortir de Babylone”	“ceux qui doivent exécuter le jugement”	speech	certain
+REV 18:7	REV 18:7	“Babylone la grande, la femme figurant la ville”		thought	certain
+REV 18:10	REV 18:10	“les rois de la terre”	“Babylone la grande, la femme figurant la ville”	speech	certain
+REV 18:16	REV 18:17	“les marchands de la terre”	“Babylone la grande, la femme figurant la ville”	speech	certain
+REV 18:18	REV 18:18	“les marins, les pilotes et ceux qui vivent de la mer”		speech	certain
+REV 18:19	REV 18:19	“les marins, les pilotes et ceux qui vivent de la mer”	“Babylone la grande, la femme figurant la ville”	speech	certain
+REV 18:20	REV 18:20	person:BP1674	“le ciel”|group:G31|group:G34|“les prophètes”	speech	disputed
+REV 18:21	REV 18:24	“L'ange qui jette la meule dans la mer”	“Babylone la grande, la femme figurant la ville”	speech	certain
+REV 19:1	REV 19:2	“la foule nombreuse dans le ciel”	person:BD0001	speech	certain
+REV 19:3	REV 19:3	“la foule nombreuse dans le ciel”	person:BD0001	speech	certain
+REV 19:4	REV 19:4	“les vingt-quatre vieillards”|“les quatre êtres vivants”	person:BD0001	speech	certain
+REV 19:5	REV 19:5	“La voix du trône qui ordonne de louer Dieu”	“tous les serviteurs de Dieu”	speech	certain
+REV 19:6	REV 19:8	“la foule nombreuse dans le ciel”		speech	disputed
+REV 19:9	REV 19:9	“L'ange qui dicte la béatitude du festin”	person:BP1674	speech	certain
+REV 19:9	REV 19:9	“L'ange qui dicte la béatitude du festin”	person:BP1674	speech	certain
+REV 19:9	REV 19:9	“L'ange qui dicte la béatitude du festin”	person:BP1674	speech	certain
+REV 19:10	REV 19:10	“L'ange qui dicte la béatitude du festin”	person:BP1674	speech	disputed
+REV 19:17	REV 19:18	“L'ange qui appelle les oiseaux depuis le soleil”	“les oiseaux volant au milieu du ciel”	speech	certain
+REV 21:3	REV 21:4	“La voix qui annonce la demeure de Dieu parmi les hommes”		speech	certain
+REV 21:5	REV 21:5	person:BD0001		speech	certain
+REV 21:5	REV 21:5	person:BD0001	person:BP1674	speech	certain
+REV 21:6	REV 21:8	person:BD0001	person:BP1674	speech	certain
+REV 21:9	REV 21:9	“L'ange aux coupes qui montre la nouvelle Jérusalem”	person:BP1674	speech	certain
+REV 22:6	REV 22:6	“L'ange aux coupes qui montre la nouvelle Jérusalem”	person:BP1674	speech	probable
+REV 22:7	REV 22:7	person:BD0002		speech	probable
+REV 22:7	REV 22:7	“la voix de la béatitude”		speech	disputed
+REV 22:9	REV 22:9	“L'ange aux coupes qui montre la nouvelle Jérusalem”	person:BP1674	speech	certain
+REV 22:10	REV 22:11	“L'ange aux coupes qui montre la nouvelle Jérusalem”	person:BP1674	speech	certain
+REV 22:12	REV 22:13	person:BD0002		speech	disputed
+REV 22:14	REV 22:15	“la voix de la béatitude finale”		speech	disputed
+REV 22:16	REV 22:16	person:BD0002	group:G06|group:G11|group:G12|group:G13|group:G14|group:G15|group:G10	speech	certain
+REV 22:17	REV 22:17	“l’Esprit saint”|“l’épouse de l’Agneau”	person:BD0002	speech	disputed
+REV 22:17	REV 22:17	“celui qui entend”	person:BD0002	reported_speech	disputed
+REV 22:18	REV 22:19	person:BP1674	“ceux qui entendent les paroles du livre”	speech	disputed
+REV 22:20	REV 22:20	person:BD0002		speech	certain
+REV 22:20	REV 22:20	person:BP1674	person:BD0002	prayer	certain

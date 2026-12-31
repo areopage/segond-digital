@@ -1,0 +1,339 @@
+ref	n	word	after	lemma	pos	expression_start	expression	greek_id	greek	greek_lemma	strong	link	entities
+2JN 1:1	1	L	’	le	definite_article			n63001001001	Ὁ	ὁ	G3588	translation	
+2JN 1:1	2	ancien	,_	ancien	adjective			n63001001002	πρεσβύτερος	πρεσβύτερος	G4245	translation	object:O:25.2.5|person:BP3084
+2JN 1:1	3	à	_	à	preposition								
+2JN 1:1	4	Kyria	_	Kyria	proper_noun			n63001001004	κυρίᾳ	κυρία	G2959	translation	person:BP3085
+2JN 1:1	5	l	’	le	definite_article								
+2JN 1:1	6	élue	_	élu	noun			n63001001003	ἐκλεκτῇ	ἐκλεκτός	G1588	translation	person:BP3085
+2JN 1:1	7	et	_	et	coordinating_conjunction			n63001001005	καὶ	καί	G2532	translation	
+2JN 1:1	8	à	_	à	preposition								
+2JN 1:1	9	ses	_	son	possessive_determiner			n63001001008	αὐτῆς	αὐτός	G846	translation	person:BP3085
+2JN 1:1	10	enfants	,_	enfant	noun			n63001001007	τέκνοις	τέκνον	G5043	translation	group:G28
+2JN 1:1	11	que	_	que	relative_pronoun			n63001001009	οὓς	ὅς	G3739	translation	
+2JN 1:1	12	j’		je	personal_pronoun			n63001001010	ἐγὼ	ἐγώ	G1473	translation	person:BP3084
+2JN 1:1	13	aime	_	aimer	verb			n63001001011	ἀγαπῶ	ἀγαπάω	G25	translation	
+2JN 1:1	14	dans	_	dans	preposition			n63001001012	ἐν	ἐν	G1722	translation	
+2JN 1:1	15	la	_	le	definite_article								
+2JN 1:1	16	vérité	,_-	vérité	noun			n63001001013	ἀληθείᾳ	ἀλήθεια	G225	translation	
+2JN 1:1	17	et	_	et	coordinating_conjunction			n63001001014	καὶ	καί	G2532	translation	
+2JN 1:1	18	ce	_	ce	demonstrative_pronoun								
+2JN 1:1	19	n	’	ne	negation			n63001001015	οὐκ	οὐ	G3756	translation	
+2JN 1:1	20	est	_	être	verb								
+2JN 1:1	21	pas	_	pas	negation			n63001001015	οὐκ	οὐ	G3756	translation	
+2JN 1:1	22	moi	_	moi	personal_pronoun			n63001001016	ἐγὼ	ἐγώ	G1473	translation	person:BP3084
+2JN 1:1	23	seul	_	seul	adjective			n63001001017	μόνος	μόνος	G3441	translation	
+2JN 1:1	24	qui	_	qui	relative_pronoun								
+2JN 1:1	25	les	_	le	personal_pronoun								
+2JN 1:1	26	aime	,_	aimer	verb			n63001001011	ἀγαπῶ	ἀγαπάω	G25	translation	
+2JN 1:1	27	mais	_	mais	coordinating_conjunction			n63001001018	ἀλλὰ	ἀλλά	G235	translation	
+2JN 1:1	28	aussi	_	aussi	adverb			n63001001019	καὶ	καί	G2532	translation	
+2JN 1:1	29	tous	_	tout	indefinite_pronoun			n63001001020	πάντες	πᾶς	G3956	translation	
+2JN 1:1	30	ceux	_	ceux	demonstrative_pronoun			n63001001021	οἱ	ὁ	G3588	translation	
+2JN 1:1	31	qui	_	qui	relative_pronoun			n63001001022	ἐγνωκότες	γινώσκω	G1097	relative	
+2JN 1:1	32	ont	_	avoir	auxiliary			n63001001022	ἐγνωκότες	γινώσκω	G1097	auxiliary	
+2JN 1:1	33	connu	_	connaître	verb			n63001001022	ἐγνωκότες	γινώσκω	G1097	translation	
+2JN 1:1	34	la	_	le	definite_article			n63001001023	τὴν	ὁ	G3588	translation	
+2JN 1:1	35	vérité	,_-	vérité	noun			n63001001024	ἀλήθειαν	ἀλήθεια	G225	translation	
+2JN 1:2	1	à	_	à	preposition	1	à cause de	n63001002001	διὰ	διά	G1223	translation	
+2JN 1:2	2	cause	_	cause	noun	1	à cause de	n63001002001	διὰ	διά	G1223	translation	
+2JN 1:2	3	de	_	de	preposition	1	à cause de	n63001002001	διὰ	διά	G1223	translation	
+2JN 1:2	4	la	_	le	definite_article			n63001002002	τὴν	ὁ	G3588	translation	
+2JN 1:2	5	vérité	_	vérité	noun			n63001002003	ἀλήθειαν	ἀλήθεια	G225	translation	
+2JN 1:2	6	qui	_	qui	relative_pronoun			n63001002004	τὴν	ὁ	G3588	translation	
+2JN 1:2	7	demeure	_	demeurer	verb			n63001002005	μένουσαν	μένω	G3306	translation	
+2JN 1:2	8	en	_	en	preposition			n63001002006	ἐν	ἐν	G1722	translation	
+2JN 1:2	9	nous	,_	nous	personal_pronoun			n63001002007	ἡμῖν	ἐγώ	G1473	translation	
+2JN 1:2	10	et	_	et	coordinating_conjunction			n63001002008	καὶ	καί	G2532	translation	
+2JN 1:2	11	qui	_	qui	relative_pronoun								
+2JN 1:2	12	sera	_	être	verb			n63001002011	ἔσται	εἰμί	G1510	translation	
+2JN 1:2	13	avec	_	avec	preposition			n63001002009	μεθ’	μετά	G3326	translation	
+2JN 1:2	14	nous	_	nous	personal_pronoun			n63001002010	ἡμῶν	ἐγώ	G1473	translation	
+2JN 1:2	15	pour	_	pour	preposition			n63001002012	εἰς	εἰς	G1519	translation	
+2JN 1:2	16	l	’	le	definite_article			n63001002013	τὸν	ὁ	G3588	translation	
+2JN 1:2	17	éternité	_:	éternité	noun			n63001002014	αἰῶνα	αἰών	G165	translation	
+2JN 1:3	1	que	_	que	subordinating_conjunction								
+2JN 1:3	2	la	_	le	definite_article								
+2JN 1:3	3	grâce	,_	grâce	noun			n63001003004	χάρις	χάρις	G5485	translation	
+2JN 1:3	4	la	_	le	definite_article								
+2JN 1:3	5	miséricorde	_	miséricorde	noun			n63001003005	ἔλεος	ἔλεος	G1656	translation	
+2JN 1:3	6	et	_	et	coordinating_conjunction								
+2JN 1:3	7	la	_	le	definite_article								
+2JN 1:3	8	paix	_	paix	noun			n63001003006	εἰρήνη	εἰρήνη	G1515	translation	
+2JN 1:3	9	soient	_	être	verb			n63001003001	ἔσται	εἰμί	G1510	translation	
+2JN 1:3	10	avec	_	avec	preposition			n63001003002	μεθ’	μετά	G3326	translation	
+2JN 1:3	11	vous	_	vous	personal_pronoun								group:G28?
+2JN 1:3	12	de	_	de	preposition	12	de la part de	n63001003007	παρὰ	παρά	G3844	translation	
+2JN 1:3	13	la	_	le	definite_article	12	de la part de	n63001003007	παρὰ	παρά	G3844	translation	
+2JN 1:3	14	part	_	part	noun	12	de la part de	n63001003007	παρὰ	παρά	G3844	translation	
+2JN 1:3	15	de	_	de	preposition	12	de la part de	n63001003007	παρὰ	παρά	G3844	translation	
+2JN 1:3	16	Dieu	_	Dieu	proper_noun			n63001003008	θεοῦ	θεός	G2316	translation	person:BD0001
+2JN 1:3	17	le	_	le	definite_article								
+2JN 1:3	18	Père	_	père	noun			n63001003009	πατρός	πατήρ	G3962	translation	person:BD0001
+2JN 1:3	19	et	_	et	coordinating_conjunction			n63001003010	καὶ	καί	G2532	translation	
+2JN 1:3	20	de	_	de	preposition	20	de la part de	n63001003011	παρὰ	παρά	G3844	translation	
+2JN 1:3	21	la	_	le	definite_article	20	de la part de	n63001003011	παρὰ	παρά	G3844	translation	
+2JN 1:3	22	part	_	part	noun	20	de la part de	n63001003011	παρὰ	παρά	G3844	translation	
+2JN 1:3	23	de	_	de	preposition	20	de la part de	n63001003011	παρὰ	παρά	G3844	translation	
+2JN 1:3	24	Jésus	-	Jésus	proper_noun			n63001003012	Ἰησοῦ	Ἰησοῦς	G2424	translation	person:BD0002
+2JN 1:3	25	Christ	,_	christ	noun			n63001003013	Χριστοῦ	Χριστός	G5547	translation	person:BD0002
+2JN 1:3	26	le	_	le	definite_article			n63001003014	τοῦ	ὁ	G3588	translation	
+2JN 1:3	27	Fils	_	fils	noun			n63001003015	υἱοῦ	υἱός	G5207	translation	person:BD0002
+2JN 1:3	28	du	_	du	contracted_article			n63001003016	τοῦ	ὁ	G3588	translation	
+2JN 1:3	29	Père	,_	père	noun			n63001003017	πατρός	πατήρ	G3962	translation	person:BD0001
+2JN 1:3	30	dans	_	dans	preposition			n63001003018	ἐν	ἐν	G1722	translation	
+2JN 1:3	31	la	_	le	definite_article								
+2JN 1:3	32	vérité	_	vérité	noun			n63001003019	ἀληθείᾳ	ἀλήθεια	G225	translation	
+2JN 1:3	33	et	_	et	coordinating_conjunction			n63001003020	καὶ	καί	G2532	translation	
+2JN 1:3	34	la	_	le	definite_article								
+2JN 1:3	35	charité	_!	charité	noun			n63001003021	ἀγάπῃ	ἀγάπη	G26	translation	
+2JN 1:4	1	J	’	je	personal_pronoun			n63001004001	Ἐχάρην	χαίρω	G5463	subject	person:BP3084
+2JN 1:4	2	ai	_	avoir	auxiliary			n63001004001	Ἐχάρην	χαίρω	G5463	auxiliary	
+2JN 1:4	3	été	_	être	auxiliary			n63001004001	Ἐχάρην	χαίρω	G5463	auxiliary	
+2JN 1:4	4	fort	_	fort	adverb			n63001004002	λίαν	λίαν	G3029	translation	
+2JN 1:4	5	réjoui	_	réjouir	verb			n63001004001	Ἐχάρην	χαίρω	G5463	translation	
+2JN 1:4	6	de	_	de	preposition			n63001004003	ὅτι	ὅτι	G3754	translation	
+2JN 1:4	7	trouver	_	trouver	verb			n63001004004	εὕρηκα	εὑρίσκω	G2147	translation	
+2JN 1:4	8	de	_	de	preposition			n63001004005	ἐκ	ἐκ	G1537	translation	
+2JN 1:4	9	tes	_	ton	possessive_determiner			n63001004008	σου	σύ	G4771	translation	person:BP3085
+2JN 1:4	10	enfants	_	enfant	noun			n63001004007	τέκνων	τέκνον	G5043	translation	group:G28
+2JN 1:4	11	qui	_	qui	relative_pronoun								
+2JN 1:4	12	marchent	_	marcher	verb			n63001004009	περιπατοῦντας	περιπατέω	G4043	translation	
+2JN 1:4	13	dans	_	dans	preposition			n63001004010	ἐν	ἐν	G1722	translation	
+2JN 1:4	14	la	_	le	definite_article								
+2JN 1:4	15	vérité	,_	vérité	noun			n63001004011	ἀληθείᾳ	ἀλήθεια	G225	translation	
+2JN 1:4	16	selon	_	selon	preposition			n63001004012	καθὼς	καθώς	G2531	translation	
+2JN 1:4	17	le	_	le	definite_article								
+2JN 1:4	18	commandement	_	commandement	noun			n63001004013	ἐντολὴν	ἐντολή	G1785	translation	
+2JN 1:4	19	que	_	que	relative_pronoun								
+2JN 1:4	20	nous	_	nous	personal_pronoun			n63001004014	ἐλάβομεν	λαμβάνω	G2983	subject	
+2JN 1:4	21	avons	_	avoir	auxiliary			n63001004014	ἐλάβομεν	λαμβάνω	G2983	auxiliary	
+2JN 1:4	22	reçu	_	recevoir	verb			n63001004014	ἐλάβομεν	λαμβάνω	G2983	translation	
+2JN 1:4	23	du	_	du	contracted_article			n63001004015	παρὰ	παρά	G3844	translation	
+2JN 1:4	24	Père	.	père	noun			n63001004017	πατρός	πατήρ	G3962	translation	person:BD0001
+2JN 1:5	1	Et	_	et	coordinating_conjunction			n63001005001	καὶ	καί	G2532	translation	
+2JN 1:5	2	maintenant	,_	maintenant	adverb			n63001005002	νῦν	νῦν	G3568	translation	
+2JN 1:5	3	ce	_	ce	demonstrative_pronoun								
+2JN 1:5	4	que	_	que	relative_pronoun								
+2JN 1:5	5	je	_	je	personal_pronoun			n63001005003	ἐρωτῶ	ἐρωτάω	G2065	subject	person:BP3084
+2JN 1:5	6	te	_	te	personal_pronoun			n63001005004	σε	σύ	G4771	translation	person:BP3085
+2JN 1:5	7	demande	,_	demander	verb			n63001005003	ἐρωτῶ	ἐρωτάω	G2065	translation	
+2JN 1:5	8	Kyria	,_-	Kyria	proper_noun			n63001005005	κυρία	κυρία	G2959	translation	person:BP3085
+2JN 1:5	9	non	_	non	negation			n63001005006	οὐχ	οὐ	G3756	translation	
+2JN 1:5	10	comme	_	comme	subordinating_conjunction			n63001005007	ὡς	ὡς	G5613	translation	
+2JN 1:5	11	te	_	te	personal_pronoun			n63001005011	σοι	σύ	G4771	translation	person:BP3085
+2JN 1:5	12	prescrivant	_	prescrire	verb			n63001005010	γράφων	γράφω	G1125	translation	
+2JN 1:5	13	un	_	un	indefinite_article								
+2JN 1:5	14	commandement	_	commandement	noun			n63001005008	ἐντολὴν	ἐντολή	G1785	translation	
+2JN 1:5	15	nouveau	,_	nouveau	adjective			n63001005009	καινὴν	καινός	G2537	translation	
+2JN 1:5	16	mais	_	mais	coordinating_conjunction			n63001005012	ἀλλὰ	ἀλλά	G235	translation	
+2JN 1:5	17	celui	_	celui	demonstrative_pronoun			n63001005013	ἣν	ὅς	G3739	translation	
+2JN 1:5	18	que	_	que	relative_pronoun			n63001005013	ἣν	ὅς	G3739	translation	
+2JN 1:5	19	nous	_	nous	personal_pronoun			n63001005014	εἴχομεν	ἔχω	G2192	subject	
+2JN 1:5	20	avons	_	avoir	auxiliary			n63001005014	εἴχομεν	ἔχω	G2192	auxiliary	
+2JN 1:5	21	eu	_	avoir	verb			n63001005014	εἴχομεν	ἔχω	G2192	translation	
+2JN 1:5	22	dès	_	dès	preposition			n63001005015	ἀπ’	ἀπό	G575	translation	
+2JN 1:5	23	le	_	le	definite_article								
+2JN 1:5	24	commencement	,_-	commencement	noun			n63001005016	ἀρχῆς	ἀρχή	G746	translation	
+2JN 1:5	25	c	’	ce	demonstrative_pronoun								
+2JN 1:5	26	est	_	être	verb								
+2JN 1:5	27	que	_	que	subordinating_conjunction			n63001005017	ἵνα	ἵνα	G2443	translation	
+2JN 1:5	28	nous	_	nous	personal_pronoun			n63001005018	ἀγαπῶμεν	ἀγαπάω	G25	subject	
+2JN 1:5	29	nous	_	nous	personal_pronoun			n63001005019	ἀλλήλους	ἀλλήλων	G240	translation	
+2JN 1:5	30	aimions	_	aimer	verb			n63001005018	ἀγαπῶμεν	ἀγαπάω	G25	translation	
+2JN 1:5	31	les	_	le	definite_article	31	les uns les autres	n63001005019	ἀλλήλους	ἀλλήλων	G240	translation	
+2JN 1:5	32	uns	_	un	noun	31	les uns les autres	n63001005019	ἀλλήλους	ἀλλήλων	G240	translation	
+2JN 1:5	33	les	_	le	definite_article	31	les uns les autres	n63001005019	ἀλλήλους	ἀλλήλων	G240	translation	
+2JN 1:5	34	autres	.	autre	adjective	31	les uns les autres	n63001005019	ἀλλήλους	ἀλλήλων	G240	translation	
+2JN 1:6	1	Et	_	et	coordinating_conjunction			n63001006001	καὶ	καί	G2532	translation	
+2JN 1:6	2	l’		le	definite_article			n63001006004	ἡ	ὁ	G3588	translation	
+2JN 1:6	3	amour	_	amour	noun			n63001006005	ἀγάπη	ἀγάπη	G26	translation	
+2JN 1:6	4	consiste	_	consister	verb			n63001006003	ἐστὶν	εἰμί	G1510	translation	
+2JN 1:6	5	à	_	à	preposition			n63001006006	ἵνα	ἵνα	G2443	translation	
+2JN 1:6	6	marcher	_	marcher	verb			n63001006007	περιπατῶμεν	περιπατέω	G4043	translation	
+2JN 1:6	7	selon	_	selon	preposition			n63001006008	κατὰ	κατά	G2596	translation	
+2JN 1:6	8	ses	_	son	possessive_determiner			n63001006011	αὐτοῦ	αὐτός	G846	translation	person:BD0001?
+2JN 1:6	9	commandements	._	commandement	noun			n63001006010	ἐντολὰς	ἐντολή	G1785	translation	
+2JN 1:6	10	C	’	ce	demonstrative_pronoun								
+2JN 1:6	11	est	_	être	verb			n63001006015	ἐστιν	εἰμί	G1510	translation	
+2JN 1:6	12	là	_	là	adverb			n63001006012	αὕτη	οὗτος	G3778	translation	
+2JN 1:6	13	le	_	le	definite_article			n63001006013	ἡ	ὁ	G3588	translation	
+2JN 1:6	14	commandement	_	commandement	noun			n63001006014	ἐντολή	ἐντολή	G1785	translation	
+2JN 1:6	15	dans	_	dans	preposition			n63001006021	ἐν	ἐν	G1722	translation	
+2JN 1:6	16	lequel	_	lequel	relative_pronoun			n63001006022	αὐτῇ	αὐτός	G846	translation	
+2JN 1:6	17	vous	_	vous	personal_pronoun			n63001006023	περιπατῆτε	περιπατέω	G4043	subject	group:G28?
+2JN 1:6	18	devez	_	devoir	verb			n63001006023	περιπατῆτε	περιπατέω	G4043	translation	
+2JN 1:6	19	marcher	,_	marcher	verb			n63001006023	περιπατῆτε	περιπατέω	G4043	translation	
+2JN 1:6	20	comme	_	comme	subordinating_conjunction			n63001006016	καθὼς	καθώς	G2531	translation	
+2JN 1:6	21	vous	_	vous	personal_pronoun			n63001006017	ἠκούσατε	ἀκούω	G191	subject	group:G28?
+2JN 1:6	22	l	’	le	personal_pronoun								
+2JN 1:6	23	avez	_	avoir	auxiliary			n63001006017	ἠκούσατε	ἀκούω	G191	auxiliary	
+2JN 1:6	24	appris	_	apprendre	verb			n63001006017	ἠκούσατε	ἀκούω	G191	translation	
+2JN 1:6	25	dès	_	dès	preposition			n63001006018	ἀπ’	ἀπό	G575	translation	
+2JN 1:6	26	le	_	le	definite_article								
+2JN 1:6	27	commencement	.	commencement	noun			n63001006019	ἀρχῆς	ἀρχή	G746	translation	
+2JN 1:7	1	Car	_	car	coordinating_conjunction			n63001007001	ὅτι	ὅτι	G3754	translation	
+2JN 1:7	2	plusieurs	_	plusieurs	indefinite_determiner			n63001007002	πολλοὶ	πολύς	G4183	translation	
+2JN 1:7	3	séducteurs	_	séducteur	noun			n63001007003	πλάνοι	πλάνος	G4108	translation	
+2JN 1:7	4	sont	_	être	auxiliary			n63001007004	ἐξῆλθον	ἐξέρχομαι	G1831	auxiliary	
+2JN 1:7	5	entrés	_	entrer	verb			n63001007004	ἐξῆλθον	ἐξέρχομαι	G1831	translation	
+2JN 1:7	6	dans	_	dans	preposition			n63001007005	εἰς	εἰς	G1519	translation	
+2JN 1:7	7	le	_	le	definite_article			n63001007006	τὸν	ὁ	G3588	translation	
+2JN 1:7	8	monde	,_	monde	noun			n63001007007	κόσμον	κόσμος	G2889	translation	
+2JN 1:7	9	qui	_	qui	relative_pronoun			n63001007008	οἱ	ὁ	G3588	translation	
+2JN 1:7	10	ne	_	ne	negation			n63001007009	μὴ	μή	G3361	translation	
+2JN 1:7	11	confessent	_	confesser	verb			n63001007010	ὁμολογοῦντες	ὁμολογέω	G3670	translation	
+2JN 1:7	12	point	_	point	negation			n63001007009	μὴ	μή	G3361	translation	
+2JN 1:7	13	que	_	que	subordinating_conjunction								
+2JN 1:7	14	Jésus	-	Jésus	proper_noun			n63001007011	Ἰησοῦν	Ἰησοῦς	G2424	translation	person:BD0002
+2JN 1:7	15	Christ	_	christ	noun			n63001007012	Χριστὸν	Χριστός	G5547	translation	person:BD0002
+2JN 1:7	16	est	_	être	auxiliary			n63001007013	ἐρχόμενον	ἔρχομαι	G2064	auxiliary	
+2JN 1:7	17	venu	_	venir	verb			n63001007013	ἐρχόμενον	ἔρχομαι	G2064	translation	
+2JN 1:7	18	en	_	en	preposition			n63001007014	ἐν	ἐν	G1722	translation	
+2JN 1:7	19	chair	._	chair	noun			n63001007015	σαρκί	σάρξ	G4561	translation	object:O:13.1.34
+2JN 1:7	20	Celui	_	celui	demonstrative_pronoun			n63001007016	οὗτός	οὗτος	G3778	translation	
+2JN 1:7	21	qui	_	qui	relative_pronoun								
+2JN 1:7	22	est	_	être	verb								
+2JN 1:7	23	tel	,_	tel	adjective								
+2JN 1:7	24	c	’	ce	demonstrative_pronoun								
+2JN 1:7	25	est	_	être	verb			n63001007017	ἐστιν	εἰμί	G1510	translation	
+2JN 1:7	26	le	_	le	definite_article			n63001007018	ὁ	ὁ	G3588	translation	
+2JN 1:7	27	séducteur	_	séducteur	noun			n63001007019	πλάνος	πλάνος	G4108	translation	
+2JN 1:7	28	et	_	et	coordinating_conjunction			n63001007020	καὶ	καί	G2532	translation	
+2JN 1:7	29	l	’	le	definite_article			n63001007021	ὁ	ὁ	G3588	translation	
+2JN 1:7	30	antéchrist	.	antéchrist	noun			n63001007022	ἀντίχριστος	ἀντίχριστος	G500	translation	
+2JN 1:8	1	Prenez	_	prendre	verb	1	prendre garde	n63001008001	βλέπετε	βλέπω	G991	translation	
+2JN 1:8	2	garde	_	garde	noun	1	prendre garde	n63001008001	βλέπετε	βλέπω	G991	translation	
+2JN 1:8	3	à	_	à	preposition								
+2JN 1:8	4	vous-mêmes	,_	vous-mêmes	personal_pronoun			n63001008002	ἑαυτούς	ἑαυτοῦ	G1438	translation	group:G28?
+2JN 1:8	5	afin	_	afin	subordinating_conjunction	5	afin que	n63001008003	ἵνα	ἵνα	G2443	translation	
+2JN 1:8	6	que	_	que	subordinating_conjunction	5	afin que	n63001008003	ἵνα	ἵνα	G2443	translation	
+2JN 1:8	7	vous	_	vous	personal_pronoun			n63001008005	ἀπολέσητε	ἀπόλλυμι	G622	subject	group:G28?
+2JN 1:8	8	ne	_	ne	negation			n63001008004	μὴ	μή	G3361	translation	
+2JN 1:8	9	perdiez	_	perdre	verb			n63001008005	ἀπολέσητε	ἀπόλλυμι	G622	translation	
+2JN 1:8	10	pas	_	pas	negation			n63001008004	μὴ	μή	G3361	translation	
+2JN 1:8	11	le	_	le	definite_article								
+2JN 1:8	12	fruit	_	fruit	noun			n63001008006	ἃ	ὅς	G3739	translation	
+2JN 1:8	13	de	_	de	preposition								
+2JN 1:8	14	votre	_	votre	possessive_determiner								group:G28?
+2JN 1:8	15	travail	,_	travail	noun			n63001008007	εἰργασάμεθα	ἐργάζομαι	G2038	translation	
+2JN 1:8	16	mais	_	mais	coordinating_conjunction			n63001008008	ἀλλὰ	ἀλλά	G235	translation	
+2JN 1:8	17	que	_	que	subordinating_conjunction								
+2JN 1:8	18	vous	_	vous	personal_pronoun			n63001008011	ἀπολάβητε	ἀπολαμβάνω	G618	subject	group:G28?
+2JN 1:8	19	receviez	_	recevoir	verb			n63001008011	ἀπολάβητε	ἀπολαμβάνω	G618	translation	
+2JN 1:8	20	une	_	un	indefinite_article								
+2JN 1:8	21	pleine	_	plein	adjective			n63001008010	πλήρη	πλήρης	G4134	translation	
+2JN 1:8	22	récompense	.	récompense	noun			n63001008009	μισθὸν	μισθός	G3408	translation	
+2JN 1:9	1	Quiconque	_	quiconque	indefinite_pronoun			n63001009001	πᾶς	πᾶς	G3956	translation	
+2JN 1:9	2	va	_	aller	verb	2	aller plus loin	n63001009003	προάγων	προάγω	G4254	translation	
+2JN 1:9	3	plus	_	plus	adverb	2	aller plus loin	n63001009003	προάγων	προάγω	G4254	translation	
+2JN 1:9	4	loin	_	loin	adverb	2	aller plus loin	n63001009003	προάγων	προάγω	G4254	translation	
+2JN 1:9	5	et	_	et	coordinating_conjunction			n63001009004	καὶ	καί	G2532	translation	
+2JN 1:9	6	ne	_	ne	negation			n63001009005	μὴ	μή	G3361	translation	
+2JN 1:9	7	demeure	_	demeurer	verb			n63001009006	μένων	μένω	G3306	translation	
+2JN 1:9	8	pas	_	pas	negation			n63001009005	μὴ	μή	G3361	translation	
+2JN 1:9	9	dans	_	dans	preposition			n63001009007	ἐν	ἐν	G1722	translation	
+2JN 1:9	10	la	_	le	definite_article			n63001009008	τῇ	ὁ	G3588	translation	
+2JN 1:9	11	doctrine	_	doctrine	noun			n63001009009	διδαχῇ	διδαχή	G1322	translation	
+2JN 1:9	12	de	_	de	preposition			n63001009010	τοῦ	ὁ	G3588	translation	
+2JN 1:9	13	Christ	_	christ	noun			n63001009011	Χριστοῦ	Χριστός	G5547	translation	person:BD0002
+2JN 1:9	14	n	’	ne	negation			n63001009013	οὐκ	οὐ	G3756	translation	
+2JN 1:9	15	a	_	avoir	auxiliary			n63001009014	ἔχει	ἔχω	G2192	translation	
+2JN 1:9	16	point	_	point	negation			n63001009013	οὐκ	οὐ	G3756	translation	
+2JN 1:9	17	Dieu	_;_	Dieu	proper_noun			n63001009012	θεὸν	θεός	G2316	translation	person:BD0001
+2JN 1:9	18	celui	_	celui	demonstrative_pronoun			n63001009015	ὁ	ὁ	G3588	translation	
+2JN 1:9	19	qui	_	qui	relative_pronoun			n63001009016	μένων	μένω	G3306	relative	
+2JN 1:9	20	demeure	_	demeurer	verb			n63001009016	μένων	μένω	G3306	translation	
+2JN 1:9	21	dans	_	dans	preposition			n63001009017	ἐν	ἐν	G1722	translation	
+2JN 1:9	22	cette	_	cette	demonstrative_determiner			n63001009018	τῇ	ὁ	G3588	translation	
+2JN 1:9	23	doctrine	_	doctrine	noun			n63001009019	διδαχῇ	διδαχή	G1322	translation	
+2JN 1:9	24	a	_	avoir	verb			n63001009027	ἔχει	ἔχω	G2192	translation	
+2JN 1:9	25	le	_	le	definite_article			n63001009022	τὸν	ὁ	G3588	translation	
+2JN 1:9	26	Père	_	père	noun			n63001009023	πατέρα	πατήρ	G3962	translation	person:BD0001
+2JN 1:9	27	et	_	et	coordinating_conjunction			n63001009024	καὶ	καί	G2532	translation	
+2JN 1:9	28	le	_	le	definite_article			n63001009025	τὸν	ὁ	G3588	translation	
+2JN 1:9	29	Fils	.	fils	noun			n63001009026	υἱὸν	υἱός	G5207	translation	person:BD0002
+2JN 1:10	1	Si	_	si	subordinating_conjunction			n63001010001	εἴ	εἰ	G1487	translation	
+2JN 1:10	2	quelqu	’	quelque	adverb	2	quelqu’un	n63001010002	τις	τις	G5100	translation	
+2JN 1:10	3	un	_	un	indefinite_article	2	quelqu’un	n63001010002	τις	τις	G5100	translation	
+2JN 1:10	4	vient	_	venir	verb			n63001010003	ἔρχεται	ἔρχομαι	G2064	translation	
+2JN 1:10	5	à	_	à	preposition			n63001010004	πρὸς	πρός	G4314	translation	
+2JN 1:10	6	vous	_	vous	personal_pronoun			n63001010005	ὑμᾶς	σύ	G4771	translation	group:G28?
+2JN 1:10	7	et	_	et	coordinating_conjunction			n63001010006	καὶ	καί	G2532	translation	
+2JN 1:10	8	n	’	ne	negation			n63001010010	οὐ	οὐ	G3756	translation	
+2JN 1:10	9	apporte	_	apporter	verb			n63001010011	φέρει	φέρω	G5342	translation	
+2JN 1:10	10	pas	_	pas	negation			n63001010010	οὐ	οὐ	G3756	translation	
+2JN 1:10	11	cette	_	cette	demonstrative_determiner			n63001010007	ταύτην	οὗτος	G3778	translation	
+2JN 1:10	12	doctrine	,_	doctrine	noun			n63001010009	διδαχὴν	διδαχή	G1322	translation	
+2JN 1:10	13	ne	_	ne	negation			n63001010012	μὴ	μή	G3361	translation	
+2JN 1:10	14	le	_	le	personal_pronoun			n63001010014	αὐτὸν	αὐτός	G846	translation	
+2JN 1:10	15	recevez	_	recevoir	verb			n63001010013	λαμβάνετε	λαμβάνω	G2983	translation	
+2JN 1:10	16	pas	_	pas	negation			n63001010012	μὴ	μή	G3361	translation	
+2JN 1:10	17	dans	_	dans	preposition			n63001010015	εἰς	εἰς	G1519	translation	
+2JN 1:10	18	votre	_	votre	possessive_determiner								group:G28?
+2JN 1:10	19	maison	,_	maison	noun			n63001010016	οἰκίαν	οἰκία	G3614	translation	object:Z:3.1
+2JN 1:10	20	et	_	et	coordinating_conjunction			n63001010017	καὶ	καί	G2532	translation	
+2JN 1:10	21	ne	_	ne	negation			n63001010020	μὴ	μή	G3361	translation	
+2JN 1:10	22	lui	_	lui	personal_pronoun			n63001010019	αὐτῷ	αὐτός	G846	translation	
+2JN 1:10	23	dites	_	dire	verb			n63001010021	λέγετε	λέγω	G3004	translation	
+2JN 1:10	24	pas	_:_	pas	negation			n63001010020	μὴ	μή	G3361	translation	
+2JN 1:10	25	Salut	_!	salut	noun			n63001010018	χαίρειν	χαίρω	G5463	translation	
+2JN 1:11	1	car	_	car	coordinating_conjunction			n63001011003	γὰρ	γάρ	G1063	translation	
+2JN 1:11	2	celui	_	celui	demonstrative_pronoun			n63001011001	ὁ	ὁ	G3588	translation	
+2JN 1:11	3	qui	_	qui	relative_pronoun			n63001011002	λέγων	λέγω	G3004	relative	
+2JN 1:11	4	lui	_	lui	personal_pronoun			n63001011004	αὐτῷ	αὐτός	G846	translation	
+2JN 1:11	5	dit	_:_	dire	verb			n63001011002	λέγων	λέγω	G3004	translation	
+2JN 1:11	6	Salut	_!_	salut	noun			n63001011005	χαίρειν	χαίρω	G5463	translation	
+2JN 1:11	7	participe	_	participer	verb			n63001011006	κοινωνεῖ	κοινωνέω	G2841	translation	
+2JN 1:11	8	à	_	à	preposition								
+2JN 1:11	9	ses	_	son	possessive_determiner			n63001011009	αὐτοῦ	αὐτός	G846	translation	
+2JN 1:11	10	mauvaises	_	mauvais	adjective			n63001011011	πονηροῖς	πονηρός	G4190	translation	
+2JN 1:11	11	œuvres	.	œuvre	noun			n63001011008	ἔργοις	ἔργον	G2041	translation	
+2JN 1:12	1	Quoique	_	quoique	subordinating_conjunction								
+2JN 1:12	2	j	’	je	personal_pronoun			n63001012002	ἔχων	ἔχω	G2192	translation	person:BP3084
+2JN 1:12	3	eusse	_	avoir	verb			n63001012002	ἔχων	ἔχω	G2192	translation	
+2JN 1:12	4	beaucoup	_	beaucoup	adverb	4	beaucoup de choses	n63001012001	Πολλὰ	πολύς	G4183	translation	
+2JN 1:12	5	de	_	de	preposition	4	beaucoup de choses	n63001012001	Πολλὰ	πολύς	G4183	translation	
+2JN 1:12	6	choses	_	chose	noun	4	beaucoup de choses	n63001012001	Πολλὰ	πολύς	G4183	translation	
+2JN 1:12	7	à	_	à	preposition								
+2JN 1:12	8	vous	_	vous	personal_pronoun			n63001012003	ὑμῖν	σύ	G4771	translation	group:G28?
+2JN 1:12	9	écrire	,_	écrire	verb			n63001012004	γράφειν	γράφω	G1125	translation	
+2JN 1:12	10	je	_	je	personal_pronoun			n63001012006	ἐβουλήθην	βούλομαι	G1014	subject	person:BP3084
+2JN 1:12	11	n	’	ne	negation			n63001012005	οὐκ	οὐ	G3756	translation	
+2JN 1:12	12	ai	_	avoir	auxiliary			n63001012006	ἐβουλήθην	βούλομαι	G1014	auxiliary	
+2JN 1:12	13	pas	_	pas	negation			n63001012005	οὐκ	οὐ	G3756	translation	
+2JN 1:12	14	voulu	_	vouloir	verb			n63001012006	ἐβουλήθην	βούλομαι	G1014	translation	
+2JN 1:12	15	le	_	le	personal_pronoun								
+2JN 1:12	16	faire	_	faire	verb								
+2JN 1:12	17	avec	_	avec	preposition			n63001012007	διὰ	διά	G1223	translation	
+2JN 1:12	18	le	_	le	definite_article								
+2JN 1:12	19	papier	_	papier	noun			n63001012008	χάρτου	χάρτης	G5489	translation	object:Z:1.7.7
+2JN 1:12	20	et	_	et	coordinating_conjunction			n63001012009	καὶ	καί	G2532	translation	
+2JN 1:12	21	l	’	le	definite_article								
+2JN 1:12	22	encre	_;_	encre	noun			n63001012010	μέλανος	μέλαν	G3188	translation	object:Z:1.7.2
+2JN 1:12	23	mais	_	mais	coordinating_conjunction			n63001012011	ἀλλὰ	ἀλλά	G235	translation	
+2JN 1:12	24	j	’	je	personal_pronoun			n63001012012	ἐλπίζω	ἐλπίζω	G1679	subject	person:BP3084
+2JN 1:12	25	espère	_	espérer	verb			n63001012012	ἐλπίζω	ἐλπίζω	G1679	translation	
+2JN 1:12	26	aller	_	aller	verb			n63001012013	γενέσθαι	γίνομαι	G1096	translation	
+2JN 1:12	27	chez	_	chez	preposition			n63001012014	πρὸς	πρός	G4314	translation	
+2JN 1:12	28	vous	,_	vous	personal_pronoun			n63001012015	ὑμᾶς	σύ	G4771	translation	group:G28?
+2JN 1:12	29	et	_	et	coordinating_conjunction			n63001012016	καὶ	καί	G2532	translation	
+2JN 1:12	30	vous	_	vous	personal_pronoun								group:G28?
+2JN 1:12	31	parler	_	parler	verb			n63001012020	λαλῆσαι	λαλέω	G2980	translation	
+2JN 1:12	32	bouche	_	bouche	noun			n63001012017	στόμα	στόμα	G4750	translation	
+2JN 1:12	33	à	_	à	preposition			n63001012018	πρὸς	πρός	G4314	translation	
+2JN 1:12	34	bouche	,_	bouche	noun			n63001012019	στόμα	στόμα	G4750	translation	
+2JN 1:12	35	afin	_	afin	subordinating_conjunction	35	afin que	n63001012021	ἵνα	ἵνα	G2443	translation	
+2JN 1:12	36	que	_	que	subordinating_conjunction	35	afin que	n63001012021	ἵνα	ἵνα	G2443	translation	
+2JN 1:12	37	notre	_	notre	possessive_determiner								
+2JN 1:12	38	joie	_	joie	noun			n63001012023	χαρὰ	χαρά	G5479	translation	
+2JN 1:12	39	soit	_	être	verb			n63001012026	ᾖ	εἰμί	G1510	translation	
+2JN 1:12	40	parfaite	.	parfait	adjective			n63001012025	πεπληρωμένη	πληρόω	G4137	translation	
+2JN 1:13	1	Les	_	le	definite_article			n63001013003	τὰ	ὁ	G3588	translation	
+2JN 1:13	2	enfants	_	enfant	noun			n63001013004	τέκνα	τέκνον	G5043	translation	group:G31?
+2JN 1:13	3	de	_	de	preposition								
+2JN 1:13	4	ta	_	ton	possessive_determiner			n63001013007	σου	σύ	G4771	translation	person:BP3085
+2JN 1:13	5	sœur	_	sœur	noun			n63001013006	ἀδελφῆς	ἀδελφή	G79	translation	
+2JN 1:13	6	l	’	le	definite_article			n63001013008	τῆς	ὁ	G3588	translation	
+2JN 1:13	7	élue	_	élu	noun			n63001013009	ἐκλεκτῆς	ἐκλεκτός	G1588	translation	
+2JN 1:13	8	te	_	te	personal_pronoun			n63001013002	σε	σύ	G4771	translation	person:BP3085
+2JN 1:13	9	saluent	.	saluer	verb			n63001013001	Ἀσπάζεταί	ἀσπάζομαι	G782	translation	

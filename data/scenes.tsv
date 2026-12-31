@@ -1,0 +1,836 @@
+from	to	place	present	present_disputed	confidence	detail_fr	day_fr	time_of_day_fr
+MAT 1:18	MAT 1:19		person:BP1935|person:BP1712		certain	avant que Marie et Joseph aient habité ensemble		
+MAT 1:20	MAT 1:21		person:BP1712|person:BP3190		certain	en songe		
+MAT 1:24	MAT 1:24		person:BP1712|person:BP1935		certain	au réveil de Joseph		
+MAT 1:25	MAT 1:25		person:BP1712|person:BP1935|person:BD0002		certain	à la naissance de Jésus		
+MAT 2:1	MAT 2:2	place:Jerusalem	group:G61		certain	au temps du roi Hérode		
+MAT 2:3	MAT 2:6	place:Jerusalem	person:BP1502|group:G45|group:G42		certain	assemblée convoquée par le roi		
+MAT 2:7	MAT 2:8	place:Jerusalem	person:BP1502|group:G61		probable	entretien secret avec les mages		
+MAT 2:9	MAT 2:10		group:G61		certain	sur le chemin, à la suite de l'étoile		
+MAT 2:11	MAT 2:11	place:Bethlehem 1	group:G61|person:BD0002|person:BP1935		probable	dans la maison		
+MAT 2:12	MAT 2:12		group:G61		certain	avertis en songe, puis de retour par un autre chemin		
+MAT 2:13	MAT 2:13	place:Bethlehem 1	person:BP1712|person:BP3191		probable	en songe, après le départ des mages		nuit
+MAT 2:14	MAT 2:14		person:BP1712|person:BD0002|person:BP1935		certain	de nuit, en route pour l'Égypte		nuit
+MAT 2:15	MAT 2:15	place:Egypt	person:BP1712|person:BD0002|person:BP1935		certain	jusqu'à la mort d'Hérode		
+MAT 2:16	MAT 2:16	place:Bethlehem 1	“les enfants de deux ans et au-dessous”|“les gens envoyés par Hérode”		certain	à Bethléhem et dans tout son territoire		
+MAT 2:19	MAT 2:20	place:Egypt	person:BP3192|person:BP1712		certain	en songe, après la mort d'Hérode		
+MAT 2:21	MAT 2:21		person:BP1712|person:BD0002|person:BP1935		certain	arrivée au pays d'Israël		
+MAT 2:22	MAT 2:22		person:BP1712|person:BD0002|person:BP1935		certain	sur le chemin du retour, averti en songe, puis retrait en Galilée		
+MAT 2:23	MAT 2:23	place:Nazareth	person:BP1712|person:BD0002|person:BP1935		certain	installation dans la ville		
+MAT 3:1	MAT 3:4	place:Judea	person:BP1673		certain	dans le désert de Judée		
+MAT 3:5	MAT 3:6	place:Jordan	person:BP1673|“les habitants de Jérusalem, de la Judée et des environs du Jourdain”		certain	dans le fleuve du Jourdain		
+MAT 3:7	MAT 3:12	place:Jordan	person:BP1673|group:G40|group:G41		probable	au baptême de Jean		
+MAT 3:13	MAT 3:15	place:Jordan	person:BD0002|person:BP1673		certain	auprès de Jean, avant le baptême		
+MAT 3:16	MAT 3:17	place:Jordan	person:BD0002|person:BP1673|“l'Esprit de Dieu”		certain	à la sortie de l'eau		
+MAT 4:1	MAT 4:2		person:BD0002|“l'Esprit de Dieu”		certain	dans le désert, quarante jours et quarante nuits		
+MAT 4:3	MAT 4:4		person:BD0002|person:BP2471		certain	dans le désert, après le jeûne		
+MAT 4:5	MAT 4:7	place:Temple	person:BD0002|person:BP2471		probable	dans la ville sainte, sur le haut du temple		
+MAT 4:8	MAT 4:10		person:BD0002|person:BP2471		certain	sur une montagne très élevée		
+MAT 4:11	MAT 4:11		person:BD0002|“les anges”		certain	après le départ du diable		
+MAT 4:12	MAT 4:12	place:Galilee	person:BD0002		certain	retrait en Galilée après l'arrestation de Jean		
+MAT 4:13	MAT 4:13	place:Capernaum	person:BD0002		certain	près de la mer, dans le territoire de Zabulon et de Nephthali		
+MAT 4:17	MAT 4:17	place:Capernaum	person:BD0002		probable	début de la prédication		
+MAT 4:18	MAT 4:20	place:Sea of Galilee	person:BD0002|person:BP2740|person:BP0264		certain	le long de la mer de Galilée		
+MAT 4:21	MAT 4:22	place:Sea of Galilee	person:BD0002|person:BP2740|person:BP0264|person:BP0717|person:BP1674|person:BP2967		probable	plus loin, près de la barque de Zébédée		
+MAT 4:23	MAT 4:24	place:Galilee	person:BD0002|“ceux qui lui amènent les malades”|“les malades”		certain	dans les synagogues et parmi le peuple		
+MAT 4:25	MAT 4:25	place:Galilee	person:BD0002|“la foule”		probable	une grande foule se met à le suivre		
+MAT 5:1	MAT 7:29	place:Galilee	person:BD0002|group:G32|“la foule”		probable	sur la montagne		
+MAT 8:1	MAT 8:1	place:Galilee	person:BD0002|“la foule”		probable	après la descente de la montagne		
+MAT 8:2	MAT 8:4	place:Galilee	person:BD0002|person:BP3097|“la foule”		probable	après la descente de la montagne		
+MAT 8:5	MAT 8:13	place:Capernaum	person:BD0002|person:BP3128|“ceux qui le suivaient”		certain	à l'entrée de Capernaüm		
+MAT 8:14	MAT 8:15	place:Capernaum	person:BD0002|person:BP2108		probable	dans la maison de Pierre		
+MAT 8:16	MAT 8:17	place:Capernaum	person:BD0002|“ceux qui amènent les démoniaques”|“les démoniaques”|“les malades”|“les esprits”		probable	le soir		soir
+MAT 8:18	MAT 8:20	place:Capernaum	person:BD0002|“la foule”|person:BP3144		probable	avant de passer à l'autre bord		
+MAT 8:21	MAT 8:22	place:Capernaum	person:BD0002|“la foule”|person:BP3145		probable	avant de passer à l'autre bord		
+MAT 8:23	MAT 8:27	place:Sea of Galilee	person:BD0002|group:G32		probable	dans la barque, pendant la tempête		
+MAT 8:28	MAT 8:32	place:Country of the Gadarenes	person:BD0002|person:BP3134|person:BP3135|“les démons”		certain	à l'autre bord, au pays des Gadaréniens, près des sépulcres et des pentes escarpées		
+MAT 8:33	MAT 8:33		“ceux qui faisaient paître le troupeau”|“les gens de la ville”		certain	dans la ville du pays des Gadaréniens		
+MAT 8:34	MAT 8:34		person:BD0002|“les gens de la ville”		certain	hors de la ville, au pays des Gadaréniens		
+MAT 9:1	MAT 9:1	place:Capernaum	person:BD0002		probable	en barque, à l'issue de la traversée vers « sa ville »		
+MAT 9:2	MAT 9:8	place:Capernaum	person:BD0002|person:BP3098|“ceux qui portent le paralytique”|group:G42|“la foule”		probable			
+MAT 9:9	MAT 9:9	place:Capernaum	person:BD0002|person:BP1968		probable	au lieu des péages		
+MAT 9:10	MAT 9:13	place:Capernaum	person:BD0002|group:G32|group:G60|“des gens de mauvaise vie”|group:G40		probable	à table dans la maison		
+MAT 9:14	MAT 9:17	place:Capernaum	person:BD0002|group:G36		probable			
+MAT 9:18	MAT 9:18	place:Capernaum	person:BD0002|group:G36|person:BP0711		probable			
+MAT 9:19	MAT 9:19	place:Capernaum	person:BD0002|person:BP0711|group:G32		probable	en route avec le chef		
+MAT 9:20	MAT 9:22	place:Capernaum	person:BD0002|person:BP0711|group:G32|person:BP3136		probable	en chemin, avant d'arriver à la maison du chef		
+MAT 9:23	MAT 9:24	place:Capernaum	person:BD0002|person:BP0711|“les joueurs de flûte”|“la foule”		probable	à la maison du chef		
+MAT 9:25	MAT 9:25	place:Capernaum	person:BD0002|person:BP3137		probable	à l'intérieur de la maison du chef, après le renvoi de la foule		
+MAT 9:27	MAT 9:27	place:Capernaum	person:BD0002|person:BP3193|person:BP3194		probable	après être parti de la maison du chef		
+MAT 9:28	MAT 9:30	place:Capernaum	person:BD0002|person:BP3193|person:BP3194		probable	dans la maison		
+MAT 9:31	MAT 9:31		person:BP3193|person:BP3194		certain	après la sortie, dans tout le pays		
+MAT 9:32	MAT 9:33	place:Capernaum	person:BD0002|person:BP3151|“ceux qui amènent le muet”|“la foule”|person:BP3193|person:BP3194|“le démon”		probable	au moment où les deux aveugles s'en vont		
+MAT 9:34	MAT 9:34	place:Capernaum	group:G40|person:BD0002|“la foule”		probable			
+MAT 9:35	MAT 9:35	place:Galilee	person:BD0002|“les malades”		probable	dans les villes, les villages et les synagogues		
+MAT 9:36	MAT 9:38		person:BD0002|group:G32|“la foule”		certain	auprès de la foule		
+MAT 10:1	MAT 10:1		person:BD0002|group:G33		certain	appel des douze disciples		
+MAT 10:5	MAT 10:42		person:BD0002|group:G33		certain	instructions données aux Douze avant leur envoi		
+MAT 11:1	MAT 11:1		person:BD0002		certain	départ pour enseigner et prêcher dans les villes du pays		
+MAT 11:2	MAT 11:2		person:BP1673		certain	dans la prison de Jean		
+MAT 11:3	MAT 11:6		person:BD0002|group:G36		certain			
+MAT 11:7	MAT 11:24		person:BD0002|“la foule”		certain	au départ des disciples de Jean		
+MAT 11:25	MAT 11:30		person:BD0002		certain	en ce temps-là		
+MAT 12:1	MAT 12:8		person:BD0002|group:G32|group:G40		certain	dans des champs de blé, un jour de sabbat	sabbat	
+MAT 12:9	MAT 12:13		person:BD0002|person:BP3099|“des gens”		certain	dans la synagogue	sabbat	
+MAT 12:14	MAT 12:14		group:G40		certain	hors de la synagogue	sabbat	
+MAT 12:15	MAT 12:16		person:BD0002|“la foule”|“les malades”		certain	après le départ de Jésus, suivi par la foule		
+MAT 12:22	MAT 12:23		person:BD0002|person:BP3150|“ceux qui amènent le démoniaque”|“la foule”|“le démon”		certain			
+MAT 12:24	MAT 12:37		person:BD0002|group:G40|“la foule”		certain			
+MAT 12:38	MAT 12:45		person:BD0002|group:G42|group:G40|“la foule”		certain			
+MAT 12:46	MAT 12:50		person:BD0002|“la foule”|group:G32|person:BP1935|group:G38|person:BP3195		probable	dans la maison, sa mère et ses frères sont dehors		
+MAT 13:1	MAT 13:1	place:Sea of Galilee	person:BD0002		probable	au bord de la mer, après être sorti de la maison, ce même jour		
+MAT 13:2	MAT 13:9	place:Sea of Galilee	person:BD0002|“la foule”		probable	Jésus dans une barque, la foule sur le rivage		
+MAT 13:10	MAT 13:23	place:Sea of Galilee	person:BD0002|group:G32		probable	près du rivage, les disciples s'approchent		
+MAT 13:24	MAT 13:34	place:Sea of Galilee	person:BD0002|“la foule”		disputed	près du rivage, Jésus parle en paraboles		
+MAT 13:36	MAT 13:52		person:BD0002|group:G32		certain	dans la maison, après le renvoi de la foule		
+MAT 13:53	MAT 13:53		person:BD0002		certain	départ après les paraboles		
+MAT 13:54	MAT 13:58	place:Nazareth	person:BD0002|“les gens de la synagogue”		probable	dans la synagogue, dans sa patrie		
+MAT 14:1	MAT 14:2		person:BP1503|“les serviteurs d'Hérode”		certain	en ce temps-là		
+MAT 14:3	MAT 14:3		person:BP1673		certain	en prison		
+MAT 14:4	MAT 14:5		person:BP1673|person:BP1503		certain			
+MAT 14:6	MAT 14:9		person:BP1503|person:BP0982|“les convives”		certain	au milieu des convives, à l'anniversaire d'Hérode		
+MAT 14:10	MAT 14:10		person:BP1673|“ceux qu'Hérode envoie”		certain	dans la prison		
+MAT 14:11	MAT 14:11		person:BP0982|person:BP1505|“ceux qui apportent le plat”		certain	remise du plat à la jeune fille, qui le porte à sa mère		
+MAT 14:12	MAT 14:12		group:G36|person:BD0002		certain	ensevelissement de Jean, puis annonce à Jésus		
+MAT 14:13	MAT 14:13	place:Sea of Galilee	person:BD0002|“la foule”		probable	en barque vers un lieu désert, la foule suit à pied		
+MAT 14:14	MAT 14:14		person:BD0002|“la foule”|“les malades”		certain	à la sortie de la barque, dans un lieu désert		
+MAT 14:15	MAT 14:21		person:BD0002|group:G32|“la foule”		certain	dans le lieu désert, le soir, sur l'herbe		soir
+MAT 14:22	MAT 14:22		person:BD0002|group:G32|“la foule”		certain	au départ de la barque, avant que Jésus renvoie la foule		soir
+MAT 14:23	MAT 14:23		person:BD0002		certain	sur la montagne, à l'écart, le soir		soir
+MAT 14:24	MAT 14:24	place:Sea of Galilee	group:G32		probable	dans la barque au milieu de la mer		nuit
+MAT 14:25	MAT 14:27	place:Sea of Galilee	person:BD0002|group:G32		probable	vers la barque, à la quatrième veille de la nuit		nuit
+MAT 14:28	MAT 14:31	place:Sea of Galilee	person:BD0002|person:BP2740|group:G32		probable	sur les eaux, près de la barque		nuit
+MAT 14:32	MAT 14:33	place:Sea of Galilee	person:BD0002|person:BP2740|group:G32		probable	dans la barque, après que le vent a cessé		nuit
+MAT 14:34	MAT 14:34	place:Gennesaret	person:BD0002|person:BP2740|group:G32		certain	au terme de la traversée		
+MAT 14:35	MAT 14:36	place:Gennesaret	person:BD0002|“les gens de ce lieu”|“les malades”		certain	dans le pays de Génésareth		
+MAT 15:1	MAT 15:9	place:Gennesaret	person:BD0002|group:G40|group:G42		probable			
+MAT 15:10	MAT 15:11	place:Gennesaret	person:BD0002|“la foule”		probable	Jésus appelle la foule auprès de lui		
+MAT 15:12	MAT 15:20	place:Gennesaret	person:BD0002|group:G32|person:BP2740		probable	les disciples s'approchent		
+MAT 15:21	MAT 15:22		person:BD0002|person:BP3178		certain	dans le territoire de Tyr et de Sidon		
+MAT 15:23	MAT 15:28		person:BD0002|person:BP3178|group:G32		certain	dans le territoire de Tyr et de Sidon		
+MAT 15:29	MAT 15:29	place:Sea of Galilee	person:BD0002		certain	près de la mer de Galilée, sur la montagne		
+MAT 15:30	MAT 15:31	place:Sea of Galilee	person:BD0002|“la foule”|“les malades”		certain	sur la montagne, près de la mer de Galilée		
+MAT 15:32	MAT 15:38	place:Sea of Galilee	person:BD0002|group:G32|“la foule”		certain	dans le lieu désert, près de la mer de Galilée, après trois jours		
+MAT 15:39	MAT 15:39	place:Magadan	person:BD0002		certain	arrivée en barque dans la contrée de Magadan		
+MAT 16:1	MAT 16:4	place:Magadan	person:BD0002|group:G40|group:G41		probable			
+MAT 16:5	MAT 16:12		person:BD0002|group:G32		certain	après le passage à l'autre bord		
+MAT 16:13	MAT 16:21	place:Caesarea Philippi	person:BD0002|group:G32|person:BP2740		certain	dans le territoire de Césarée de Philippe		
+MAT 16:22	MAT 16:23		person:BD0002|person:BP2740		probable	dans le territoire de Césarée de Philippe, à part		
+MAT 16:24	MAT 16:28		person:BD0002|group:G32		probable	dans le territoire de Césarée de Philippe		
+MAT 17:1	MAT 17:2		person:BD0002|person:BP2740|person:BP0717|person:BP1674		certain	à l'écart, sur une haute montagne, six jours après		
+MAT 17:3	MAT 17:6		person:BD0002|person:BP2740|person:BP0717|person:BP1674|person:BP2105|person:BP1130		certain	sur la haute montagne, sous la nuée lumineuse		
+MAT 17:7	MAT 17:8		person:BD0002|person:BP2740|person:BP0717|person:BP1674		certain	sur la haute montagne		
+MAT 17:9	MAT 17:13		person:BD0002|person:BP2740|person:BP0717|person:BP1674		certain	en descendant de la montagne		
+MAT 17:14	MAT 17:18		person:BD0002|group:G32|“la foule”|person:BP3140|person:BP3141|“le démon”		certain	près de la foule, au terme de la descente		
+MAT 17:19	MAT 17:21		person:BD0002|group:G32		certain	en particulier, après la guérison de l'enfant		
+MAT 17:22	MAT 17:23	place:Galilee	person:BD0002|group:G32		certain	en parcourant la Galilée		
+MAT 17:24	MAT 17:24	place:Capernaum	person:BD0002|group:G32|person:BP2740|“ceux qui percevaient les deux drachmes”		certain	à l'arrivée à Capernaüm		
+MAT 17:25	MAT 17:27	place:Capernaum	person:BD0002|person:BP2740|“ceux qui percevaient les deux drachmes”		certain	dans la maison, après la réponse de Pierre aux percepteurs		
+MAT 18:1	MAT 18:1	place:Capernaum	person:BD0002|group:G32		probable	les disciples s'approchent en ce moment		
+MAT 18:2	MAT 18:35	place:Capernaum	person:BD0002|group:G32|person:BP3142|person:BP2740		probable	le petit enfant est placé au milieu des disciples		
+MAT 19:1	MAT 19:2	place:Judea	person:BD0002|“la foule”|“les malades”		certain	dans le territoire de la Judée, au delà du Jourdain		
+MAT 19:3	MAT 19:9	place:Judea	person:BD0002|group:G40|“la foule”		probable	au delà du Jourdain		
+MAT 19:10	MAT 19:12	place:Judea	person:BD0002|group:G32		probable	au delà du Jourdain		
+MAT 19:13	MAT 19:15	place:Judea	person:BD0002|group:G32|“ceux qui amènent les petits enfants”|“les petits enfants”		probable	des petits enfants sont amenés à Jésus		
+MAT 19:16	MAT 19:22		person:BD0002|person:BP3163		certain	après le départ de 19:15		
+MAT 19:23	MAT 20:16		person:BD0002|group:G32|person:BP2740		certain	après le départ du jeune homme		
+MAT 20:17	MAT 20:19		person:BD0002|group:G33		certain	en chemin, dans la montée vers Jérusalem, avec les Douze à part		
+MAT 20:20	MAT 20:23		person:BD0002|person:BP2109|person:BP0717|person:BP1674		certain	en chemin, après l'annonce aux Douze		
+MAT 20:24	MAT 20:28		person:BD0002|group:G33|person:BP0717|person:BP1674		certain	en chemin, Jésus rassemble ses disciples		
+MAT 20:29	MAT 20:34	place:Jericho	person:BD0002|group:G32|“la foule”|person:BP3165|person:BP3166		certain	à la sortie de Jéricho, au bord du chemin		
+MAT 21:1	MAT 21:3	place:Bethphage	person:BD0002|“les deux disciples envoyés”		certain	vers la montagne des oliviers, à l'approche de Jérusalem		
+MAT 21:6	MAT 21:6		“les deux disciples envoyés”		certain	au village où les disciples sont envoyés		
+MAT 21:7	MAT 21:7	place:Bethphage	person:BD0002|“les deux disciples envoyés”		probable	retour auprès de Jésus avec l'ânesse et l'ânon		
+MAT 21:8	MAT 21:9		person:BD0002|“les deux disciples envoyés”|“la foule”		certain	sur la route vers Jérusalem		
+MAT 21:10	MAT 21:11	place:Jerusalem	person:BD0002|“la foule”|“les habitants de Jérusalem”		certain	à l'entrée dans la ville		
+MAT 21:12	MAT 21:13	place:Temple	person:BD0002|“ceux qui vendent dans le temple”|“ceux qui achètent dans le temple”|“les changeurs”|“les vendeurs de pigeons”		certain	dans le temple de Dieu		
+MAT 21:14	MAT 21:14	place:Temple	person:BD0002|“les aveugles et les boiteux”		certain	dans le temple		
+MAT 21:15	MAT 21:16	place:Temple	person:BD0002|group:G45|group:G42|“les enfants”|“les aveugles et les boiteux”		certain	dans le temple		
+MAT 21:17	MAT 21:17	place:Bethany 1	person:BD0002		certain	à Béthanie, où Jésus passe la nuit		nuit
+MAT 21:18	MAT 21:22		person:BD0002|group:G32		certain	sur le chemin du retour à Jérusalem, le matin		matin
+MAT 21:23	MAT 21:44	place:Temple	person:BD0002|group:G45|group:G46|“la foule”		certain	dans le temple, pendant que Jésus enseigne		
+MAT 21:45	MAT 21:46	place:Temple	person:BD0002|group:G45|group:G40|“la foule”		probable	dans le temple, après les paraboles		
+MAT 22:1	MAT 22:14	place:Temple	person:BD0002|group:G45|group:G40|“la foule”		probable	dans le temple, reprise des paraboles		
+MAT 22:15	MAT 22:15	place:Jerusalem	group:G40		probable	les pharisiens se retirent pour se consulter		
+MAT 22:16	MAT 22:22	place:Temple	person:BD0002|“les disciples des pharisiens”|group:G44		probable	dans le temple		
+MAT 22:23	MAT 22:33	place:Temple	person:BD0002|group:G41|“la foule”		probable	dans le temple, le même jour		
+MAT 22:34	MAT 22:46	place:Temple	person:BD0002|group:G40|person:BP3148		probable	dans le temple, les pharisiens assemblés		
+MAT 23:1	MAT 23:39	place:Temple	person:BD0002|“la foule”|group:G32|group:G40		probable	dans le temple, devant la foule et les disciples		
+MAT 24:1	MAT 24:2	place:Jerusalem	person:BD0002|group:G32		certain	à la sortie du temple		
+MAT 24:3	MAT 25:46	place:Mount of Olives	person:BD0002|group:G32		certain	sur la montagne des oliviers, à l'écart, Jésus assis		
+MAT 26:1	MAT 26:2	place:Mount of Olives	person:BD0002|group:G32		probable	après le discours, deux jours avant la Pâque		
+MAT 26:3	MAT 26:5	place:Jerusalem	group:G45|group:G46		probable	dans la cour du souverain sacrificateur Caïphe		
+MAT 26:6	MAT 26:13	place:Bethany 1	person:BD0002|group:G32|person:BP3183		certain	à table, dans la maison de Simon le lépreux		
+MAT 26:14	MAT 26:15	place:Jerusalem	person:BP1757|group:G45		probable	auprès des principaux sacrificateurs		
+MAT 26:17	MAT 26:18		person:BD0002|group:G32		certain	le premier jour des pains sans levain	fête des pains sans levain	
+MAT 26:19	MAT 26:19	place:Jerusalem	group:G32		probable	dans la ville, pendant les préparatifs du repas de la Pâque	fête des pains sans levain	
+MAT 26:20	MAT 26:29	place:Jerusalem	person:BD0002|group:G33|person:BP1757		probable	à table avec les Douze, le soir de la Pâque	Pâque	soir
+MAT 26:30	MAT 26:35	place:Mount of Olives	person:BD0002|group:G32|person:BP2740		certain	à la montagne des oliviers, la nuit, après les cantiques	Pâque	nuit
+MAT 26:36	MAT 26:36	place:Gethsemane	person:BD0002|group:G32		certain	arrivée dans le lieu appelé Gethsémané	Pâque	nuit
+MAT 26:37	MAT 26:38	place:Gethsemane	person:BD0002|person:BP2740|person:BP0717|person:BP1674		certain	à l'écart, avec Pierre et les deux fils de Zébédée	Pâque	nuit
+MAT 26:39	MAT 26:39	place:Gethsemane	person:BD0002		certain	quelques pas en avant, prosterné pour prier	Pâque	nuit
+MAT 26:40	MAT 26:41	place:Gethsemane	person:BD0002|person:BP2740|person:BP0717|person:BP1674		certain	auprès des disciples endormis	Pâque	nuit
+MAT 26:42	MAT 26:42	place:Gethsemane	person:BD0002		certain	à l'écart, deuxième prière	Pâque	nuit
+MAT 26:43	MAT 26:43	place:Gethsemane	person:BD0002|person:BP2740|person:BP0717|person:BP1674		certain	de retour auprès des disciples endormis	Pâque	nuit
+MAT 26:44	MAT 26:44	place:Gethsemane	person:BD0002		certain	à l'écart, troisième prière	Pâque	nuit
+MAT 26:45	MAT 26:46	place:Gethsemane	person:BD0002|person:BP2740|person:BP0717|person:BP1674		certain	de retour auprès de ses disciples	Pâque	nuit
+MAT 26:47	MAT 26:50	place:Gethsemane	person:BD0002|person:BP1757|group:G32|“la foule envoyée pour saisir Jésus”		certain	arrivée de la foule, baiser de Judas et arrestation	Pâque	nuit
+MAT 26:51	MAT 26:56	place:Gethsemane	person:BD0002|group:G32|person:BP2740|person:BP1913|“la foule envoyée pour saisir Jésus”|person:BP1757		probable	pendant l'arrestation, puis fuite des disciples	Pâque	nuit
+MAT 26:57	MAT 26:57	place:Jerusalem	person:BD0002|person:BP0532|group:G42|group:G46|“la foule envoyée pour saisir Jésus”		probable	chez le souverain sacrificateur Caïphe	Pâque	nuit
+MAT 26:58	MAT 26:58	place:Jerusalem	person:BP2740|“les serviteurs”		probable	dans la cour du souverain sacrificateur	Pâque	nuit
+MAT 26:59	MAT 26:68	place:Jerusalem	person:BD0002|person:BP0532|group:G45|group:G47|“les faux témoins”		probable	chez Caïphe, devant le sanhédrin	Pâque	nuit
+MAT 26:69	MAT 26:70	place:Jerusalem	person:BP2740|person:BP3120|“ceux qui se trouvaient dans la cour”		probable	dehors, dans la cour de Caïphe	Pâque	nuit
+MAT 26:71	MAT 26:74	place:Jerusalem	person:BP2740|person:BP3122|“ceux qui se trouvaient dans la cour”		probable	près de la porte de la cour	Pâque	matin
+MAT 26:75	MAT 26:75	place:Jerusalem	person:BP2740		probable	à la sortie de la cour, au chant du coq	Pâque	matin
+MAT 27:1	MAT 27:1	place:Jerusalem	group:G45|group:G46		probable	au matin, réunion des principaux sacrificateurs et des anciens	Pâque	matin
+MAT 27:2	MAT 27:2	place:Jerusalem	group:G45|group:G46|person:BD0002|person:BP2360		probable	transfert et remise au gouverneur	Pâque	matin
+MAT 27:3	MAT 27:4	place:Jerusalem	person:BP1757|group:G45|group:G46		probable	auprès des principaux sacrificateurs et des anciens		
+MAT 27:5	MAT 27:5	place:Jerusalem	person:BP1757		certain	dans le temple, puis départ de Judas		
+MAT 27:6	MAT 27:6	place:Temple	group:G45		probable	dans le temple, après le départ de Judas		
+MAT 27:7	MAT 27:7		group:G45		certain	achat du champ du potier pour la sépulture des étrangers		
+MAT 27:11	MAT 27:14	place:Jerusalem	person:BD0002|person:BP2360|group:G45|group:G46		probable	devant le gouverneur	Pâque	
+MAT 27:16	MAT 27:19	place:Jerusalem	person:BD0002|person:BP2360|“la foule”		probable	devant le tribunal, à l'occasion de la fête	Pâque	
+MAT 27:20	MAT 27:26	place:Jerusalem	person:BD0002|person:BP2360|group:G45|group:G46|“la foule”|person:BP0399		probable	devant le tribunal et la foule	Pâque	
+MAT 27:27	MAT 27:31	place:Jerusalem	person:BD0002|“les soldats du gouverneur”		probable	dans le prétoire		
+MAT 27:32	MAT 27:32		person:BD0002|“les soldats du gouverneur”|person:BP2744		certain	à la sortie, sur le chemin du lieu de la crucifixion		
+MAT 27:33	MAT 27:37	place:Golgotha	person:BD0002|“les soldats du gouverneur”		certain	au lieu du crâne		
+MAT 27:38	MAT 27:44	place:Golgotha	person:BD0002|“les soldats du gouverneur”|person:BP3169|person:BP3170|“les passants”|group:G45|group:G42|group:G46		certain	aux croix, le long du passage		
+MAT 27:45	MAT 27:50	place:Golgotha	person:BP1940|person:BP1937|person:BP2109|“les autres femmes”|person:BD0002|“les soldats du gouverneur”|person:BP3169|person:BP3170|“ceux qui étaient là”|person:BP3187		certain	de la sixième à la neuvième heure, aux croix	Pâque	jour
+MAT 27:52	MAT 27:52		“les saints qui ressuscitent”		certain	aux sépulcres qui s'ouvrent		
+MAT 27:53	MAT 27:53	place:Jerusalem	“les saints qui ressuscitent”|“les personnes à qui ils apparaissent”		probable	dans la ville sainte, après la résurrection de Jésus		
+MAT 27:54	MAT 27:54	place:Golgotha	person:BD0002|person:BP3173|“ceux qui gardaient Jésus avec le centenier”		certain	auprès de la croix, après le tremblement de terre	Pâque	jour
+MAT 27:55	MAT 27:56	place:Golgotha	person:BP1940|person:BP1937|person:BP2109|“les autres femmes”		certain	à distance du lieu de la crucifixion		
+MAT 27:57	MAT 27:58	place:Jerusalem	person:BP1713|person:BP2360		probable	le soir, auprès de Pilate	Pâque	soir
+MAT 27:59	MAT 27:60		person:BP1713|person:BD0002		certain	dans un sépulcre neuf taillé dans le roc		soir
+MAT 27:61	MAT 27:61		person:BP1940|person:BP1937		certain	vis-à-vis du sépulcre		soir
+MAT 27:62	MAT 27:65	place:Jerusalem	person:BP2360|group:G45|group:G40		probable	auprès de Pilate, le jour après la préparation	sabbat	
+MAT 27:66	MAT 27:66		group:G45|group:G40|“les hommes de la garde”		certain	devant le sépulcre, la pierre scellée	sabbat	
+MAT 28:1	MAT 28:1		person:BP1940|person:BP1937		certain	au sépulcre, à l'aube du premier jour de la semaine, après le sabbat	premier jour de la semaine	matin
+MAT 28:2	MAT 28:7		person:BP3189|person:BP1940|person:BP1937|“les hommes de la garde”		certain	au sépulcre, près de la pierre roulée	premier jour de la semaine	matin
+MAT 28:8	MAT 28:8		person:BP1940|person:BP1937		certain	sur le chemin, en s'éloignant du sépulcre	premier jour de la semaine	matin
+MAT 28:9	MAT 28:10		person:BD0002|person:BP1940|person:BP1937		certain	sur le chemin entre le sépulcre et les disciples	premier jour de la semaine	matin
+MAT 28:11	MAT 28:11	place:Jerusalem	“quelques hommes de la garde”|group:G45		probable	dans la ville	premier jour de la semaine	matin
+MAT 28:12	MAT 28:15	place:Jerusalem	group:G45|group:G46|“les hommes de la garde”		probable	réunion des principaux sacrificateurs avec les anciens	premier jour de la semaine	
+MAT 28:16	MAT 28:16	place:Galilee	group:G33		certain	sur la montagne désignée par Jésus		
+MAT 28:17	MAT 28:20	place:Galilee	person:BD0002|group:G33		certain	sur la montagne désignée par Jésus		
+MRK 1:4	MRK 1:8	place:Jordan	person:BP1673|“les habitants de la Judée et de Jérusalem”		certain	dans le désert, au bord du Jourdain		
+MRK 1:9	MRK 1:11	place:Jordan	person:BD0002|person:BP1673		certain	dans le fleuve		
+MRK 1:12	MRK 1:13		person:BD0002|person:BP2471|“les anges”		certain	dans le désert, quarante jours		
+MRK 1:14	MRK 1:15	place:Galilee	person:BD0002		certain			
+MRK 1:16	MRK 1:20	place:Sea of Galilee	person:BD0002|person:BP2740|person:BP0264|person:BP0717|person:BP1674|person:BP2967|“les ouvriers”		certain	au bord du lac		
+MRK 1:21	MRK 1:28	place:Capernaum	person:BD0002|person:BP2740|person:BP0264|person:BP0717|person:BP1674|person:BP3096|“l'assemblée de la synagogue”		certain	dans la synagogue, un jour de sabbat	sabbat	
+MRK 1:29	MRK 1:31	place:Capernaum	person:BD0002|person:BP2740|person:BP0264|person:BP0717|person:BP1674|person:BP2108		certain	dans la maison de Simon et d'André	sabbat	
+MRK 1:32	MRK 1:34	place:Capernaum	person:BD0002|“toute la ville”		certain	devant la porte, le soir		soir
+MRK 1:35	MRK 1:38		person:BD0002|person:BP2740|“ceux qui étaient avec Simon”		certain	un lieu désert, avant le jour		matin
+MRK 1:39	MRK 1:39	place:Galilee	person:BD0002		certain	dans les synagogues		
+MRK 1:40	MRK 1:45	place:Galilee	person:BD0002|person:BP3097		probable			
+MRK 2:1	MRK 2:12	place:Capernaum	person:BD0002|“la foule”|person:BP3098|“quatre porteurs”|group:G42		certain	à la maison		
+MRK 2:13	MRK 2:14	place:Sea of Galilee	person:BD0002|“la foule”|person:BP1968		probable	au bord du lac, au bureau des péages		
+MRK 2:15	MRK 2:17		person:BD0002|group:G32|person:BP1968|group:G60|“des gens de mauvaise vie”|group:G42|group:G40		certain	à table, dans la maison de Lévi		
+MRK 2:18	MRK 2:22		person:BD0002|“des gens”		certain			
+MRK 2:23	MRK 2:28		person:BD0002|group:G32|group:G40		certain	à travers des champs de blé, un jour de sabbat	sabbat	
+MRK 3:1	MRK 3:6		person:BD0002|person:BP3099|group:G40		certain	dans la synagogue, un jour de sabbat	sabbat	
+MRK 3:7	MRK 3:12	place:Sea of Galilee	person:BD0002|group:G32|“une grande multitude”		certain	au bord du lac		
+MRK 3:13	MRK 3:19		person:BD0002|group:G33		certain	sur la montagne		
+MRK 3:20	MRK 3:35		person:BD0002|group:G32|“la foule”|group:G42|person:BP1935|group:G38		certain	à la maison		
+MRK 4:1	MRK 4:9	place:Sea of Galilee	person:BD0002|“la foule”		probable	Jésus dans une barque, la foule à terre sur le rivage		
+MRK 4:10	MRK 4:25		person:BD0002|group:G33|“ceux qui entouraient Jésus”		certain	en particulier		
+MRK 4:26	MRK 4:32	place:Sea of Galilee	person:BD0002|“la foule”		disputed	enseignement en paraboles, dans la continuité de la journée au bord de la mer		
+MRK 4:35	MRK 4:35	place:Sea of Galilee	person:BD0002|group:G32|“la foule”		probable	ce même jour, sur le soir, avant de traverser		soir
+MRK 4:36	MRK 4:41	place:Sea of Galilee	person:BD0002|group:G32|“ceux des autres barques”		probable	dans la barque, sur le soir, pendant le tourbillon		soir
+MRK 5:1	MRK 5:13	place:Country of the Gadarenes	person:BD0002|group:G32|person:BP3133|“les esprits impurs”		certain	au pays des Gadaréniens, à l'autre bord, près des sépulcres et de la montagne		
+MRK 5:14	MRK 5:14		“ceux qui faisaient paître les pourceaux”|“les gens de la ville et des campagnes”		certain	au pays des Gadaréniens, dans la ville et dans les campagnes		
+MRK 5:15	MRK 5:17		person:BD0002|person:BP3133|“les gens de la ville et des campagnes”|“ceux qui avaient vu ce qui s'était passé”		certain	au pays des Gadaréniens, auprès de Jésus		
+MRK 5:18	MRK 5:19		person:BD0002|person:BP3133		certain	au pays des Gadaréniens, au moment de monter dans la barque		
+MRK 5:20	MRK 5:20	place:Decapolis	person:BP3133|“ceux qui entendent son récit”		certain	dans la Décapole		
+MRK 5:21	MRK 5:23	place:Sea of Galilee	person:BD0002|“la foule”|person:BP0711		probable	sur l'autre rive, au bord de la mer		
+MRK 5:24	MRK 5:24		person:BD0002|person:BP0711|“la foule”		certain	en chemin avec Jaïrus, pressés par la foule		
+MRK 5:27	MRK 5:34		person:BD0002|person:BP0711|“la foule”|group:G32|person:BP3136		certain	au milieu de la foule, en chemin avec Jaïrus		
+MRK 5:35	MRK 5:36		person:BD0002|person:BP0711|group:G32|“la foule”|“des gens de la maison de Jaïrus”		certain	en chemin, à l'arrivée des gens de la maison du chef de la synagogue		
+MRK 5:37	MRK 5:37		person:BD0002|person:BP0711|person:BP2740|person:BP0717|person:BP1674		certain	en chemin, avec Pierre, Jacques et Jean		
+MRK 5:38	MRK 5:39		person:BD0002|person:BP0711|person:BP2740|person:BP0717|person:BP1674|“la foule qui pleure”		certain	à la maison de Jaïrus		
+MRK 5:40	MRK 5:43		person:BD0002|person:BP0711|person:BP3138|person:BP2740|person:BP0717|person:BP1674|person:BP3137		certain	là où se trouve l'enfant, après le renvoi de la foule		
+MRK 6:1	MRK 6:1	place:Nazareth	person:BD0002|group:G32		probable	arrivée dans sa patrie		
+MRK 6:2	MRK 6:5	place:Nazareth	person:BD0002|group:G32|“les gens de la synagogue”|“quelques malades”		probable	dans la synagogue, un jour de sabbat	sabbat	
+MRK 6:6	MRK 6:6	place:Galilee	person:BD0002		probable	dans les villages d'alentour		
+MRK 6:7	MRK 6:11	place:Galilee	person:BD0002|group:G33		probable	lors de l'envoi des Douze, deux à deux		
+MRK 6:14	MRK 6:14		person:BP1503		certain	quand le nom de Jésus devient célèbre		
+MRK 6:16	MRK 6:16		person:BP1503		certain	quand Hérode apprend ces nouvelles		
+MRK 6:17	MRK 6:17		person:BP1673		certain	dans la prison de Jean		
+MRK 6:18	MRK 6:18		person:BP1673|person:BP1503		certain			
+MRK 6:20	MRK 6:20		person:BP1503|person:BP1673		certain	lorsqu'Hérode écoutait Jean		
+MRK 6:21	MRK 6:23		person:BP1503|person:BP0982|“les convives”		certain	dans la salle du festin, le jour anniversaire d'Hérode		
+MRK 6:24	MRK 6:24		person:BP0982|person:BP1505		certain	hors de la salle du festin		
+MRK 6:25	MRK 6:26		person:BP0982|person:BP1503|“les convives”		certain	dans la salle du festin, au retour de la jeune fille		
+MRK 6:27	MRK 6:27		person:BP3177|person:BP1673		certain	dans la prison, après l'ordre donné au festin		
+MRK 6:28	MRK 6:28		person:BP3177|person:BP0982|person:BP1505		certain	remise du plat à la jeune fille, qui le donne à sa mère		
+MRK 6:29	MRK 6:29		group:G36|person:BP1673		certain	dans un sépulcre		
+MRK 6:30	MRK 6:31		person:BD0002|group:G33|“les allants et venants”		certain	au retour des apôtres, parmi les allants et venants		
+MRK 6:32	MRK 6:32	place:Sea of Galilee	person:BD0002|group:G33		probable	en barque vers un lieu désert		
+MRK 6:33	MRK 6:33		“la foule”		certain	à pied, de toutes les villes vers le lieu désert		
+MRK 6:34	MRK 6:44		person:BD0002|group:G32|“la foule”		certain	à la sortie de la barque, dans un lieu désert, l'heure avancée, sur l'herbe verte		soir
+MRK 6:45	MRK 6:45	place:Sea of Galilee	person:BD0002|group:G32|“la foule”		probable	départ en barque vers Bethsaïda et renvoi de la foule		soir
+MRK 6:46	MRK 6:46		person:BD0002		certain	sur la montagne, pour prier		soir
+MRK 6:47	MRK 6:47	place:Sea of Galilee	person:BD0002|group:G32		probable	le soir, la barque au milieu de la mer, Jésus seul à terre		soir
+MRK 6:48	MRK 6:50	place:Sea of Galilee	person:BD0002|group:G32		probable	Jésus marche vers la barque, vers la quatrième veille de la nuit		nuit
+MRK 6:51	MRK 6:52	place:Sea of Galilee	person:BD0002|group:G32		probable	dans la barque, après que le vent est tombé		nuit
+MRK 6:53	MRK 6:53	place:Gennesaret	person:BD0002|group:G32		certain	abordage après la traversée		
+MRK 6:54	MRK 6:56	place:Gennesaret	person:BD0002|group:G32|“les gens du pays”|“les malades”		probable	aux alentours, sur les places publiques des villages et des villes		
+MRK 7:1	MRK 7:2	place:Gennesaret	person:BD0002|group:G32|group:G40|group:G42		probable	pendant que certains disciples prennent leur repas		
+MRK 7:5	MRK 7:13	place:Gennesaret	person:BD0002|group:G32|group:G40|group:G42		probable	auprès de Jésus, après l'observation du repas		
+MRK 7:14	MRK 7:16	place:Gennesaret	person:BD0002|“la foule”		probable	auprès de la foule rappelée par Jésus		
+MRK 7:17	MRK 7:23	place:Gennesaret	person:BD0002|group:G32		probable	dans la maison, loin de la foule		
+MRK 7:24	MRK 7:24	place:Tyre	person:BD0002		probable	dans le territoire de Tyr et de Sidon, dans une maison		
+MRK 7:25	MRK 7:29	place:Tyre	person:BD0002|person:BP3178		probable	dans le territoire de Tyr et de Sidon, dans la maison		
+MRK 7:30	MRK 7:30		person:BP3178|person:BP3179		probable	dans le territoire de Tyr et de Sidon, dans la maison de la femme		
+MRK 7:31	MRK 7:31	place:Sea of Galilee	person:BD0002		certain	retour vers la mer de Galilée, par Sidon et la Décapole		
+MRK 7:32	MRK 7:32	place:Decapolis	person:BD0002|person:BP3180|“la foule”|“ceux qui amènent le sourd”		probable	dans le territoire de la Décapole, vers la mer de Galilée		
+MRK 7:33	MRK 7:35	place:Decapolis	person:BD0002|person:BP3180		probable	à part, loin de la foule		
+MRK 7:36	MRK 7:37	place:Decapolis	person:BD0002|“la foule”|“ceux qui publient la guérison”		probable	après la guérison du sourd		
+MRK 8:1	MRK 8:9	place:Decapolis	person:BD0002|group:G32|“la foule”		probable	dans un lieu désert, après trois jours auprès de Jésus		
+MRK 8:10	MRK 8:10	place:Dalmanutha	person:BD0002|group:G32		certain	arrivée en barque dans la contrée de Dalmanutha		
+MRK 8:11	MRK 8:12	place:Dalmanutha	person:BD0002|group:G40		probable	dans la contrée de Dalmanutha		
+MRK 8:13	MRK 8:21	place:Sea of Galilee	person:BD0002|group:G32		probable	dans la barque, en passant sur l'autre bord		
+MRK 8:22	MRK 8:22	place:Bethsaida	person:BD0002|group:G32|person:BP3181|“ceux qui amènent l'aveugle”		certain	à l'arrivée à Bethsaïda		
+MRK 8:23	MRK 8:26	place:Bethsaida	person:BD0002|person:BP3181		probable	hors du village		
+MRK 8:27	MRK 8:31	place:Caesarea Philippi	person:BD0002|group:G32|person:BP2740		probable	en chemin, vers les villages de Césarée de Philippe		
+MRK 8:32	MRK 8:33		person:BD0002|person:BP2740|group:G32		probable	en chemin, vers les villages de Césarée de Philippe, Pierre prenant Jésus à part		
+MRK 8:34	MRK 8:38		person:BD0002|group:G32|“la foule”		probable	en chemin, vers les villages de Césarée de Philippe, Jésus ayant appelé la foule		
+MRK 9:1	MRK 9:1		person:BD0002|group:G32|“la foule”		probable	en chemin dans les environs des villages de Césarée de Philippe		
+MRK 9:2	MRK 9:3		person:BD0002|person:BP2740|person:BP0717|person:BP1674		certain	seuls à l'écart, sur une haute montagne, six jours après		
+MRK 9:4	MRK 9:7		person:BD0002|person:BP2740|person:BP0717|person:BP1674|person:BP1130|person:BP2105		certain	sur la haute montagne, puis sous la nuée		
+MRK 9:8	MRK 9:8		person:BD0002|person:BP2740|person:BP0717|person:BP1674		certain	sur la haute montagne		
+MRK 9:9	MRK 9:13		person:BD0002|person:BP2740|person:BP0717|person:BP1674		certain	en descendant de la montagne		
+MRK 9:14	MRK 9:19		person:BD0002|group:G32|“la foule”|group:G42|person:BP3140		certain	auprès des disciples, de la grande foule et des scribes		
+MRK 9:20	MRK 9:27		person:BD0002|group:G32|“la foule”|person:BP3140|person:BP3141|“l'esprit muet et sourd”		certain	à l'arrivée de l'enfant, devant la foule		
+MRK 9:28	MRK 9:29		person:BD0002|group:G32		certain	dans la maison, en particulier		
+MRK 9:30	MRK 9:32	place:Galilee	person:BD0002|group:G32		certain	en traversant la Galilée, à l'écart des regards		
+MRK 9:33	MRK 9:35	place:Capernaum	person:BD0002|group:G33		certain	dans la maison		
+MRK 9:36	MRK 9:50	place:Capernaum	person:BD0002|group:G33|person:BP1674|person:BP3142		certain	dans la maison, avec un petit enfant au milieu des Douze		
+MRK 10:1	MRK 10:1	place:Judea	person:BD0002|“la foule”		certain	dans le territoire de la Judée au delà du Jourdain		
+MRK 10:2	MRK 10:9	place:Judea	person:BD0002|“la foule”|group:G40		probable	au delà du Jourdain		
+MRK 10:10	MRK 10:12	place:Judea	person:BD0002|group:G32		probable	dans la maison		
+MRK 10:13	MRK 10:16	place:Judea	person:BD0002|group:G32|“ceux qui amènent les petits enfants”|“les petits enfants”		probable	on amène les petits enfants à Jésus		
+MRK 10:17	MRK 10:22		person:BD0002|person:BP3163		certain	au moment où Jésus se met en chemin		
+MRK 10:23	MRK 10:31		person:BD0002|group:G32|person:BP2740		certain	après le départ de l'homme riche		
+MRK 10:32	MRK 10:34		person:BD0002|group:G33		certain	en chemin pour monter à Jérusalem, les Douze auprès de Jésus		
+MRK 10:35	MRK 10:40		person:BD0002|person:BP0717|person:BP1674		certain	en chemin, Jacques et Jean s'approchent de Jésus		
+MRK 10:41	MRK 10:45		person:BD0002|group:G33|person:BP0717|person:BP1674		certain	en chemin, Jésus appelle ses disciples après la réaction des dix		
+MRK 10:46	MRK 10:52	place:Jericho	person:BD0002|group:G32|“la foule”|person:BP0406		certain	à la sortie de Jéricho, au bord du chemin		
+MRK 11:1	MRK 11:3	place:Mount of Olives	person:BD0002|“les deux disciples envoyés”		probable	près de Bethphagé et de Béthanie, vers la montagne des oliviers, à l'approche de Jérusalem		
+MRK 11:4	MRK 11:6		“les deux disciples envoyés”|“des gens”		certain	au village, près d'une porte au contour du chemin		
+MRK 11:7	MRK 11:10		person:BD0002|“les deux disciples envoyés”|“la foule”		certain	sur le chemin de Jérusalem		
+MRK 11:11	MRK 11:11	place:Jerusalem	person:BD0002|group:G33		certain	dans le temple, comme il est déjà tard, puis départ pour Béthanie		soir
+MRK 11:12	MRK 11:14		person:BD0002|group:G32		certain	en chemin, après la sortie de Béthanie, le lendemain		
+MRK 11:15	MRK 11:17	place:Temple	person:BD0002|group:G32|“les vendeurs et les acheteurs”|“les changeurs”|“les vendeurs de pigeons”|“la foule”		certain	dans le temple		
+MRK 11:18	MRK 11:18	place:Temple	person:BD0002|group:G45|group:G42|“la foule”		probable	dans le temple, après l'enseignement		
+MRK 11:19	MRK 11:19	place:Jerusalem	person:BD0002		certain	à la sortie de la ville, le soir		soir
+MRK 11:20	MRK 11:26		person:BD0002|group:G32|person:BP2740		certain	le matin, en passant près du figuier		matin
+MRK 11:27	MRK 12:12	place:Temple	person:BD0002|group:G45|group:G42|group:G46|“la foule”		certain	dans le temple, au retour à Jérusalem		
+MRK 12:13	MRK 12:17	place:Temple	person:BD0002|group:G40|group:G44		probable	dans le temple		
+MRK 12:18	MRK 12:27	place:Temple	person:BD0002|group:G41		probable	dans le temple		
+MRK 12:28	MRK 12:34	place:Temple	person:BD0002|person:BP3148|group:G41		probable	dans le temple, un scribe s'approche		
+MRK 12:35	MRK 12:40	place:Temple	person:BD0002|“la foule”		certain	dans le temple, pendant l'enseignement		
+MRK 12:41	MRK 12:42	place:Temple	person:BD0002|“la foule”|person:BP3167|“les riches qui déposent de l'argent”		probable	vis-à-vis du tronc du temple		
+MRK 12:43	MRK 12:44	place:Temple	person:BD0002|group:G32		probable	vis-à-vis du tronc du temple, Jésus appelle ses disciples		
+MRK 13:1	MRK 13:2	place:Jerusalem	person:BD0002|person:BP3182		certain	à la sortie du temple		
+MRK 13:3	MRK 13:37	place:Mount of Olives	person:BD0002|person:BP2740|person:BP0717|person:BP1674|person:BP0264		certain	sur la montagne des oliviers, en face du temple, en particulier		
+MRK 14:1	MRK 14:2		group:G45|group:G42		certain	deux jours avant la Pâque et les pains sans levain		
+MRK 14:3	MRK 14:9	place:Bethany 1	person:BD0002|person:BP3183|“quelques-uns des présents”		certain	à table, dans la maison de Simon le lépreux		
+MRK 14:10	MRK 14:11	place:Jerusalem	person:BP1757|group:G45		probable	auprès des principaux sacrificateurs		
+MRK 14:12	MRK 14:15		person:BD0002|group:G32|“les deux disciples envoyés”		certain	le premier jour des pains sans levain	fête des pains sans levain	
+MRK 14:16	MRK 14:16	place:Jerusalem	“les deux disciples envoyés”|person:BP3184|person:BP3185		probable	dans la ville, pendant les préparatifs du repas de la Pâque	fête des pains sans levain	
+MRK 14:17	MRK 14:25	place:Jerusalem	person:BD0002|group:G33		probable	le soir, à table, pour la Pâque	Pâque	soir
+MRK 14:26	MRK 14:31	place:Mount of Olives	person:BD0002|group:G32|person:BP2740		certain	à la montagne des oliviers, après les cantiques, cette nuit-là	Pâque	nuit
+MRK 14:32	MRK 14:32	place:Gethsemane	person:BD0002|group:G32		certain	arrivée au lieu appelé Gethsémané	Pâque	nuit
+MRK 14:33	MRK 14:34	place:Gethsemane	person:BD0002|person:BP2740|person:BP0717|person:BP1674		certain	avec Pierre, Jacques et Jean, après l'arrêt des autres disciples	Pâque	nuit
+MRK 14:35	MRK 14:36	place:Gethsemane	person:BD0002		certain	quelques pas en avant, contre terre	Pâque	nuit
+MRK 14:37	MRK 14:38	place:Gethsemane	person:BD0002|person:BP2740|person:BP0717|person:BP1674		certain	de retour auprès des disciples endormis	Pâque	nuit
+MRK 14:39	MRK 14:39	place:Gethsemane	person:BD0002		certain	éloignement pour la deuxième prière	Pâque	nuit
+MRK 14:40	MRK 14:40	place:Gethsemane	person:BD0002|person:BP2740|person:BP0717|person:BP1674		certain	de retour auprès des disciples endormis	Pâque	nuit
+MRK 14:41	MRK 14:42	place:Gethsemane	person:BD0002|person:BP2740|person:BP0717|person:BP1674		certain	troisième retour auprès des disciples	Pâque	nuit
+MRK 14:43	MRK 14:46	place:Gethsemane	person:BD0002|person:BP1757|group:G32|“la foule envoyée pour saisir Jésus”		certain	arrivée de Judas et de la foule, puis arrestation	Pâque	nuit
+MRK 14:47	MRK 14:50	place:Gethsemane	person:BD0002|person:BP1757|group:G32|“la foule envoyée pour saisir Jésus”|person:BP2740|person:BP1913		probable	pendant l'arrestation, puis fuite de ceux qui étaient avec Jésus	Pâque	nuit
+MRK 14:51	MRK 14:52	place:Gethsemane	person:BD0002|person:BP3186|“ceux qui saisissent le jeune homme”		probable	après l'arrestation, sur les pas de Jésus	Pâque	nuit
+MRK 14:53	MRK 14:53	place:Jerusalem	person:BD0002|person:BP0532|group:G45|group:G46|group:G42|“la foule envoyée pour saisir Jésus”		probable	chez le souverain sacrificateur	Pâque	nuit
+MRK 14:54	MRK 14:54	place:Jerusalem	person:BP2740|“les serviteurs”		probable	dans la cour du souverain sacrificateur, près du feu	Pâque	nuit
+MRK 14:55	MRK 14:64	place:Jerusalem	person:BD0002|person:BP0532|group:G45|group:G47|“les faux témoins”		probable	chez le souverain sacrificateur, au milieu de l'assemblée	Pâque	nuit
+MRK 14:65	MRK 14:65	place:Jerusalem	person:BD0002|“des gens”|“les serviteurs”		probable	chez le souverain sacrificateur, après la condamnation	Pâque	nuit
+MRK 14:66	MRK 14:68	place:Jerusalem	person:BP2740|person:BP3120|“les gens présents”		probable	en bas dans la cour, près du feu, puis départ de Pierre vers le vestibule	Pâque	matin
+MRK 14:69	MRK 14:72	place:Jerusalem	person:BP2740|person:BP3120|“les gens présents”		probable	dans le vestibule, avant le second chant du coq	Pâque	matin
+MRK 15:1	MRK 15:1	place:Jerusalem	person:BD0002|group:G45|group:G46|group:G42|group:G47|person:BP2360		probable	dès le matin, conseil puis remise de Jésus à Pilate	Pâque	matin
+MRK 15:2	MRK 15:5	place:Jerusalem	person:BD0002|person:BP2360|group:G45		probable	devant Pilate	Pâque	matin
+MRK 15:7	MRK 15:7		person:BP0399|“les complices de Barabbas”		certain	en prison		
+MRK 15:8	MRK 15:15	place:Jerusalem	person:BD0002|person:BP2360|group:G45|“la foule”|person:BP0399		probable	devant Pilate, à la venue de la foule	Pâque	matin
+MRK 15:16	MRK 15:20	place:Jerusalem	person:BD0002|“les soldats”		probable	dans l'intérieur de la cour, dans le prétoire	Pâque	matin
+MRK 15:21	MRK 15:21		person:BD0002|“les soldats”|person:BP2744		certain	sur le chemin de la crucifixion	Pâque	matin
+MRK 15:22	MRK 15:26	place:Golgotha	person:BD0002|“les soldats”		certain	au lieu du crâne, à la troisième heure	Pâque	jour
+MRK 15:27	MRK 15:27	place:Golgotha	person:BD0002|“les soldats”|person:BP3169|person:BP3170		certain	de part et d'autre de Jésus, aux croix	Pâque	jour
+MRK 15:29	MRK 15:32	place:Golgotha	person:BD0002|“les soldats”|person:BP3169|person:BP3170|“les passants”|group:G45|group:G42		certain	aux croix, le long du passage	Pâque	jour
+MRK 15:33	MRK 15:37	place:Golgotha	person:BD0002|“les soldats”|person:BP3169|person:BP3170|“ceux qui étaient là”|person:BP3187|person:BP1940|person:BP1937|person:BP2459|“les autres femmes”		certain	de la sixième à la neuvième heure, aux croix	Pâque	jour
+MRK 15:39	MRK 15:39	place:Golgotha	person:BP3173|person:BD0002		certain	en face de Jésus, après sa mort	Pâque	jour
+MRK 15:40	MRK 15:41	place:Golgotha	person:BP1940|person:BP1937|person:BP2459|“les autres femmes”		certain	à distance du lieu de la crucifixion		
+MRK 15:42	MRK 15:45	place:Jerusalem	person:BP1713|person:BP2360|person:BP3173		probable	auprès de Pilate, le soir de la préparation, veille du sabbat	Pâque	soir
+MRK 15:46	MRK 15:46		person:BP1713|person:BD0002		certain	de la croix au sépulcre taillé dans le roc		soir
+MRK 15:47	MRK 15:47		person:BP1940|person:BP1937		certain	au lieu où Jésus est déposé		soir
+MRK 16:1	MRK 16:1		person:BP1940|person:BP1937|person:BP2459		certain	après le sabbat, achat des aromates		soir
+MRK 16:2	MRK 16:4		person:BP1940|person:BP1937|person:BP2459		certain	en allant au sépulcre, de grand matin, au soleil levant	premier jour de la semaine	matin
+MRK 16:5	MRK 16:7		person:BP1940|person:BP1937|person:BP2459|person:BP3188		certain	dans le sépulcre, près du jeune homme assis à droite	premier jour de la semaine	matin
+MRK 16:8	MRK 16:8		person:BP1940|person:BP1937|person:BP2459		certain	à la sortie du sépulcre	premier jour de la semaine	matin
+MRK 16:9	MRK 16:9		person:BD0002|person:BP1940		certain	le matin du premier jour de la semaine	premier jour de la semaine	matin
+MRK 16:10	MRK 16:11		person:BP1940|“ceux qui avaient été avec Jésus”		certain	au moment où Marie annonce ce qu'elle a vu	premier jour de la semaine	matin
+MRK 16:12	MRK 16:12		person:BD0002|person:BP3175|person:BP3176		certain	en chemin vers la campagne		
+MRK 16:13	MRK 16:13		person:BP3175|person:BP3176|“les autres disciples”		certain	au retour des deux disciples		
+MRK 16:14	MRK 16:18		person:BD0002|group:G33		certain	à table avec les onze		
+MRK 16:19	MRK 16:19		person:BD0002|person:BD0001		certain	enlevé au ciel, à la droite de Dieu		
+LUK 1:8	LUK 1:9	place:Temple	person:BP2940		probable	dans le temple du Seigneur, au tour de service de Zacharie		
+LUK 1:10	LUK 1:10	place:Jerusalem	“la multitude du peuple”		probable	dehors, à l'heure du parfum		
+LUK 1:11	LUK 1:20	place:Temple	person:BP2940|person:BP1260		probable	dans le temple, à droite de l'autel des parfums		
+LUK 1:21	LUK 1:22	place:Jerusalem	person:BP2940|“le peuple qui attend Zacharie”		probable	dehors, à la sortie du temple		
+LUK 1:23	LUK 1:23	place:Judea	person:BP2940		probable	retour de Zacharie chez lui, après ses jours de service		
+LUK 1:24	LUK 1:25	place:Judea	person:BP1151		probable	chez Élisabeth, qui se cache pendant cinq mois		
+LUK 1:26	LUK 1:38	place:Nazareth	person:BP1260|person:BP1935		certain	chez Marie, au sixième mois		
+LUK 1:39	LUK 1:39	place:Judea	person:BP1935		certain	vers les montagnes, dans une ville de Juda		
+LUK 1:40	LUK 1:55	place:Judea	person:BP1935|person:BP1151|person:BP1673|“le Saint-Esprit”		certain	dans la maison de Zacharie		
+LUK 1:56	LUK 1:56	place:Nazareth	person:BP1935		probable	retour de Marie chez elle après environ trois mois auprès d'Élisabeth		
+LUK 1:57	LUK 1:58	place:Judea	person:BP1151|person:BP1673|“ses voisins et ses parents”		probable	à la naissance de Jean, puis lors de la joie de ses proches		
+LUK 1:59	LUK 1:64	place:Judea	person:BP1151|person:BP2940|person:BP1673|“ses voisins et ses parents”		probable	le huitième jour, lors de la circoncision et du choix du nom		
+LUK 1:65	LUK 1:66	place:Judea	“les habitants d'alentour”|“ceux qui apprennent la nouvelle”		certain	dans les montagnes de la Judée		
+LUK 1:67	LUK 1:79	place:Judea	person:BP2940|person:BP1673|“le Saint-Esprit”		probable	prophétie de Zacharie auprès de l'enfant		
+LUK 1:80	LUK 1:80		person:BP1673		certain	dans les déserts, avant de se présenter devant Israël		
+LUK 2:4	LUK 2:5		person:BP1712|person:BP1935		certain	de Nazareth en Galilée à Bethléhem en Judée, pour se faire inscrire		
+LUK 2:6	LUK 2:7	place:Bethlehem 1	person:BP1712|person:BP1935|person:BD0002		certain	à la naissance de Jésus, auprès de la crèche		
+LUK 2:8	LUK 2:8	place:Bethlehem 1	group:G62		probable	dans les champs de la contrée de Bethléhem, durant les veilles de la nuit		nuit
+LUK 2:9	LUK 2:12	place:Bethlehem 1	group:G62|person:BP3126		probable	dans les champs, la nuit		nuit
+LUK 2:13	LUK 2:14	place:Bethlehem 1	group:G62|person:BP3126|“la multitude de l'armée céleste”		probable	dans les champs, la nuit, avec la multitude de l'armée céleste		nuit
+LUK 2:15	LUK 2:15	place:Bethlehem 1	group:G62		probable	dans les champs, après le départ des anges pour le ciel		nuit
+LUK 2:16	LUK 2:19	place:Bethlehem 1	group:G62|person:BP1935|person:BP1712|person:BD0002|“ceux qui entendent les bergers”		certain	auprès de la crèche		nuit
+LUK 2:20	LUK 2:20		group:G62		certain	sur le chemin du retour		nuit
+LUK 2:21	LUK 2:21	place:Bethlehem 1	person:BD0002|“ceux qui donnent son nom à l'enfant”		probable	le huitième jour, lors de la circoncision et du choix du nom		
+LUK 2:22	LUK 2:24	place:Jerusalem	person:BP1712|person:BP1935|person:BD0002		certain	au terme des jours de purification, pour présenter l'enfant au Seigneur		
+LUK 2:25	LUK 2:26	place:Jerusalem	person:BP2737|“le Saint-Esprit”		certain	avant la venue de Siméon au temple		
+LUK 2:27	LUK 2:35	place:Temple	person:BP2737|person:BP1712|person:BP1935|person:BD0002		certain	dans le temple, lors de la présentation de l'enfant		
+LUK 2:36	LUK 2:38	place:Temple	person:BP0268|person:BP1712|person:BP1935|person:BD0002|“ceux qui attendent la délivrance de Jérusalem”		certain	dans le temple, à la même heure		
+LUK 2:39	LUK 2:40	place:Nazareth	person:BP1712|person:BP1935|person:BD0002		certain	retour à Nazareth, puis croissance de l'enfant		
+LUK 2:41	LUK 2:42	place:Jerusalem	person:BP1712|person:BP1935|person:BD0002		certain	à la fête de Pâque, quand Jésus a douze ans	Pâque	
+LUK 2:43	LUK 2:43	place:Jerusalem	person:BD0002		certain	à la fin de la fête, Jésus reste à Jérusalem		
+LUK 2:44	LUK 2:44		person:BP1712|person:BP1935|“leurs parents et leurs connaissances”		certain	après une journée de chemin, parmi les compagnons de voyage		
+LUK 2:45	LUK 2:45	place:Jerusalem	person:BP1712|person:BP1935		certain	retour à Jérusalem pour chercher Jésus		
+LUK 2:46	LUK 2:50	place:Temple	person:BP1712|person:BP1935|person:BD0002|“les docteurs du temple”		certain	dans le temple, au bout de trois jours		
+LUK 2:51	LUK 2:52	place:Nazareth	person:BD0002|person:BP1935|person:BP1712		certain	retour à Nazareth avec les parents de Jésus		
+LUK 3:2	LUK 3:2		person:BP1673		certain	dans le désert		
+LUK 3:3	LUK 3:3	place:Jordan	person:BP1673		certain	dans tout le pays des environs du Jourdain		
+LUK 3:7	LUK 3:11	place:Jordan	person:BP1673|“la foule”		probable	aux environs du Jourdain, auprès de ceux qui viennent se faire baptiser		
+LUK 3:12	LUK 3:13	place:Jordan	person:BP1673|“la foule”|group:G60		probable	aux environs du Jourdain, lorsque viennent aussi les publicains		
+LUK 3:14	LUK 3:14	place:Jordan	person:BP1673|“la foule”|group:G60|“les soldats”		probable	aux environs du Jourdain, lors de la question des soldats		
+LUK 3:15	LUK 3:18	place:Jordan	person:BP1673|“la foule”|group:G60|“les soldats”		probable	aux environs du Jourdain, devant tout le peuple		
+LUK 3:19	LUK 3:20		person:BP1673|person:BP1503		certain	réprimande d'Hérode, puis emprisonnement de Jean		
+LUK 3:21	LUK 3:22	place:Jordan	person:BD0002|“la foule”|“le Saint-Esprit”		probable	lors du baptême et de la prière de Jésus		
+LUK 4:1	LUK 4:4		person:BD0002|“le Saint-Esprit”|person:BP2471		certain	dans le désert, pendant quarante jours		
+LUK 4:5	LUK 4:8		person:BD0002|person:BP2471		certain	après que le diable a élevé Jésus, en lui montrant tous les royaumes		
+LUK 4:9	LUK 4:13	place:Temple	person:BD0002|person:BP2471		certain	sur le haut du temple		
+LUK 4:14	LUK 4:15	place:Galilee	person:BD0002|“ceux qui entendent Jésus enseigner”		certain	dans les synagogues		
+LUK 4:16	LUK 4:28	place:Nazareth	person:BD0002|“l'assemblée de la synagogue”|person:BP3127		certain	dans la synagogue, le jour du sabbat	sabbat	
+LUK 4:29	LUK 4:30	place:Nazareth	person:BD0002|“l'assemblée de la synagogue”		certain	hors de la ville, jusqu'au sommet de la montagne sur laquelle elle est bâtie	sabbat	
+LUK 4:31	LUK 4:36	place:Capernaum	person:BD0002|“l'assemblée de la synagogue”|person:BP3096|“l'esprit impur”		certain	dans la synagogue, le jour du sabbat	sabbat	
+LUK 4:38	LUK 4:39	place:Capernaum	person:BD0002|person:BP2108|“les gens de la maison”		probable	dans la maison de Simon, après la sortie de la synagogue	sabbat	
+LUK 4:40	LUK 4:41	place:Capernaum	person:BD0002|“ceux qui amènent les malades”|“les malades”|“les démons”		probable	après le coucher du soleil		soir
+LUK 4:42	LUK 4:43		person:BD0002|“la foule”		certain	dans un lieu désert, dès que le jour paraît		matin
+LUK 4:44	LUK 4:44	place:Galilee	person:BD0002		disputed	dans les synagogues		
+LUK 5:1	LUK 5:3	place:Sea of Galilee	person:BD0002|person:BP2740|“la foule”|“les pêcheurs”		certain	au bord du lac de Génésareth, Jésus enseigne de la barque de Simon		
+LUK 5:4	LUK 5:6	place:Sea of Galilee	person:BD0002|person:BP2740|“ceux qui pêchent avec Simon”		certain	dans la barque, en pleine eau		
+LUK 5:7	LUK 5:10	place:Sea of Galilee	person:BD0002|person:BP2740|person:BP0717|person:BP1674|“ceux qui pêchent avec Simon”		certain	en pleine eau, dans les deux barques		
+LUK 5:11	LUK 5:11	place:Sea of Galilee	person:BD0002|person:BP2740|person:BP0717|person:BP1674		certain	de retour à terre		
+LUK 5:12	LUK 5:14		person:BD0002|person:BP3097		certain	dans une des villes		
+LUK 5:16	LUK 5:16		person:BD0002		certain	dans les déserts, lorsque Jésus se retire pour prier		
+LUK 5:17	LUK 5:26		person:BD0002|group:G40|group:G43|group:G42|person:BP3098|“les porteurs du paralytique”|“la foule”		certain	dans le lieu où Jésus enseigne, sous le toit par lequel on descend le lit		
+LUK 5:27	LUK 5:28		person:BD0002|person:BP1968		certain	au lieu des péages		
+LUK 5:29	LUK 5:32		person:BD0002|person:BP1968|group:G32|group:G60|“les autres convives”|group:G40|group:G42		certain	à table, au festin dans la maison de Lévi		
+LUK 5:33	LUK 5:39		person:BD0002|group:G32|“des gens”		disputed	dans la suite du festin		
+LUK 6:1	LUK 6:5		person:BD0002|group:G32|group:G40		certain	dans des champs de blé, au sabbat appelé second-premier	sabbat	
+LUK 6:6	LUK 6:11		person:BD0002|person:BP3099|group:G42|group:G40		certain	dans la synagogue, un autre jour de sabbat	sabbat	
+LUK 6:12	LUK 6:12		person:BD0002		certain	sur la montagne, pendant la nuit de prière		nuit
+LUK 6:13	LUK 6:13		person:BD0002|group:G32|group:G33		certain	sur la montagne, au point du jour		matin
+LUK 6:17	LUK 6:49		person:BD0002|group:G33|group:G32|“la foule”|“les malades”|“ceux que tourmentaient des esprits impurs”		certain	sur un plateau après la descente de la montagne		matin
+LUK 7:1	LUK 7:1	place:Capernaum	person:BD0002		certain	à l'entrée de Capernaüm après le discours		
+LUK 7:2	LUK 7:3	place:Capernaum	person:BP3128|person:BP3129|“les anciens des Juifs envoyés par le centenier”		probable	auprès du serviteur malade, avant l'envoi des anciens		
+LUK 7:4	LUK 7:5	place:Capernaum	person:BD0002|“les anciens des Juifs envoyés par le centenier”		probable	à l'arrivée des anciens auprès de Jésus		
+LUK 7:6	LUK 7:9	place:Capernaum	person:BD0002|“les anciens des Juifs envoyés par le centenier”|“les amis du centenier”|“la foule”		probable	en chemin, non loin de la maison du centenier		
+LUK 7:10	LUK 7:10	place:Capernaum	person:BP3129|“les envoyés du centenier”		probable	de retour dans la maison du centenier		
+LUK 7:11	LUK 7:11	place:Nain	person:BD0002|group:G32|“la foule”		certain	en route pour Naïn, le jour suivant		
+LUK 7:12	LUK 7:16	place:Nain	person:BD0002|group:G32|“la foule”|person:BP3130|person:BP3131|“ceux qui portent le cercueil”|“les gens de la ville”		certain	près de la porte de la ville		
+LUK 7:18	LUK 7:19		person:BP1673|group:G36|“les deux disciples envoyés par Jean”		probable	auprès de Jean, probablement dans la prison		
+LUK 7:20	LUK 7:23		person:BD0002|“les deux disciples envoyés par Jean”|“les personnes guéries”		certain	à l'heure où les envoyés de Jean arrivent auprès de Jésus		
+LUK 7:24	LUK 7:28		person:BD0002|“la foule”		certain	auprès de la foule, au départ des envoyés de Jean		
+LUK 7:31	LUK 7:35		person:BD0002|“la foule”		certain	auprès de la foule après le départ des envoyés de Jean		
+LUK 7:36	LUK 7:36		person:BD0002|“Simon, le pharisien”|“ceux qui sont à table avec Jésus”		certain	à table dans la maison du pharisien		
+LUK 7:37	LUK 7:50		person:BD0002|“Simon, le pharisien”|“ceux qui sont à table avec Jésus”|person:BP3132		certain	à table dans la maison de Simon, la femme aux pieds de Jésus		
+LUK 8:1	LUK 8:3		person:BD0002|group:G33|person:BP1940|person:BP1626|person:BP2773|“les autres femmes qui l'assistent”		certain	de ville en ville et de village en village		
+LUK 8:4	LUK 8:18		person:BD0002|“la foule”|group:G32		certain	lors d'un rassemblement venu de diverses villes		
+LUK 8:19	LUK 8:21		person:BD0002|“la foule”|person:BP1935|group:G38|“des gens”		certain	dehors pour la famille, auprès de la foule pour Jésus		
+LUK 8:22	LUK 8:25	place:Sea of Galilee	person:BD0002|group:G32		probable	dans la barque, sur le lac		
+LUK 8:26	LUK 8:33	place:Country of the Gerasenes	person:BD0002|group:G32|person:BP3133|“l'esprit impur”|“les démons”		certain	au pays des Géraséniens, à terre, près des sépulcres et de la montagne		
+LUK 8:34	LUK 8:34		“ceux qui faisaient paître les pourceaux”|“ceux qui apprennent la nouvelle”		certain	au pays des Géraséniens, dans la ville et dans les campagnes		
+LUK 8:35	LUK 8:37		person:BD0002|person:BP3133|“les habitants du pays”|“ceux qui avaient vu ce qui s'était passé”		certain	au pays des Géraséniens, auprès de Jésus puis à son départ en barque		
+LUK 8:38	LUK 8:39		person:BD0002|person:BP3133		certain	au pays des Géraséniens, au renvoi de l'homme, puis dans la ville		
+LUK 8:40	LUK 8:41		person:BD0002|“la foule”|person:BP0711		certain	au retour de Jésus, à l'arrivée de Jaïrus		
+LUK 8:42	LUK 8:42		person:BD0002|person:BP0711|“la foule”		certain	en chemin vers la maison de Jaïrus, pressé par la foule		
+LUK 8:43	LUK 8:48		person:BD0002|person:BP0711|“la foule”|person:BP2740|“ceux qui étaient avec Pierre”|person:BP3136		certain	en chemin, au milieu de la foule		
+LUK 8:49	LUK 8:50		person:BD0002|person:BP0711|person:BP3139|“la foule”		certain	sur le chemin, au moment où arrive quelqu'un de la maison de Jaïrus		
+LUK 8:51	LUK 8:53		person:BD0002|person:BP0711|person:BP3138|person:BP2740|person:BP1674|person:BP0717|“ceux qui pleurent”		certain	à la maison de Jaïrus, au moment d'y entrer		
+LUK 8:54	LUK 8:56		person:BD0002|person:BP0711|person:BP3138|person:BP2740|person:BP1674|person:BP0717|person:BP3137		certain	dans la maison, auprès de l'enfant		
+LUK 9:1	LUK 9:5		person:BD0002|group:G33		certain	lors de l'assemblée et de l'envoi des Douze		
+LUK 9:7	LUK 9:9		person:BP1503		certain	quand Hérode entend parler de ces événements		
+LUK 9:10	LUK 9:10	place:Bethsaida	person:BD0002|group:G33		certain	à l'écart, du côté de Bethsaïda, au retour des apôtres		
+LUK 9:11	LUK 9:17	place:Bethsaida	person:BD0002|group:G33|“la foule”|“les personnes guéries”		probable	dans un lieu désert près de Bethsaïda, au déclin du jour		soir
+LUK 9:18	LUK 9:27		person:BD0002|group:G32|person:BP2740		certain	à l'écart, auprès des disciples		
+LUK 9:28	LUK 9:29		person:BD0002|person:BP2740|person:BP1674|person:BP0717		certain	sur la montagne, environ huit jours après, pendant la prière de Jésus		
+LUK 9:30	LUK 9:35		person:BD0002|person:BP2740|person:BP1674|person:BP0717|person:BP2105|person:BP1130		certain	sur la montagne, durant l'apparition et le passage de la nuée		
+LUK 9:36	LUK 9:36		person:BD0002|person:BP2740|person:BP1674|person:BP0717		certain	sur la montagne, après la voix		
+LUK 9:37	LUK 9:46		person:BD0002|group:G32|“la foule”|person:BP3140|person:BP3141|“l'esprit impur”		certain	après la descente de la montagne, le lendemain		
+LUK 9:47	LUK 9:50		person:BD0002|group:G32|person:BP1674|person:BP3142		certain	près du petit enfant que Jésus place à côté de lui		
+LUK 9:51	LUK 9:51		person:BD0002		certain	au moment où Jésus décide de se rendre à Jérusalem		
+LUK 9:52	LUK 9:53	place:Samaria	“les messagers de Jésus”|“les habitants du bourg”		probable	dans un bourg des Samaritains		
+LUK 9:54	LUK 9:56	place:Samaria	person:BD0002|person:BP0717|person:BP1674|group:G32		probable	après le refus d'accueil, puis départ vers un autre bourg		
+LUK 9:57	LUK 9:58		person:BD0002|group:G32|person:BP3144		certain	pendant qu'ils sont en chemin		
+LUK 9:59	LUK 9:60		person:BD0002|group:G32|person:BP3145		certain	en chemin		
+LUK 9:61	LUK 9:62		person:BD0002|group:G32|person:BP3146		certain	en chemin		
+LUK 10:1	LUK 10:16		person:BD0002|group:G35		certain	lors de l'envoi des disciples deux à deux		
+LUK 10:17	LUK 10:22		person:BD0002|group:G35		certain	au retour des disciples envoyés		
+LUK 10:23	LUK 10:24		person:BD0002|group:G32		certain	en particulier avec les disciples		
+LUK 10:25	LUK 10:37		person:BD0002|person:BP3147		certain	lors de l'entretien avec le docteur de la loi		
+LUK 10:38	LUK 10:38		person:BD0002|group:G32|person:BP1934		certain	dans un village, à l'accueil de Jésus par Marthe		
+LUK 10:39	LUK 10:42		person:BD0002|person:BP1934|person:BP1936		certain	dans la maison de Marthe, Marie aux pieds de Jésus		
+LUK 11:1	LUK 11:13		person:BD0002|group:G32|person:BP3149		certain	en un certain lieu, après la prière de Jésus		
+LUK 11:14	LUK 11:26		person:BD0002|person:BP3150|“la foule”|“ceux qui accusent Jésus”|“ceux qui demandent un signe”|“le démon muet”		certain	auprès de la foule, lors de la délivrance du muet		
+LUK 11:27	LUK 11:28		person:BD0002|person:BP3152|“la foule”		certain	auprès de la foule, d'où une femme élève la voix		
+LUK 11:29	LUK 11:36		person:BD0002|“la foule”		certain	quand le peuple s'amasse en foule		
+LUK 11:37	LUK 11:52		person:BD0002|person:BP3153|person:BP3154		certain	à table, chez le pharisien qui invite Jésus		
+LUK 11:53	LUK 11:54		person:BD0002|group:G42|group:G40		certain	à la sortie de chez le pharisien		
+LUK 12:1	LUK 12:12		person:BD0002|group:G32|“la foule”		certain	au milieu du rassemblement de milliers de personnes		
+LUK 12:13	LUK 12:59		person:BD0002|group:G32|“la foule”|person:BP3155|person:BP2740		certain	au milieu de la foule, lors du discours aux disciples et aux foules		
+LUK 13:1	LUK 13:9		person:BD0002|“ceux qui rapportent le sort des Galiléens”		certain	auprès de ceux qui rapportent le sort des Galiléens		
+LUK 13:10	LUK 13:21		person:BD0002|person:BP3156|person:BP3157|“la foule”|“les adversaires de Jésus dans la synagogue”|“l'esprit qui rend la femme infirme”		certain	dans une des synagogues, le jour du sabbat	sabbat	
+LUK 13:22	LUK 13:22		person:BD0002		certain	en traversant les villes et les villages, en route vers Jérusalem		
+LUK 13:23	LUK 13:30		person:BD0002|person:BP3158|“les auditeurs de Jésus”		certain	en chemin, lors de la question sur ceux qui seront sauvés		
+LUK 13:31	LUK 13:35		person:BD0002|group:G40		certain	en chemin, le même jour, à l'arrivée de quelques pharisiens		
+LUK 14:1	LUK 14:6		person:BD0002|person:BP3159|group:G40|group:G43|person:BP3160		certain	chez l'un des chefs des pharisiens, pour un repas, un jour de sabbat	sabbat	
+LUK 14:7	LUK 14:24		person:BD0002|person:BP3159|“les conviés”|person:BP3161		certain	au même repas, parmi les conviés	sabbat	
+LUK 14:25	LUK 14:35		person:BD0002|“la foule”		certain	en chemin, avec les grandes foules		
+LUK 15:1	LUK 16:31		person:BD0002|group:G60|“des gens de mauvaise vie”|group:G40|group:G42|group:G32		certain			
+LUK 17:1	LUK 17:10		person:BD0002|group:G32|group:G34		probable			
+LUK 17:11	LUK 17:19		person:BD0002|“dix lépreux”|person:BP3162		certain	à l'entrée d'un village, en passant entre la Samarie et la Galilée, en route vers Jérusalem		
+LUK 17:20	LUK 17:37		person:BD0002|group:G40|group:G32		certain			
+LUK 18:1	LUK 18:14		person:BD0002|group:G32|“certaines personnes qui se croyaient justes”		probable			
+LUK 18:15	LUK 18:17		person:BD0002|group:G32|“les petits enfants”|“ceux qui les amenaient”		certain			
+LUK 18:18	LUK 18:30		person:BD0002|person:BP3163|“ceux qui l'écoutaient”|person:BP2740|group:G32		certain			
+LUK 18:31	LUK 18:34		person:BD0002|group:G33		certain	les Douze pris à part, en montant vers Jérusalem		
+LUK 18:35	LUK 18:43	place:Jericho	person:BD0002|person:BP3164|“la foule”|“ceux qui marchaient devant”		certain	au bord du chemin, à l'approche de la ville		
+LUK 19:1	LUK 19:10	place:Jericho	person:BD0002|person:BP2930|“la foule”		certain	dans la ville, au sycomore, puis chez Zachée		
+LUK 19:11	LUK 19:27	place:Jericho	person:BD0002|“ceux qui écoutaient”		probable			
+LUK 19:28	LUK 19:31	place:Mount of Olives	person:BD0002|group:G32|“la foule”		probable	en approchant de Bethphagé et de Béthanie, vers la montagne des oliviers		
+LUK 19:32	LUK 19:34		“deux disciples”|“les maîtres de l'ânon”		certain	au village d'en face		
+LUK 19:35	LUK 19:44	place:Mount of Olives	person:BD0002|group:G32|“les gens”|group:G40		certain	sur le chemin, à la descente de la montagne des oliviers, en vue de Jérusalem		
+LUK 19:45	LUK 19:48	place:Temple	person:BD0002|“ceux qui vendaient”|group:G45|group:G42|group:G46|“tout le peuple”		certain	dans le temple		
+LUK 20:1	LUK 20:19	place:Temple	person:BD0002|“le peuple”|group:G45|group:G42|group:G46		certain	dans le temple, un de ces jours-là		
+LUK 20:20	LUK 20:26	place:Temple	person:BD0002|“des gens qui feignaient d'être justes”|“le peuple”		probable	dans le temple, devant le peuple		
+LUK 20:27	LUK 20:40	place:Temple	person:BD0002|group:G41|group:G42		probable	dans le temple		
+LUK 20:41	LUK 20:47	place:Temple	person:BD0002|group:G42|group:G32|“tout le peuple”		probable	dans le temple, devant tout le peuple		
+LUK 21:1	LUK 21:4	place:Jerusalem	person:BD0002|“les riches”|person:BP3167		probable	près du tronc des offrandes		
+LUK 21:5	LUK 21:36	place:Temple	person:BD0002|“quelques-uns qui parlaient du temple”		probable	devant les pierres et les offrandes du temple		
+LUK 21:37	LUK 21:38	place:Jerusalem	person:BD0002|“tout le peuple”		certain	dans le temple pendant le jour ; la nuit, sur la montagne des oliviers		
+LUK 22:1	LUK 22:6		person:BP1757|person:BP2471|group:G45|group:G42|“les chefs des gardes”		certain	à l'approche de la fête des pains sans levain		
+LUK 22:7	LUK 22:12		person:BD0002|person:BP2740|person:BP1674		certain	le jour des pains sans levain	fête des pains sans levain	
+LUK 22:13	LUK 22:13	place:Jerusalem	person:BP2740|person:BP1674		probable	dans la ville, à la maison indiquée	fête des pains sans levain	
+LUK 22:14	LUK 22:38	place:Jerusalem	person:BD0002|group:G34|person:BP2740|person:BP1757		probable	à table, pour la Pâque, dans la chambre haute	Pâque	soir
+LUK 22:39	LUK 22:46	place:Mount of Olives	person:BD0002|group:G32|“un ange”		certain	au lieu habituel ; Jésus prie à un jet de pierre des disciples	Pâque	nuit
+LUK 22:47	LUK 22:53	place:Mount of Olives	person:BD0002|group:G32|person:BP1757|“une foule”|group:G45|“les chefs des gardes du temple”|group:G46|“le serviteur du souverain sacrificateur”|person:BP3168		certain		Pâque	nuit
+LUK 22:54	LUK 22:62	place:Jerusalem	person:BD0002|person:BP2740|person:BP3120|person:BP3121|person:BP3123|“ceux qui étaient assis autour du feu”		probable	dans la cour de la maison du souverain sacrificateur, autour du feu, la nuit	Pâque	nuit
+LUK 22:63	LUK 22:65	place:Jerusalem	person:BD0002|“les hommes qui tenaient Jésus”		probable	chez le souverain sacrificateur, la nuit	Pâque	nuit
+LUK 22:66	LUK 22:71	place:Jerusalem	person:BD0002|group:G47|group:G46|group:G45|group:G42		probable	dans leur sanhédrin, quand le jour fut venu	Pâque	matin
+LUK 23:1	LUK 23:7	place:Jerusalem	person:BD0002|person:BP2360|group:G47|group:G45|“la foule”		certain	devant Pilate	Pâque	matin
+LUK 23:8	LUK 23:12	place:Jerusalem	person:BD0002|person:BP1503|group:G45|group:G42|“les gardes d'Hérode”		certain	devant Hérode	Pâque	matin
+LUK 23:13	LUK 23:25	place:Jerusalem	person:BP2360|person:BD0002|group:G45|“les magistrats”|“le peuple”		probable	devant Pilate	Pâque	matin
+LUK 23:26	LUK 23:32		person:BD0002|person:BP2744|“une grande multitude du peuple”|“des femmes qui se lamentaient”|“deux malfaiteurs”		certain	sur le chemin du supplice	Pâque	matin
+LUK 23:33	LUK 23:49	place:Golgotha	person:BD0002|person:BP3172|person:BP3171|“le peuple”|“les magistrats”|“les soldats”|person:BP3173|“ceux de la connaissance de Jésus”|“les femmes venues de Galilée”		certain	au lieu appelé Crâne ; de la sixième à la neuvième heure	Pâque	jour
+LUK 23:50	LUK 23:56		person:BP1713|person:BP2360|“les femmes venues de Galilée”		certain	auprès de Pilate, puis au sépulcre taillé dans le roc ; jour de la préparation, avant le sabbat	Pâque|sabbat	soir
+LUK 24:1	LUK 24:8		person:BP1940|person:BP1626|person:BP1937|“les autres femmes”|“deux hommes en habits resplendissants”		certain	au sépulcre, le premier jour de la semaine, de grand matin	premier jour de la semaine	matin
+LUK 24:9	LUK 24:11		person:BP1940|person:BP1626|person:BP1937|“les autres femmes”|group:G33|“tous les autres”		certain	au retour du sépulcre	premier jour de la semaine	matin
+LUK 24:12	LUK 24:12		person:BP2740		certain	au sépulcre	premier jour de la semaine	matin
+LUK 24:13	LUK 24:27		person:BP0949|person:BP3174|person:BD0002		certain	sur le chemin d'Emmaüs, à soixante stades de Jérusalem, le même jour	premier jour de la semaine	jour
+LUK 24:28	LUK 24:32	place:Emmaus	person:BP0949|person:BP3174|person:BD0002		certain	au village, à table, le soir	premier jour de la semaine	soir
+LUK 24:33	LUK 24:49	place:Jerusalem	person:BP0949|person:BP3174|group:G33|“ceux qui étaient avec eux”|person:BD0002		certain	là où les onze étaient assemblés, à l'heure même	premier jour de la semaine	soir
+LUK 24:50	LUK 24:51	place:Bethany 1	person:BD0002|group:G33|“ceux qui étaient avec eux”		probable	jusque vers Béthanie		
+LUK 24:52	LUK 24:53	place:Temple	group:G33|“ceux qui étaient avec eux”		certain	dans le temple, continuellement		
+JHN 1:19	JHN 1:28	place:Bethany 2	person:BP1673|group:G48|group:G49|group:G40		certain	au delà du Jourdain, où Jean baptisait		
+JHN 1:29	JHN 1:34	place:Bethany 2	person:BP1673|person:BD0002		probable	au delà du Jourdain, le lendemain		
+JHN 1:35	JHN 1:37	place:Bethany 2	person:BP1673|group:G36|person:BD0002		probable	au delà du Jourdain, le lendemain		
+JHN 1:38	JHN 1:39	place:Bethany 2	person:BD0002|group:G36		probable	là où Jésus demeurait, environ la dixième heure		jour
+JHN 1:40	JHN 1:41		person:BP0264|person:BP2740		certain			
+JHN 1:42	JHN 1:42	place:Bethany 2	person:BD0002|person:BP0264|person:BP2740		probable			
+JHN 1:43	JHN 1:44		person:BD0002|person:BP2339		certain	le lendemain		
+JHN 1:45	JHN 1:46		person:BP2339|person:BP2155		certain			
+JHN 1:47	JHN 1:51		person:BD0002|person:BP2155		certain			
+JHN 2:1	JHN 2:11	place:Cana	person:BD0002|person:BP1935|group:G32|“les serviteurs”|person:BP3113|person:BP3114		certain	en Galilée, à des noces, trois jours après		
+JHN 2:12	JHN 2:12	place:Capernaum	person:BD0002|person:BP1935|group:G38|group:G32		certain	peu de jours		
+JHN 2:13	JHN 2:22	place:Temple	person:BD0002|group:G32|“les vendeurs de bœufs, de brebis et de pigeons”|“les changeurs”|group:G51		certain	dans le temple, à l'approche de la Pâque		
+JHN 2:23	JHN 2:25	place:Jerusalem	person:BD0002|“plusieurs”		certain	à la fête de Pâque	Pâque	
+JHN 3:1	JHN 3:21	place:Jerusalem	person:BD0002|person:BP2199		probable	de nuit		nuit
+JHN 3:22	JHN 3:22	place:Judea	person:BD0002|group:G32		certain	dans la terre de Judée		
+JHN 3:23	JHN 3:24	place:Aenon	person:BP1673|“ceux qui venaient être baptisés”		certain	près de Salim, là où il y avait beaucoup d'eau		
+JHN 3:25	JHN 3:36	place:Aenon	person:BP1673|group:G36|“un Juif”		probable	près de Salim		
+JHN 4:1	JHN 4:3	place:Judea	person:BD0002|group:G32		probable	départ pour la Galilée		
+JHN 4:4	JHN 4:26	place:Sychar	person:BD0002|person:BP3093		certain	au puits de Jacob, près de la ville ; vers la sixième heure		jour
+JHN 4:27	JHN 4:27	place:Sychar	person:BD0002|person:BP3093|group:G32		certain	au puits de Jacob		jour
+JHN 4:28	JHN 4:30	place:Sychar	person:BP3093|“les gens de la ville”		certain	dans la ville		jour
+JHN 4:31	JHN 4:38	place:Sychar	person:BD0002|group:G32		certain	au puits de Jacob		jour
+JHN 4:39	JHN 4:42	place:Sychar	person:BD0002|group:G52|person:BP3093		certain	dans la ville et chez les Samaritains, deux jours		
+JHN 4:43	JHN 4:45	place:Galilee	person:BD0002|group:G56		certain	arrivée en Galilée		
+JHN 4:46	JHN 4:50	place:Cana	person:BD0002|person:BP3094		certain			jour
+JHN 4:51	JHN 4:53		person:BP3094|“ses serviteurs”|person:BP3095		certain	sur le chemin qui descend vers Capharnaüm, puis dans la maison de l'officier		
+JHN 5:1	JHN 5:9	place:Bethesda	person:BD0002|person:BP3115|“une foule de malades”		certain	à Jérusalem, près de la porte des brebis, sous les portiques de la piscine ; jour de sabbat, lors d'une fête des Juifs	une fête|sabbat	
+JHN 5:10	JHN 5:13	place:Bethesda	person:BP3115|group:G51|“la foule”		probable	un jour de sabbat	sabbat	
+JHN 5:14	JHN 5:14	place:Temple	person:BD0002|person:BP3115		certain	dans le temple		
+JHN 5:15	JHN 5:15	place:Jerusalem	person:BP3115|group:G51		probable			
+JHN 5:16	JHN 5:47	place:Jerusalem	person:BD0002|group:G51		probable			
+JHN 6:1	JHN 6:15	place:Sea of Galilee	person:BD0002|group:G32|person:BP2339|person:BP0264|“une grande foule”|“un jeune garçon”		certain	de l'autre côté de la mer de Galilée (de Tibériade), sur la montagne ; approche de la Pâque		
+JHN 6:16	JHN 6:21	place:Sea of Galilee	group:G32|person:BD0002		certain	en barque, le soir et la nuit		nuit
+JHN 6:22	JHN 6:24	place:Sea of Galilee	“la foule”		certain	de l'autre côté de la mer, le lendemain		
+JHN 6:25	JHN 6:59	place:Capernaum	person:BD0002|“la foule”|group:G51		certain	dans la synagogue		
+JHN 6:60	JHN 6:65	place:Capernaum	person:BD0002|group:G32		probable	dans la synagogue		
+JHN 6:66	JHN 6:71	place:Capernaum	person:BD0002|group:G32|group:G33|person:BP2740|person:BP1757		probable			
+JHN 7:1	JHN 7:9	place:Galilee	person:BD0002|group:G38		certain	avant la fête des Tabernacles		
+JHN 7:10	JHN 7:13	place:Jerusalem	group:G38|person:BD0002|group:G51|“la foule”		probable	à la fête des Tabernacles	fête des Tentes	
+JHN 7:14	JHN 7:31	place:Temple	person:BD0002|group:G51|“la foule”|“quelques habitants de Jérusalem”		certain	dans le temple, vers le milieu de la fête des Tabernacles	fête des Tentes	
+JHN 7:32	JHN 7:32	place:Jerusalem	group:G45|group:G40|“des huissiers”		probable		fête des Tentes	
+JHN 7:33	JHN 7:36	place:Temple	person:BD0002|group:G51		probable	dans le temple	fête des Tentes	
+JHN 7:37	JHN 7:44	place:Jerusalem	person:BD0002|“la foule”		probable	le dernier jour, le grand jour de la fête des Tabernacles	fête des Tentes	
+JHN 7:45	JHN 7:52	place:Jerusalem	“les huissiers”|group:G45|group:G40|person:BP2199		probable		fête des Tentes	
+JHN 7:53	JHN 7:53	place:Jerusalem	“chacun”		probable			
+JHN 8:1	JHN 8:1	place:Mount of Olives	person:BD0002		certain			
+JHN 8:2	JHN 8:9	place:Temple	person:BD0002|“tout le peuple”|group:G42|group:G40|person:BP3116		certain	dans le temple, dès le matin		matin
+JHN 8:10	JHN 8:11	place:Temple	person:BD0002|person:BP3116		certain	dans le temple		matin
+JHN 8:12	JHN 8:20	place:Temple	person:BD0002|group:G40		certain	dans le temple, au lieu où était le trésor		
+JHN 8:21	JHN 8:59	place:Temple	person:BD0002|group:G51		certain	dans le temple		
+JHN 9:1	JHN 9:7	place:Jerusalem	person:BD0002|group:G32|person:BP3117		probable	un jour de sabbat ; envoi au réservoir de Siloé	sabbat	
+JHN 9:8	JHN 9:12	place:Jerusalem	person:BP3117|“ses voisins”|“ceux qui l'avaient connu”		probable	un jour de sabbat	sabbat	
+JHN 9:13	JHN 9:17	place:Jerusalem	person:BP3117|group:G40|“ses voisins”		probable	un jour de sabbat	sabbat	
+JHN 9:18	JHN 9:23	place:Jerusalem	group:G51|“ses parents”		probable			
+JHN 9:24	JHN 9:34	place:Jerusalem	group:G40|person:BP3117		probable			
+JHN 9:35	JHN 9:41	place:Jerusalem	person:BD0002|person:BP3117|group:G40		probable			
+JHN 10:1	JHN 10:21	place:Jerusalem	person:BD0002|group:G40|group:G51		probable			
+JHN 10:22	JHN 10:39	place:Solomon's Portico	person:BD0002|group:G51		certain	dans le temple, sous le portique de Salomon ; fête de la Dédicace, en hiver	fête de la Dédicace	
+JHN 10:40	JHN 10:42	place:Jordan	person:BD0002|“beaucoup de gens”		certain	au delà du Jourdain, dans le lieu où Jean avait d'abord baptisé		
+JHN 11:3	JHN 11:16	place:Jordan	person:BD0002|group:G32|person:BP2820|“des messagers des sœurs”		probable	au delà du Jourdain, deux jours encore avant le départ		
+JHN 11:17	JHN 11:19	place:Bethany 1	person:BD0002|group:G32|person:BP1934|person:BP1936|group:G51		certain	près de Jérusalem, à quinze stades environ ; quatre jours après la mort de Lazare		
+JHN 11:20	JHN 11:27	place:Bethany 1	person:BD0002|person:BP1934		certain	hors du village, là où Marthe rencontre Jésus		
+JHN 11:28	JHN 11:29	place:Bethany 1	person:BP1934|person:BP1936|group:G51		certain	à la maison		
+JHN 11:30	JHN 11:37	place:Bethany 1	person:BD0002|person:BP1936|person:BP1934|group:G51		certain	hors du village, là où Marthe avait rencontré Jésus		
+JHN 11:38	JHN 11:45	place:Bethany 1	person:BD0002|person:BP1934|person:BP1936|person:BP1809|group:G51|“la foule”		certain	au sépulcre (une grotte fermée d'une pierre)		
+JHN 11:46	JHN 11:53	place:Jerusalem	“quelques Juifs”|group:G40|group:G45|group:G47|person:BP0532		probable	au sanhédrin		
+JHN 11:54	JHN 11:54	place:Ephraim (town)	person:BD0002|group:G32		certain	dans la contrée voisine du désert, dans une ville appelée Éphraïm		
+JHN 11:55	JHN 11:57	place:Temple	“beaucoup de gens du pays”|group:G45|group:G40		certain	dans le temple, avant la Pâque		
+JHN 12:1	JHN 12:8	place:Bethany 1	person:BD0002|person:BP1934|person:BP1809|person:BP1936|group:G32|person:BP1757		certain	à un souper, six jours avant la Pâque		soir
+JHN 12:9	JHN 12:9	place:Bethany 1	person:BD0002|person:BP1809|group:G51		certain			
+JHN 12:10	JHN 12:11	place:Jerusalem	group:G45		probable			
+JHN 12:12	JHN 12:19	place:Jerusalem	person:BD0002|group:G32|“la foule”|group:G40		certain	le lendemain, à l'entrée de la ville (fête de Pâque)		
+JHN 12:20	JHN 12:36	place:Jerusalem	person:BD0002|group:G54|person:BP2339|person:BP0264|“la foule”		probable	pendant la fête de Pâque	Pâque	
+JHN 13:1	JHN 13:30	place:Jerusalem	person:BD0002|group:G32|person:BP2740|person:BP1757|person:BP3118		probable	pendant le souper, avant la fête de Pâque ; la nuit (13:30)		nuit
+JHN 13:31	JHN 14:31	place:Jerusalem	person:BD0002|group:G32|person:BP2740|person:BP2820|person:BP2339|person:BP1812		probable	après le départ de Judas, la nuit		nuit
+JHN 15:1	JHN 16:33	place:Jerusalem	person:BD0002|group:G32		probable	la nuit, avant la Pâque		nuit
+JHN 17:1	JHN 17:26	place:Jerusalem	person:BD0002|group:G32		probable	la nuit, avant la Pâque		nuit
+JHN 18:1	JHN 18:12	place:Kidron	person:BD0002|group:G32|person:BP2740|person:BP1757|“la cohorte”|“le tribun”|“des huissiers”|person:BP1913		certain	de l'autre côté du torrent du Cédron, dans un jardin		nuit
+JHN 18:13	JHN 18:14	place:Jerusalem	person:BD0002|person:BP0269|“la cohorte”|“le tribun”|“des huissiers”		probable	chez Anne, beau-père de Caïphe		nuit
+JHN 18:15	JHN 18:18	place:Jerusalem	person:BP2740|person:BP3119|person:BP3120|“les serviteurs”|“les huissiers”		probable	à la porte puis dans la cour du souverain sacrificateur, près d'un brasier (il faisait froid)		nuit
+JHN 18:19	JHN 18:24	place:Jerusalem	person:BD0002|person:BP0269|person:BP3125|“les huissiers”		probable	chez Anne		nuit
+JHN 18:25	JHN 18:27	place:Jerusalem	person:BP2740|“des gens”|person:BP3124|“les serviteurs”|“les huissiers”		probable	dans la cour du souverain sacrificateur, près du brasier		matin
+JHN 18:28	JHN 18:32	place:Jerusalem	person:BP2360|person:BD0002|group:G51		probable	devant le prétoire, le matin		matin
+JHN 18:33	JHN 18:37	place:Jerusalem	person:BP2360|person:BD0002		probable	dans le prétoire		matin
+JHN 18:38	JHN 18:40	place:Jerusalem	person:BP2360|person:BD0002|group:G51		probable	dans le prétoire puis dehors devant les Juifs		matin
+JHN 19:1	JHN 19:3	place:Jerusalem	person:BP2360|person:BD0002|“les soldats”		probable	dans le prétoire		matin
+JHN 19:4	JHN 19:8	place:Jerusalem	person:BP2360|person:BD0002|group:G51|group:G45|“les huissiers”		probable	devant le prétoire		matin
+JHN 19:9	JHN 19:11	place:Jerusalem	person:BP2360|person:BD0002		probable	dans le prétoire		matin
+JHN 19:12	JHN 19:16	place:Gabbatha	person:BP2360|person:BD0002|group:G51|group:G45		certain	dehors, sur le tribunal, au lieu appelé le Pavé (Gabbatha) ; préparation de la Pâque, environ la sixième heure		jour
+JHN 19:17	JHN 19:37	place:Golgotha	person:BD0002|“deux autres crucifiés”|person:BP2360|group:G45|group:G51|“les soldats”|person:BP1935|“la sœur de sa mère”|person:BP1937|person:BP1940|person:BP3118		certain	au lieu du crâne, près de la ville (19:20) ; préparation de la Pâque		jour
+JHN 19:38	JHN 19:42	place:Golgotha	person:BP1713|person:BP2199|person:BP2360		certain	dans un jardin, au lieu où Jésus avait été crucifié, dans un sépulcre neuf ; préparation des Juifs		soir
+JHN 20:1	JHN 20:1	place:Golgotha	person:BP1940		probable	au sépulcre, le premier jour de la semaine, dès le matin, encore obscur	premier jour de la semaine	matin
+JHN 20:2	JHN 20:2	place:Jerusalem	person:BP1940|person:BP2740|person:BP3118		probable	le premier jour de la semaine, le matin	premier jour de la semaine	matin
+JHN 20:3	JHN 20:10	place:Golgotha	person:BP2740|person:BP3118		probable	au sépulcre, le matin	premier jour de la semaine	matin
+JHN 20:11	JHN 20:17	place:Golgotha	person:BP1940|“deux anges vêtus de blanc”|person:BD0002		probable	dehors, près du sépulcre, le matin	premier jour de la semaine	matin
+JHN 20:18	JHN 20:18	place:Jerusalem	person:BP1940|group:G32		probable	chez les disciples	premier jour de la semaine	matin
+JHN 20:19	JHN 20:23	place:Jerusalem	group:G32|person:BD0002		probable	le soir du premier jour de la semaine, portes fermées	premier jour de la semaine	soir
+JHN 20:24	JHN 20:25	place:Jerusalem	group:G32|person:BP2820		probable			
+JHN 20:26	JHN 20:29	place:Jerusalem	group:G32|person:BP2820|person:BD0002		probable	dans la maison, portes fermées, huit jours après	premier jour de la semaine	
+JHN 21:1	JHN 21:3	place:Sea of Tiberias	person:BP2740|person:BP2820|person:BP2155|person:BP0717|person:BP1674|person:BP3118|group:G32		certain	sur les bords de la mer de Tibériade, puis en barque la nuit		nuit
+JHN 21:4	JHN 21:23	place:Sea of Tiberias	person:BD0002|person:BP2740|person:BP2820|person:BP2155|person:BP0717|person:BP1674|person:BP3118|group:G32		certain	sur le rivage et près de la barque, le matin		matin
+ACT 1:4	ACT 1:9	place:Mount of Olives	person:BD0002|group:G34		probable	près de Jérusalem		
+ACT 1:10	ACT 1:11	place:Mount of Olives	group:G34|“deux hommes vêtus de blanc”		certain	près de Jérusalem		
+ACT 1:12	ACT 1:14	place:Jerusalem	group:G34|person:BP2740|person:BP1674|person:BP0717|person:BP0264|person:BP2339|person:BP2820|person:BP0405|person:BP1968|person:BP0718|person:BP2741|person:BP1812|“les femmes”|person:BP1935|group:G38		certain	dans la chambre haute		
+ACT 1:15	ACT 1:26	place:Jerusalem	person:BP2740|group:G34|group:G31|person:BP1717|person:BP1969		probable	en ces jours-là, au milieu des frères (environ cent vingt)		
+ACT 2:1	ACT 2:4	place:Jerusalem	group:G31|group:G34		probable	le jour de la Pentecôte, dans la maison où ils étaient assis	Pentecôte	
+ACT 2:5	ACT 2:13	place:Jerusalem	group:G31|group:G34|group:G51|group:G64|“la multitude”		certain	le jour de la Pentecôte	Pentecôte	
+ACT 2:14	ACT 2:41	place:Jerusalem	person:BP2740|group:G33|group:G34|group:G51|“la foule”		certain	le jour de la Pentecôte, à la troisième heure du jour	Pentecôte	jour
+ACT 2:42	ACT 2:47	place:Jerusalem	group:G31|group:G34|“tout le peuple”		probable	chaque jour, au temple et dans les maisons		
+ACT 3:1	ACT 3:10	place:Beautiful Gate	person:BP2740|person:BP1674|person:BP3100|“le peuple”		probable	à la porte du temple appelée la Belle, à la neuvième heure (l'heure de la prière)		jour
+ACT 3:11	ACT 3:26	place:Solomon's Portico	person:BP2740|person:BP1674|person:BP3100|“le peuple”		probable	au portique de Salomon		jour
+ACT 4:1	ACT 4:3	place:Temple	person:BP2740|person:BP1674|“le peuple”|group:G48|“le commandant du temple”|group:G41		probable	au temple, le soir		soir
+ACT 4:5	ACT 4:14	place:Jerusalem	group:G47|group:G46|group:G42|person:BP0269|person:BP0532|person:BP1675|person:BP0187|group:G45|person:BP2740|person:BP1674|person:BP3100		certain	le lendemain, devant le sanhédrin		
+ACT 4:15	ACT 4:17	place:Jerusalem	group:G47|group:G46|group:G42|person:BP0269|person:BP0532|person:BP1675|person:BP0187|group:G45		certain	dans le sanhédrin, hors la présence de Pierre et de Jean		
+ACT 4:18	ACT 4:22	place:Jerusalem	group:G47|group:G46|group:G42|person:BP0269|person:BP0532|person:BP1675|person:BP0187|group:G45|person:BP2740|person:BP1674		certain	devant le sanhédrin		
+ACT 4:23	ACT 4:31	place:Jerusalem	person:BP2740|person:BP1674|group:G31		probable	chez les leurs (les croyants)		
+ACT 5:1	ACT 5:6	place:Jerusalem	person:BP0258|group:G34|person:BP2740|“les jeunes gens”|“les auditeurs”		probable	auprès des apôtres		
+ACT 5:7	ACT 5:10	place:Jerusalem	person:BP2467|person:BP2740|“les jeunes gens”		probable	auprès des apôtres, environ trois heures plus tard		
+ACT 5:12	ACT 5:14	place:Solomon's Portico	group:G34|“le peuple”		certain	au portique de Salomon (à Jérusalem)		
+ACT 5:15	ACT 5:16	place:Jerusalem	person:BP2740|“des malades”|“des gens tourmentés par des esprits impurs”|“la multitude”		certain	dans les rues ; malades amenés des villes voisines		
+ACT 5:17	ACT 5:18	place:Jerusalem	“le souverain sacrificateur”|group:G41|group:G34		probable	arrestation et prison publique		
+ACT 5:19	ACT 5:20	place:Jerusalem	“un ange du Seigneur”|group:G34		probable	à la prison publique, pendant la nuit		nuit
+ACT 5:21	ACT 5:25	place:Jerusalem	group:G34|“le souverain sacrificateur”|group:G47|group:G45|“les anciens des fils d'Israël”|“les huissiers”|“le commandant du temple”|“quelqu'un”		probable	dès le matin, au temple puis au sanhédrin		matin
+ACT 5:26	ACT 5:26	place:Temple	“le commandant du temple”|“les huissiers”|group:G34|“le peuple”		probable	au temple		matin
+ACT 5:27	ACT 5:33	place:Jerusalem	group:G47|“le souverain sacrificateur”|person:BP2740|group:G34		probable	devant le sanhédrin		matin
+ACT 5:34	ACT 5:39	place:Jerusalem	group:G47|person:BP1276		probable	dans le sanhédrin, hors la présence des apôtres		matin
+ACT 5:40	ACT 5:41	place:Jerusalem	group:G47|group:G34		probable	devant le sanhédrin		matin
+ACT 5:42	ACT 5:42	place:Temple	group:G34		certain	chaque jour, dans le temple et dans les maisons		
+ACT 6:1	ACT 6:6	place:Jerusalem	group:G33|group:G34|group:G31|group:G37|person:BP2771|person:BP2342|person:BP2366|person:BP2198|person:BP2831|person:BP2267|person:BP2200		probable	assemblée des disciples		
+ACT 6:8	ACT 6:11	place:Jerusalem	person:BP2771|“le peuple”|“des membres de la synagogue dite des Affranchis, des Cyrénéens, des Alexandrins, et des Juifs de Cilicie et d'Asie”|“des hommes subornés”		probable	discussion avec des membres de la synagogue dite des Affranchis		
+ACT 6:12	ACT 6:15	place:Jerusalem	person:BP2771|group:G47|group:G42|“les anciens”|“le peuple”|“de faux témoins”		probable	devant le sanhédrin		
+ACT 7:1	ACT 7:56	place:Jerusalem	“le souverain sacrificateur”|group:G47|person:BP2771		probable	devant le sanhédrin		
+ACT 7:57	ACT 7:60	place:Jerusalem	person:BP2771|group:G47|“les témoins”|person:BP2474		probable	hors de la ville, lapidation d'Étienne		
+ACT 8:1	ACT 8:3	place:Jerusalem	person:BP2474|person:BP2771|group:G01|group:G34|“des hommes pieux”		certain	persécution contre l'Église ; ensevelissement d'Étienne		
+ACT 8:5	ACT 8:13	place:Samaria	person:BP2342|person:BP2747|group:G52|“les foules”		certain	dans la ville de Samarie		
+ACT 8:14	ACT 8:17	place:Samaria	person:BP2740|person:BP1674|group:G52		certain	chez les Samaritains		
+ACT 8:18	ACT 8:24	place:Samaria	person:BP2747|person:BP2740|person:BP1674		certain	chez les Samaritains		
+ACT 8:26	ACT 8:26		“un ange du Seigneur”|person:BP2342		certain	lieu non précisé		
+ACT 8:27	ACT 8:39		person:BP2342|person:BP3101		certain	sur le chemin désert de Jérusalem à Gaza, puis près d'un point d'eau		
+ACT 8:40	ACT 8:40	place:Azotus	person:BP2342		certain	puis évangélisation des villes jusqu'à Césarée		
+ACT 9:1	ACT 9:2	place:Jerusalem	person:BP2474|“le souverain sacrificateur”		probable	chez le souverain sacrificateur		
+ACT 9:3	ACT 9:7	place:Damascus	person:BP2474|person:BD0002|“les hommes qui l'accompagnaient”		certain	en chemin, près de Damas		
+ACT 9:8	ACT 9:9	place:Damascus	person:BP2474|“les hommes qui l'accompagnaient”		certain	trois jours sans voir		
+ACT 9:10	ACT 9:16	place:Damascus	person:BP0259|person:BD0002		certain	dans une vision		
+ACT 9:17	ACT 9:19	place:Damascus	person:BP0259|person:BP2474		certain	dans la maison de Judas (rue droite)		
+ACT 9:20	ACT 9:22	place:Damascus	person:BP2474|group:G51|“tous ceux qui l'entendaient”		certain	dans les synagogues		
+ACT 9:23	ACT 9:25	place:Damascus	person:BP2474|group:G51|group:G31		certain	au bout d'un certain temps, pendant une nuit, par la muraille		nuit
+ACT 9:26	ACT 9:27	place:Jerusalem	person:BP2474|group:G31|person:BP1719|group:G34		certain	auprès des disciples et des apôtres		
+ACT 9:28	ACT 9:30	place:Jerusalem	person:BP2474|group:G34|group:G31|“les Hellénistes”		certain	ministère avec les apôtres, disputes avec les Hellénistes, puis envoi vers Tarse par Césarée		
+ACT 9:32	ACT 9:35	place:Lod	person:BP2740|group:G31|person:BP0106		certain	à Lydde		
+ACT 9:36	ACT 9:37	place:Joppa	group:G31|person:BP2779		certain	dans une chambre haute		
+ACT 9:38	ACT 9:38		group:G31|“deux hommes”|person:BP2740		certain	envoi de Joppé vers Pierre à Lydde		
+ACT 9:39	ACT 9:39	place:Joppa	person:BP2740|“deux hommes”|“les veuves”|person:BP2779		probable	dans la chambre haute		
+ACT 9:40	ACT 9:40	place:Joppa	person:BP2740|person:BP2779		probable	dans la chambre haute, Pierre seul avec le corps de Tabitha		
+ACT 9:41	ACT 9:41	place:Joppa	person:BP2740|person:BP2779|group:G31|“les veuves”		probable	dans la chambre haute		
+ACT 9:42	ACT 9:43	place:Joppa	person:BP2740|person:BP2748		certain	chez Simon le corroyeur (9:43)		
+ACT 10:1	ACT 10:6	place:Caesarea	person:BP0955|“un ange de Dieu”		certain	vers la neuvième heure du jour, en vision		jour
+ACT 10:7	ACT 10:8	place:Caesarea	person:BP0955|“deux serviteurs de Corneille”|“un soldat pieux”		probable	chez Corneille		jour
+ACT 10:9	ACT 10:16	place:Joppa	person:BP2740		probable	le lendemain, sur le toit, vers la sixième heure		jour
+ACT 10:17	ACT 10:20	place:Joppa	person:BP2740|“les hommes envoyés par Corneille”		probable	dans la maison de Simon le corroyeur		jour
+ACT 10:21	ACT 10:23	place:Joppa	person:BP2740|“les hommes envoyés par Corneille”|“quelques frères de Joppé”		certain	dans la maison de Simon le corroyeur, puis départ le lendemain		jour
+ACT 10:24	ACT 10:26	place:Caesarea	person:BP2740|person:BP0955		certain	à l'entrée de la maison de Corneille		
+ACT 10:27	ACT 10:48	place:Caesarea	person:BP2740|person:BP0955|“quelques frères de Joppé”|“les parents et amis intimes de Corneille”|group:G53		certain	dans la maison de Corneille		jour
+ACT 11:2	ACT 11:18	place:Jerusalem	person:BP2740|“les fidèles circoncis”|“les six frères venus avec Pierre”		certain	devant les fidèles circoncis		
+ACT 11:22	ACT 11:24	place:Antioch 1	person:BP1719|group:G31|group:G02		certain	arrivée et exhortation de Barnabas		
+ACT 11:25	ACT 11:25	place:Tarsus	person:BP1719|person:BP2474		certain	Barnabas vient chercher Saul		
+ACT 11:26	ACT 11:26	place:Antioch 1	person:BP1719|person:BP2474|group:G02|group:G31		certain	pendant toute une année, dans les assemblées de l'Église		
+ACT 11:27	ACT 11:30	place:Antioch 1	“des prophètes venus de Jérusalem”|person:BP0107|group:G31|person:BP1719|person:BP2474		certain	prophétie d'Agabus et collecte pour les frères de Judée		
+ACT 12:1	ACT 12:5	place:Jerusalem	person:BP1504|person:BP0717|person:BP2740|group:G01|group:G51|“des soldats”		probable	pendant les jours des pains sans levain ; persécution, prison	fête des pains sans levain	
+ACT 12:6	ACT 12:11	place:Jerusalem	person:BP2740|“deux soldats”|“des sentinelles”|“un ange du Seigneur”		probable	dans la prison, la nuit avant la comparution, puis dans une rue		nuit
+ACT 12:12	ACT 12:17	place:Jerusalem	person:BP2740|person:BP2434|“les personnes réunies chez Marie”		probable	la nuit, à la maison de Marie, mère de Jean surnommé Marc		nuit
+ACT 12:18	ACT 12:19	place:Jerusalem	person:BP1504|“les soldats”|“les gardes”		probable	au matin, enquête d'Hérode sur les gardes		matin
+ACT 12:20	ACT 12:23	place:Caesarea	person:BP1504|person:BP0518|“les Tyriens et les Sidoniens”|“le peuple”		probable	à un jour fixé, audience royale		
+ACT 13:1	ACT 13:3	place:Antioch 1	group:G02|person:BP1719|person:BP2739|person:BP1830|person:BP1923|person:BP2474		certain	dans l'Église d'Antioche, pendant leur ministère et le jeûne		
+ACT 13:4	ACT 13:4	place:Seleucia	person:BP1719|person:BP2474		certain	embarquement pour l'île de Chypre		
+ACT 13:5	ACT 13:5	place:Salamis	person:BP1719|person:BP2474|person:BP1676|group:G51		certain	dans les synagogues des Juifs		
+ACT 13:6	ACT 13:12	place:Paphos	person:BP1719|person:BP2474|person:BP0403|person:BP2497		certain	devant le proconsul Sergius Paulus		
+ACT 13:13	ACT 13:13	place:Perga	person:BP2474|person:BP1719|person:BP1676		certain	en Pamphylie ; départ de Jean Marc vers Jérusalem		
+ACT 13:14	ACT 13:43	place:Antioch 2	person:BP2474|person:BP1719|group:G51|group:G64|“les chefs de la synagogue”|“ceux qui craignent Dieu”		certain	dans la synagogue, le jour du sabbat	sabbat	
+ACT 13:44	ACT 13:49	place:Antioch 2	person:BP2474|person:BP1719|“presque toute la ville”|group:G51|group:G53		probable	le sabbat suivant	sabbat	
+ACT 13:50	ACT 13:52	place:Antioch 2	group:G51|“des femmes dévotes de distinction”|“les principaux de la ville”|person:BP2474|person:BP1719|group:G31		probable	persécution et expulsion de Paul et Barnabas ; départ vers Icone		
+ACT 14:1	ACT 14:5	place:Iconium	person:BP2474|person:BP1719|group:G51|group:G54|group:G53|group:G31|“les chefs”		certain	dans la synagogue des Juifs, puis dans la ville		
+ACT 14:6	ACT 14:7	place:Lycaonia	person:BP2474|person:BP1719		certain	à Lystre, à Derbe et dans la contrée d'alentour		
+ACT 14:8	ACT 14:12	place:Lystra	person:BP2474|person:BP1719|person:BP3102|“la foule”		certain	guérison d'un boiteux devant la foule		
+ACT 14:13	ACT 14:18	place:Lystra	person:BP3105|“la foule”|person:BP1719|person:BP2474		certain	vers les portes de la ville		
+ACT 14:19	ACT 14:20	place:Lystra	person:BP2474|person:BP1719|“des Juifs venus d'Antioche et d'Icone”|“la foule”|group:G31		probable	lapidation hors de la ville, puis retour dans la ville		
+ACT 14:26	ACT 14:28	place:Antioch 1	person:BP2474|person:BP1719|group:G02|group:G31		certain	retour et assemblée de l'Église		
+ACT 15:1	ACT 15:3	place:Antioch 1	person:BP2474|person:BP1719|group:G31|group:G02|“quelques hommes venus de la Judée”		probable	débat avec des hommes venus de la Judée		
+ACT 15:4	ACT 15:29	place:Jerusalem	person:BP2474|person:BP1719|group:G01|group:G34|“les anciens”|“quelques croyants du parti des pharisiens”|person:BP2740|person:BP0719|person:BP1756|person:BP2735		certain	assemblée des apôtres, des anciens et de l'Église		
+ACT 15:30	ACT 15:33	place:Antioch 1	person:BP2474|person:BP1719|person:BP1756|person:BP2735|group:G02|group:G31		certain	lecture de la lettre à la multitude assemblée		
+ACT 15:36	ACT 15:41	place:Antioch 1	person:BP2474|person:BP1719|person:BP2735|group:G31		probable	entretien et séparation de Paul et Barnabas		
+ACT 16:1	ACT 16:3	place:Lystra	person:BP2474|person:BP2735|person:BP2832|group:G31|group:G51		probable	rencontre et circoncision de Timothée		
+ACT 16:9	ACT 16:9	place:Troas	person:BP2474|“un Macédonien”		probable	pendant la nuit, en vision		nuit
+ACT 16:12	ACT 16:12	place:Philippi	person:BP2474|person:BP2735|person:BP2832|“le narrateur”		certain	séjour de quelques jours dans la ville		
+ACT 16:13	ACT 16:15	place:Philippi	person:BP2474|person:BP2735|person:BP2832|“le narrateur”|“les femmes réunies”|person:BP1834		probable	le jour du sabbat, hors de la porte, vers une rivière (lieu de prière)	sabbat	
+ACT 16:16	ACT 16:18	place:Philippi	person:BP2474|person:BP2735|person:BP2832|“le narrateur”|person:BP3103		probable	en allant au lieu de prière, pendant plusieurs jours		
+ACT 16:19	ACT 16:24	place:Philippi	“les maîtres de la servante”|person:BP2474|person:BP2735|“les magistrats”|“les préteurs”|“la foule”|person:BP3104		probable	sur la place publique devant les magistrats et préteurs, puis en prison		
+ACT 16:25	ACT 16:34	place:Philippi	person:BP2474|person:BP2735|“les prisonniers”|person:BP3104|“la famille du geôlier”		probable	dans la prison, vers le milieu de la nuit, puis au logement du geôlier		nuit
+ACT 16:35	ACT 16:39	place:Philippi	“les préteurs”|“les licteurs”|person:BP3104|person:BP2474|person:BP2735		probable	quand il fit jour, à la prison		matin
+ACT 16:40	ACT 16:40	place:Philippi	person:BP2474|person:BP2735|person:BP1834|group:G31		probable	chez Lydie		matin
+ACT 17:1	ACT 17:4	place:Thessalonica	person:BP2474|person:BP2735|group:G51|group:G54|“des femmes de qualité”		certain	dans la synagogue des Juifs, pendant trois sabbats	sabbat	
+ACT 17:5	ACT 17:9	place:Thessalonica	group:G51|“des hommes de la populace”|person:BP0742|“quelques frères”|“les magistrats de la ville”|“la foule”		probable	à la maison de Jason, puis devant les magistrats de la ville		
+ACT 17:10	ACT 17:14	place:Berea	person:BP2474|person:BP2735|person:BP2832|group:G51|group:G31|“des femmes grecques de distinction”|“des Juifs venus de Thessalonique”|“la foule”		certain	dans la synagogue des Juifs (17:10), puis agitation dans la ville		nuit
+ACT 17:15	ACT 17:18	place:Athens	person:BP2474|group:G51|“les hommes craignant Dieu”|group:G63		certain	dans la synagogue et sur la place publique		
+ACT 17:19	ACT 17:34	place:Areopagus	person:BP2474|group:G63|group:G57|person:BP1012|person:BP0971		certain	à Athènes, au milieu de l'Aréopage		
+ACT 18:1	ACT 18:5	place:Corinth	person:BP2474|person:BP0279|person:BP2365|group:G51|group:G54|person:BP2735|person:BP2832		certain	chez Aquilas et Priscille, puis dans la synagogue chaque sabbat	sabbat	
+ACT 18:6	ACT 18:7	place:Corinth	person:BP2474|group:G51|person:BP1763		probable	à la synagogue, puis chez Justus		
+ACT 18:8	ACT 18:8	place:Corinth	person:BP0960|“la famille de Crispus”|group:G04|person:BP2474		probable	conversion de Crispus et de plusieurs Corinthiens		
+ACT 18:9	ACT 18:10	place:Corinth	person:BP2474|person:BD0002		probable	en vision, pendant la nuit		nuit
+ACT 18:11	ACT 18:11	place:Corinth	person:BP2474|group:G04		probable	séjour d'un an et six mois		
+ACT 18:12	ACT 18:17	place:Corinth	person:BP1274|group:G51|person:BP2474|person:BP2767|“tous”		probable	devant le tribunal de Gallion, proconsul d'Achaïe		
+ACT 18:18	ACT 18:18	place:Cenchreae	person:BP2474|person:BP2365|person:BP0279|group:G31		certain	Paul se fait raser la tête (vœu) avant d'embarquer pour la Syrie		
+ACT 18:19	ACT 18:21	place:Ephesus	person:BP2474|group:G51		certain	dans la synagogue		
+ACT 18:24	ACT 18:26	place:Ephesus	person:BP0276|person:BP2365|person:BP0279		certain	dans la synagogue, puis avec Priscille et Aquilas		
+ACT 18:27	ACT 18:28	place:Achaia	person:BP0276|group:G31|group:G51		certain	départ d'Éphèse avec recommandation des frères, puis ministère public auprès des disciples et des Juifs		
+ACT 19:1	ACT 19:7	place:Ephesus	person:BP2474|“environ douze disciples”		certain	rencontre avec environ douze disciples		
+ACT 19:8	ACT 19:12	place:Ephesus	person:BP2474|group:G31|group:G51|group:G54|“la multitude”		probable	dans la synagogue (trois mois), puis chaque jour dans l'école de Tyrannus (deux ans) ; miracles		
+ACT 19:13	ACT 19:16	place:Ephesus	“les sept fils de Scéva”|person:BP3107		probable	dans une maison		
+ACT 19:17	ACT 19:20	place:Ephesus	group:G51|group:G54|“des croyants”|“d'anciens magiciens”		certain	confessions publiques et livres de magie brûlés devant tout le monde		
+ACT 19:21	ACT 19:21	place:Ephesus	person:BP2474		probable	projet de voyage formé par Paul		
+ACT 19:24	ACT 19:28	place:Ephesus	person:BP1006|“les ouvriers de Démétrius”		probable	réunion de Démétrius avec ses ouvriers		
+ACT 19:29	ACT 19:34	place:Ephesus	group:G58|“la foule”|person:BP1268|person:BP0306|person:BP0188|group:G51		probable	au théâtre		
+ACT 19:35	ACT 19:40	place:Ephesus	person:BP3108|“la foule”|group:G58|person:BP1268|person:BP0306		certain	au théâtre		
+ACT 20:6	ACT 20:6	place:Troas	person:BP2474|“le narrateur”|person:BP2765|person:BP0306|person:BP2477|person:BP1269|person:BP2832|person:BP2854|person:BP2849		certain	arrivée depuis Philippes (cinq jours de traversée) et séjour de sept jours		
+ACT 20:7	ACT 20:12	place:Troas	person:BP2474|group:G31|“le narrateur”|person:BP1229		probable	le premier jour de la semaine, dans la chambre haute, jusqu'à minuit et au jour	premier jour de la semaine	nuit
+ACT 20:17	ACT 20:38	place:Miletus	person:BP2474|“le narrateur”|group:G39|group:G06		certain	discours d'adieu aux anciens d'Éphèse, prière et départ vers le navire		
+ACT 21:3	ACT 21:6	place:Tyre	person:BP2474|“le narrateur”|“les compagnons de Paul”|group:G31|“les femmes et les enfants des disciples”		certain	séjour de sept jours avec les disciples, puis prière à genoux sur le rivage hors de la ville		
+ACT 21:7	ACT 21:7	place:Ptolemais	person:BP2474|“le narrateur”|“les compagnons de Paul”|group:G31		certain	un jour avec les frères		
+ACT 21:8	ACT 21:14	place:Caesarea	person:BP2474|“le narrateur”|“les compagnons de Paul”|person:BP2342|“les quatre filles de Philippe”|person:BP0107|“les croyants de l'endroit”		certain	dans la maison de Philippe l'évangéliste, plusieurs jours		
+ACT 21:15	ACT 21:17	place:Jerusalem	person:BP2474|“le narrateur”|“les compagnons de Paul”|“quelques disciples de Césarée”|person:BP2099|group:G31		certain	arrivée, logement chez Mnason et accueil des frères		
+ACT 21:18	ACT 21:25	place:Jerusalem	person:BP2474|“le narrateur”|person:BP0719|group:G39		probable	le lendemain, chez Jacques		
+ACT 21:26	ACT 21:30	place:Temple	person:BP2474|“les quatre hommes ayant fait un vœu”|“les Juifs d'Asie”|“la foule”		probable	dans le temple, vers la fin des sept jours		
+ACT 21:31	ACT 21:36	place:Jerusalem	person:BP2474|“la foule”|person:BP0947|“les soldats et les centeniers”		certain	hors du temple, puis sur les degrés menant à la forteresse		
+ACT 21:37	ACT 21:40	place:Jerusalem	person:BP2474|person:BP0947|“la foule”		probable	au moment d'entrer dans la forteresse, puis sur les degrés		
+ACT 22:1	ACT 22:23	place:Jerusalem	person:BP2474|group:G50|“la foule”|person:BP0947		probable	debout sur les degrés de la forteresse, discours en langue hébraïque au peuple		
+ACT 22:24	ACT 22:29	place:Jerusalem	person:BP0947|person:BP2474|person:BP3109|“les soldats”		probable	dans la forteresse		
+ACT 22:30	ACT 22:30	place:Jerusalem	person:BP0947|person:BP2474|group:G45|group:G47		probable	le lendemain, devant les principaux sacrificateurs et tout le sanhédrin		
+ACT 23:1	ACT 23:10	place:Jerusalem	person:BP2474|group:G47|person:BP0260|“ceux qui étaient près de lui”|group:G40|group:G41|group:G42|person:BP0947|“les soldats”		certain	devant le sanhédrin		
+ACT 23:11	ACT 23:11	place:Jerusalem	person:BP2474|person:BD0002		certain	la nuit suivante, à la forteresse		nuit
+ACT 23:12	ACT 23:15	place:Jerusalem	“plus de quarante Juifs conjurés”|group:G45|group:G46		probable	quand le jour fut venu		matin
+ACT 23:16	ACT 23:22	place:Jerusalem	person:BP3111|person:BP2474|person:BP3110|person:BP0947		certain	dans la forteresse		
+ACT 23:23	ACT 23:30	place:Jerusalem	person:BP0947|“deux des centeniers”		probable	à la forteresse ; ordres pour la troisième heure de la nuit		nuit
+ACT 23:31	ACT 23:32	place:Antipatris	person:BP2474|“les soldats”|“les cavaliers”		certain	pendant la nuit, puis le lendemain		nuit
+ACT 23:33	ACT 23:35	place:Caesarea	person:BP2474|person:BP1256|“les cavaliers”		certain	devant le gouverneur ; puis le prétoire d'Hérode		
+ACT 24:1	ACT 24:23	place:Caesarea	person:BP1256|person:BP2474|person:BP0260|“des anciens”|person:BP2813|group:G51		probable	devant le gouverneur, cinq jours après		
+ACT 24:24	ACT 24:26	place:Caesarea	person:BP1256|person:BP1023|person:BP2474		probable	quelques jours après		
+ACT 25:1	ACT 25:5	place:Jerusalem	person:BP2362|group:G45|“les principaux d'entre les Juifs”		certain	trois jours après l'arrivée de Festus dans la province		
+ACT 25:6	ACT 25:12	place:Caesarea	person:BP2362|person:BP2474|“les Juifs venus de Jérusalem”|“le conseil”		certain	sur le tribunal, le lendemain du retour		
+ACT 25:13	ACT 25:22	place:Caesarea	person:BP2362|person:BP0111|person:BP0482		certain	quelques jours après		
+ACT 25:23	ACT 26:29	place:Caesarea	person:BP0111|person:BP0482|person:BP2362|person:BP2474|“les tribuns”|“les principaux de la ville”		certain	dans le lieu de l'audience, le lendemain		
+ACT 26:30	ACT 26:32	place:Caesarea	person:BP0111|person:BP2362|person:BP0482|“ceux qui étaient assis avec eux”		certain	en se retirant de l'audience		
+ACT 27:1	ACT 27:2	place:Caesarea	person:BP2474|“quelques autres prisonniers”|person:BP1760|person:BP0306|“les compagnons de Paul, le nous du récit”	person:BP1833	probable	à l'embarquement sur un navire d'Adramytte		
+ACT 27:3	ACT 27:3	place:Sidon	person:BP2474|person:BP1760|“les compagnons de Paul, le nous du récit”|“les amis de Paul”	person:BP1833	certain	le jour suivant ; chez les amis de Paul		
+ACT 27:4	ACT 27:5		person:BP2474|person:BP1760|“les compagnons de Paul, le nous du récit”	person:BP1833	certain	en mer, le long de Chypre, puis par la mer de Cilicie et de Pamphylie, jusqu'à Myra en Lycie		
+ACT 27:6	ACT 27:6	place:Myra	person:BP1760|person:BP2474|“les compagnons de Paul, le nous du récit”	person:BP1833	certain	changement de navire : un navire d'Alexandrie allant en Italie		
+ACT 27:7	ACT 27:8		person:BP2474|person:BP1760|“les compagnons de Paul, le nous du récit”	person:BP1833	certain	en mer, à la hauteur de Cnide, puis sous la Crète du côté de Salmone, jusqu'au lieu nommé Beaux Ports		
+ACT 27:9	ACT 27:12	place:Fair Havens	person:BP2474|person:BP1760|“le pilote”|“le patron du navire”|“les autres”		certain	au lieu nommé Beaux Ports, près de la ville de Lasée ; après l'époque du jeûne	jour du jeûne	
+ACT 27:13	ACT 27:20		person:BP2474|person:BP1760|“les compagnons de Paul, le nous du récit”|“l'équipage”	person:BP1833	certain	en mer, le long de la Crète, puis sous la petite île de Clauda, dans la tempête (Euraquilon)		
+ACT 27:21	ACT 27:26		person:BP2474|“tous ceux du navire”		certain	sur le navire, dans la tempête, après un long jeûne		
+ACT 27:27	ACT 27:38	place:Adriatic Sea	person:BP2474|person:BP1760|“les soldats”|“les matelots”|“tous ceux du navire”		certain	sur l'Adriatique, la quatorzième nuit, jusqu'avant le jour		nuit
+ACT 27:39	ACT 27:44	place:Malta	person:BP2474|person:BP1760|“les soldats”|“les prisonniers”|“tous ceux du navire”		probable	au jour, un golfe avec une plage ; le navire échoue sur une langue de terre		matin
+ACT 28:1	ACT 28:6	place:Malta	person:BP2474|“les compagnons de Paul, le nous du récit”|“les barbares”	person:BP1833	certain	auprès d'un grand feu, sous la pluie et le froid		
+ACT 28:7	ACT 28:10	place:Malta	person:BP2369|person:BP3112|person:BP2474|“les compagnons de Paul, le nous du récit”|“les autres malades de l'île”	person:BP1833	certain	sur les terres de Publius, dans les environs ; trois jours		
+ACT 28:11	ACT 28:11	place:Malta	person:BP2474|“les compagnons de Paul, le nous du récit”	person:BP1833	certain	après trois mois, embarquement sur un navire d'Alexandrie à l'enseigne des Dioscures		
+ACT 28:12	ACT 28:12	place:Syracuse	person:BP2474|“les compagnons de Paul, le nous du récit”	person:BP1833	certain	trois jours		
+ACT 28:13	ACT 28:13		person:BP2474|“les compagnons de Paul, le nous du récit”	person:BP1833	certain	en suivant la côte jusqu'à Reggio, puis en deux jours jusqu'à Pouzzoles		
+ACT 28:14	ACT 28:14	place:Puteoli	person:BP2474|“les compagnons de Paul, le nous du récit”|“des frères”	person:BP1833	certain	sept jours avec les frères		
+ACT 28:15	ACT 28:15	place:Forum of Appius	person:BP2474|“les compagnons de Paul, le nous du récit”|group:G03	person:BP1833	certain	au Forum d'Appius et aux Trois Tavernes		
+ACT 28:16	ACT 28:16	place:Rome	person:BP2474|“un soldat qui le gardait”|“les compagnons de Paul, le nous du récit”	person:BP1833	certain	à l'arrivée ; Paul demeure en son particulier		
+ACT 28:17	ACT 28:22	place:Rome	person:BP2474|“les principaux des Juifs”		certain	au bout de trois jours		
+ACT 28:23	ACT 28:29	place:Rome	person:BP2474|“plusieurs Juifs”		certain	dans le logis de Paul, depuis le matin jusqu'au soir, au jour fixé		jour
+ACT 28:30	ACT 28:31	place:Rome	person:BP2474|“tous ceux qui venaient le voir”		certain	dans une maison qu'il avait louée, deux ans entiers		

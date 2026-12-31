@@ -1,0 +1,483 @@
+ref	n	word	after	lemma	pos	expression_start	expression	greek_id	greek	greek_lemma	strong	link	entities
+PHM 1:1	1	Paul	,_	Paul	proper_noun			n57001001001	Παῦλος	Παῦλος	G3972	translation	person:BP2474
+PHM 1:1	2	prisonnier	_	prisonnier	adjective			n57001001002	δέσμιος	δέσμιος	G1198	translation	person:BP2474
+PHM 1:1	3	de	_	de	preposition								
+PHM 1:1	4	Jésus	-	Jésus	proper_noun			n57001001004	Ἰησοῦ	Ἰησοῦς	G2424	translation	person:BD0002
+PHM 1:1	5	Christ	,_	christ	noun			n57001001003	Χριστοῦ	Χριστός	G5547	translation	person:BD0002
+PHM 1:1	6	et	_	et	coordinating_conjunction			n57001001005	καὶ	καί	G2532	translation	
+PHM 1:1	7	le	_	le	definite_article			n57001001007	ὁ	ὁ	G3588	translation	
+PHM 1:1	8	frère	_	frère	noun			n57001001008	ἀδελφὸς	ἀδελφός	G80	translation	person:BP2832
+PHM 1:1	9	Timothée	,_	Timothée	proper_noun			n57001001006	Τιμόθεος	Τιμόθεος	G5095	translation	person:BP2832
+PHM 1:1	10	à	_	à	preposition								
+PHM 1:1	11	Philémon	,_	Philémon	proper_noun			n57001001009	Φιλήμονι	Φιλήμων	G5371	translation	person:BP2337
+PHM 1:1	12	notre	_	notre	possessive_determiner			n57001001014	ἡμῶν	ἐγώ	G1473	translation	
+PHM 1:1	13	bien-aimé	_	bien-aimé	noun			n57001001011	ἀγαπητῷ	ἀγαπητός	G27	translation	person:BP2337
+PHM 1:1	14	et	_	et	coordinating_conjunction			n57001001012	καὶ	καί	G2532	translation	
+PHM 1:1	15	notre	_	notre	possessive_determiner			n57001001014	ἡμῶν	ἐγώ	G1473	translation	
+PHM 1:1	16	compagnon	_	compagnon	noun	16	compagnon d’œuvre	n57001001013	συνεργῷ	συνεργός	G4904	translation	person:BP2337
+PHM 1:1	17	d	’	de	preposition	16	compagnon d’œuvre	n57001001013	συνεργῷ	συνεργός	G4904	translation	
+PHM 1:1	18	œuvre	,	œuvre	noun	16	compagnon d’œuvre	n57001001013	συνεργῷ	συνεργός	G4904	translation	
+PHM 1:2	1	à	_	à	preposition								
+PHM 1:2	2	la	_	le	definite_article			n57001002003	τῇ	ὁ	G3588	translation	
+PHM 1:2	3	sœur	_	sœur	noun			n57001002004	ἀδελφῇ	ἀδελφή	G79	translation	person:BP0278
+PHM 1:2	4	Apphia	,_	Apphia	proper_noun			n57001002002	Ἀπφίᾳ	Ἀπφία	G682	translation	person:BP0278
+PHM 1:2	5	à	_	à	preposition								
+PHM 1:2	6	Archippe	,_	Archippe	proper_noun			n57001002006	Ἀρχίππῳ	Ἄρχιππος	G751	translation	person:BP0292
+PHM 1:2	7	notre	_	notre	possessive_determiner			n57001002009	ἡμῶν	ἐγώ	G1473	translation	
+PHM 1:2	8	compagnon	_	compagnon	noun	8	compagnon de combat	n57001002008	συστρατιώτῃ	συστρατιώτης	G4961	translation	person:BP0292
+PHM 1:2	9	de	_	de	preposition	8	compagnon de combat	n57001002008	συστρατιώτῃ	συστρατιώτης	G4961	translation	
+PHM 1:2	10	combat	,_	combat	noun	8	compagnon de combat	n57001002008	συστρατιώτῃ	συστρατιώτης	G4961	translation	
+PHM 1:2	11	et	_	et	coordinating_conjunction			n57001002010	καὶ	καί	G2532	translation	
+PHM 1:2	12	à	_	à	preposition								
+PHM 1:2	13	l	’	le	definite_article			n57001002011	τῇ	ὁ	G3588	translation	
+PHM 1:2	14	Église	_	église	noun			n57001002015	ἐκκλησίᾳ	ἐκκλησία	G1577	translation	group:G30?
+PHM 1:2	15	qui	_	qui	relative_pronoun			n57001002011	τῇ	ὁ	G3588	translation	
+PHM 1:2	16	est	_	être	verb								
+PHM 1:2	17	dans	_	dans	preposition			n57001002012	κατ’	κατά	G2596	translation	
+PHM 1:2	18	ta	_	ton	possessive_determiner			n57001002014	σου	σύ	G4771	translation	person:BP2337
+PHM 1:2	19	maison	_:	maison	noun			n57001002013	οἶκόν	οἶκος	G3624	translation	object:O:2.1.13
+PHM 1:3	1	que	_	que	subordinating_conjunction								
+PHM 1:3	2	la	_	le	definite_article								
+PHM 1:3	3	grâce	_	grâce	noun			n57001003001	χάρις	χάρις	G5485	translation	
+PHM 1:3	4	et	_	et	coordinating_conjunction			n57001003003	καὶ	καί	G2532	translation	
+PHM 1:3	5	la	_	le	definite_article								
+PHM 1:3	6	paix	_	paix	noun			n57001003004	εἰρήνη	εἰρήνη	G1515	translation	
+PHM 1:3	7	vous	_	vous	personal_pronoun			n57001003002	ὑμῖν	σύ	G4771	translation	group:G20?
+PHM 1:3	8	soient	_	être	auxiliary								
+PHM 1:3	9	données	_	donner	verb								
+PHM 1:3	10	de	_	de	preposition	10	de la part de	n57001003005	ἀπὸ	ἀπό	G575	translation	
+PHM 1:3	11	la	_	le	definite_article	10	de la part de	n57001003005	ἀπὸ	ἀπό	G575	translation	
+PHM 1:3	12	part	_	part	noun	10	de la part de	n57001003005	ἀπὸ	ἀπό	G575	translation	
+PHM 1:3	13	de	_	de	preposition	10	de la part de	n57001003005	ἀπὸ	ἀπό	G575	translation	
+PHM 1:3	14	Dieu	_	Dieu	proper_noun			n57001003006	θεοῦ	θεός	G2316	translation	person:BD0001
+PHM 1:3	15	notre	_	notre	possessive_determiner			n57001003008	ἡμῶν	ἐγώ	G1473	translation	
+PHM 1:3	16	Père	_	père	noun			n57001003007	πατρὸς	πατήρ	G3962	translation	person:BD0001
+PHM 1:3	17	et	_	et	coordinating_conjunction			n57001003009	καὶ	καί	G2532	translation	
+PHM 1:3	18	du	_	du	contracted_article								
+PHM 1:3	19	Seigneur	_	seigneur	noun			n57001003010	κυρίου	κύριος	G2962	translation	person:BD0002
+PHM 1:3	20	Jésus	-	Jésus	proper_noun			n57001003011	Ἰησοῦ	Ἰησοῦς	G2424	translation	person:BD0002
+PHM 1:3	21	Christ	_!	christ	noun			n57001003012	Χριστοῦ	Χριστός	G5547	translation	person:BD0002
+PHM 1:4	1	Je	_	je	personal_pronoun			n57001004001	Εὐχαριστῶ	εὐχαριστέω	G2168	translation	person:BP2474
+PHM 1:4	2	rends	_	rendre	verb			n57001004001	Εὐχαριστῶ	εὐχαριστέω	G2168	translation	
+PHM 1:4	3	continuellement	_	continuellement	adverb			n57001004005	πάντοτε	πάντοτε	G3842	translation	
+PHM 1:4	4	grâces	_	grâce	noun			n57001004001	Εὐχαριστῶ	εὐχαριστέω	G2168	translation	
+PHM 1:4	5	à	_	à	preposition								
+PHM 1:4	6	mon	_	mon	possessive_determiner			n57001004004	μου	ἐγώ	G1473	translation	person:BP2474
+PHM 1:4	7	Dieu	,_	Dieu	proper_noun			n57001004003	θεῷ	θεός	G2316	translation	person:BD0001
+PHM 1:4	8	faisant	_	faire	verb			n57001004008	ποιούμενος	ποιέω	G4160	translation	
+PHM 1:4	9	mention	_	mention	noun			n57001004006	μνείαν	μνεία	G3417	translation	
+PHM 1:4	10	de	_	de	preposition								
+PHM 1:4	11	toi	_	toi	personal_pronoun			n57001004007	σου	σύ	G4771	translation	person:BP2337
+PHM 1:4	12	dans	_	dans	preposition			n57001004009	ἐπὶ	ἐπί	G1909	translation	
+PHM 1:4	13	mes	_	mon	possessive_determiner			n57001004012	μου	ἐγώ	G1473	translation	person:BP2474
+PHM 1:4	14	prières	,	prière	noun			n57001004011	προσευχῶν	προσευχή	G4335	translation	
+PHM 1:5	1	parce	_	parce	subordinating_conjunction								
+PHM 1:5	2	que	_	que	subordinating_conjunction								
+PHM 1:5	3	je	_	je	personal_pronoun			n57001005001	ἀκούων	ἀκούω	G191	translation	person:BP2474
+PHM 1:5	4	suis	_	être	auxiliary			n57001005001	ἀκούων	ἀκούω	G191	auxiliary	
+PHM 1:5	5	informé	_	informer	verb			n57001005001	ἀκούων	ἀκούω	G191	translation	
+PHM 1:5	6	de	_	de	preposition								
+PHM 1:5	7	la	_	le	definite_article			n57001005006	τὴν	ὁ	G3588	translation	
+PHM 1:5	8	foi	_	foi	noun			n57001005007	πίστιν	πίστις	G4102	translation	
+PHM 1:5	9	que	_	que	relative_pronoun			n57001005008	ἣν	ὅς	G3739	translation	
+PHM 1:5	10	tu	_	tu	personal_pronoun			n57001005009	ἔχεις	ἔχω	G2192	subject	person:BP2337
+PHM 1:5	11	as	_	avoir	verb			n57001005009	ἔχεις	ἔχω	G2192	translation	
+PHM 1:5	12	au	_	au	contracted_article			n57001005010	πρὸς	πρός	G4314	translation	
+PHM 1:5	13	Seigneur	_	seigneur	noun			n57001005012	κύριον	κύριος	G2962	translation	person:BD0002
+PHM 1:5	14	Jésus	_	Jésus	proper_noun			n57001005013	Ἰησοῦν	Ἰησοῦς	G2424	translation	person:BD0002
+PHM 1:5	15	et	_	et	coordinating_conjunction			n57001005005	καὶ	καί	G2532	translation	
+PHM 1:5	16	de	_	de	preposition								
+PHM 1:5	17	ta	_	ton	possessive_determiner			n57001005002	σου	σύ	G4771	translation	person:BP2337
+PHM 1:5	18	charité	_	charité	noun			n57001005004	ἀγάπην	ἀγάπη	G26	translation	
+PHM 1:5	19	pour	_	pour	preposition			n57001005015	εἰς	εἰς	G1519	translation	
+PHM 1:5	20	tous	_	tout	indefinite_determiner			n57001005016	πάντας	πᾶς	G3956	translation	
+PHM 1:5	21	les	_	le	definite_article			n57001005017	τοὺς	ὁ	G3588	translation	
+PHM 1:5	22	saints	.	saint	noun			n57001005018	ἁγίους	ἅγιος	G40	translation	
+PHM 1:6	1	Je	_	je	personal_pronoun								person:BP2474
+PHM 1:6	2	lui	_	lui	personal_pronoun								person:BD0001
+PHM 1:6	3	demande	_	demander	verb								
+PHM 1:6	4	que	_	que	subordinating_conjunction			n57001006001	ὅπως	ὅπως	G3704	translation	
+PHM 1:6	5	ta	_	ton	possessive_determiner			n57001006006	σου	σύ	G4771	translation	person:BP2337
+PHM 1:6	6	participation	_	participation	noun			n57001006003	κοινωνία	κοινωνία	G2842	translation	
+PHM 1:6	7	à	_	à	preposition								
+PHM 1:6	8	la	_	le	definite_article			n57001006004	τῆς	ὁ	G3588	translation	
+PHM 1:6	9	foi	_	foi	noun			n57001006005	πίστεώς	πίστις	G4102	translation	
+PHM 1:6	10	soit	_	être	verb			n57001006008	γένηται	γίνομαι	G1096	translation	
+PHM 1:6	11	efficace	_	efficace	adjective			n57001006007	ἐνεργὴς	ἐνεργής	G1756	translation	
+PHM 1:6	12	pour	_	pour	preposition			n57001006016	εἰς	εἰς	G1519	translation	
+PHM 1:6	13	la	_	le	definite_article								
+PHM 1:6	14	cause	_	cause	noun								
+PHM 1:6	15	de	_	de	preposition								
+PHM 1:6	16	Christ	,_	christ	noun			n57001006017	Χριστόν	Χριστός	G5547	translation	person:BD0002
+PHM 1:6	17	en	_	en	preposition			n57001006009	ἐν	ἐν	G1722	translation	
+PHM 1:6	18	faisant	_	faire	verb	18	faire reconnaître	n57001006010	ἐπιγνώσει	ἐπίγνωσις	G1922	translation	
+PHM 1:6	19	reconnaître	_	reconnaître	verb	18	faire reconnaître	n57001006010	ἐπιγνώσει	ἐπίγνωσις	G1922	translation	
+PHM 1:6	20	en	_	en	preposition			n57001006014	ἐν	ἐν	G1722	translation	
+PHM 1:6	21	nous	_	nous	personal_pronoun			n57001006015	ἡμῖν	ἐγώ	G1473	translation	
+PHM 1:6	22	toute	_	tout	indefinite_determiner	22	toute espèce de	n57001006011	παντὸς	πᾶς	G3956	translation	
+PHM 1:6	23	espèce	_	espèce	noun	22	toute espèce de	n57001006011	παντὸς	πᾶς	G3956	translation	
+PHM 1:6	24	de	_	de	preposition	22	toute espèce de	n57001006011	παντὸς	πᾶς	G3956	translation	
+PHM 1:6	25	bien	.	bien	adverb			n57001006012	ἀγαθοῦ	ἀγαθός	G18	translation	
+PHM 1:7	1	J	’	je	personal_pronoun			n57001007004	ἔσχον	ἔχω	G2192	subject	person:BP2474
+PHM 1:7	2	ai	,_	avoir	verb			n57001007004	ἔσχον	ἔχω	G2192	translation	
+PHM 1:7	3	en	_	en	preposition			n57001007002	γὰρ	γάρ	G1063	translation	
+PHM 1:7	4	effet	,_	effet	noun			n57001007002	γὰρ	γάρ	G1063	translation	
+PHM 1:7	5	éprouvé	_	éprouver	verb			n57001007004	ἔσχον	ἔχω	G2192	translation	
+PHM 1:7	6	beaucoup	_	beaucoup	adverb			n57001007003	πολλὴν	πολύς	G4183	translation	
+PHM 1:7	7	de	_	de	preposition								
+PHM 1:7	8	joie	_	joie	noun			n57001007001	χαρὰν	χαρά	G5479	translation	
+PHM 1:7	9	et	_	et	coordinating_conjunction			n57001007005	καὶ	καί	G2532	translation	
+PHM 1:7	10	de	_	de	preposition								
+PHM 1:7	11	consolation	_	consolation	noun			n57001007006	παράκλησιν	παράκλησις	G3874	translation	
+PHM 1:7	12	au	_	au	contracted_article	12	au sujet de	n57001007007	ἐπὶ	ἐπί	G1909	translation	
+PHM 1:7	13	sujet	_	sujet	noun	12	au sujet de	n57001007007	ἐπὶ	ἐπί	G1909	translation	
+PHM 1:7	14	de	_	de	preposition	12	au sujet de	n57001007007	ἐπὶ	ἐπί	G1909	translation	
+PHM 1:7	15	ta	_	ton	possessive_determiner			n57001007010	σου	σύ	G4771	translation	person:BP2337
+PHM 1:7	16	charité	_;_	charité	noun			n57001007009	ἀγάπῃ	ἀγάπη	G26	translation	
+PHM 1:7	17	car	_	car	coordinating_conjunction			n57001007011	ὅτι	ὅτι	G3754	translation	
+PHM 1:7	18	par	_	par	preposition			n57001007017	διὰ	διά	G1223	translation	
+PHM 1:7	19	toi	,_	toi	personal_pronoun			n57001007018	σοῦ	σύ	G4771	translation	person:BP2337
+PHM 1:7	20	frère	,_	frère	noun			n57001007019	ἀδελφέ	ἀδελφός	G80	translation	person:BP2337
+PHM 1:7	21	le	_	le	definite_article			n57001007012	τὰ	ὁ	G3588	translation	
+PHM 1:7	22	cœur	_	cœur	noun			n57001007013	σπλάγχνα	σπλάγχνον	G4698	translation	
+PHM 1:7	23	des	_	des	contracted_article			n57001007014	τῶν	ὁ	G3588	translation	
+PHM 1:7	24	saints	_	saint	noun			n57001007015	ἁγίων	ἅγιος	G40	translation	
+PHM 1:7	25	a	_	avoir	auxiliary			n57001007016	ἀναπέπαυται	ἀναπαύω	G373	auxiliary	
+PHM 1:7	26	été	_	être	auxiliary			n57001007016	ἀναπέπαυται	ἀναπαύω	G373	auxiliary	
+PHM 1:7	27	tranquillisé	.	tranquilliser	verb			n57001007016	ἀναπέπαυται	ἀναπαύω	G373	translation	
+PHM 1:8	1	C	’	ce	demonstrative_pronoun			n57001008001	Διό	διό	G1352	translation	
+PHM 1:8	2	est	_	être	verb			n57001008001	Διό	διό	G1352	translation	
+PHM 1:8	3	pourquoi	,_	pourquoi	adverb			n57001008001	Διό	διό	G1352	translation	
+PHM 1:8	4	bien	_	bien	adverb								
+PHM 1:8	5	que	_	que	subordinating_conjunction								
+PHM 1:8	6	j	’	je	personal_pronoun			n57001008006	ἔχων	ἔχω	G2192	translation	person:BP2474
+PHM 1:8	7	aie	_	avoir	verb			n57001008006	ἔχων	ἔχω	G2192	translation	
+PHM 1:8	8	en	_	en	preposition			n57001008003	ἐν	ἐν	G1722	translation	
+PHM 1:8	9	Christ	_	christ	noun			n57001008004	Χριστῷ	Χριστός	G5547	translation	person:BD0002
+PHM 1:8	10	toute	_	tout	indefinite_determiner			n57001008002	πολλὴν	πολύς	G4183	translation	
+PHM 1:8	11	liberté	_	liberté	noun			n57001008005	παρρησίαν	παρρησία	G3954	translation	
+PHM 1:8	12	de	_	de	preposition								
+PHM 1:8	13	te	_	te	personal_pronoun			n57001008008	σοι	σύ	G4771	translation	person:BP2337
+PHM 1:8	14	prescrire	_	prescrire	verb			n57001008007	ἐπιτάσσειν	ἐπιτάσσω	G2004	translation	
+PHM 1:8	15	ce	_	ce	demonstrative_pronoun			n57001008009	τὸ	ὁ	G3588	translation	
+PHM 1:8	16	qui	_	qui	relative_pronoun			n57001008010	ἀνῆκον	ἀνήκω	G433	relative	
+PHM 1:8	17	est	_	être	verb								
+PHM 1:8	18	convenable	,	convenable	adjective			n57001008010	ἀνῆκον	ἀνήκω	G433	translation	
+PHM 1:9	1	c	’	ce	demonstrative_pronoun								
+PHM 1:9	2	est	_	être	verb								
+PHM 1:9	3	de	_	de	preposition	3	de préférence	n57001009004	μᾶλλον	μᾶλλον	G3123	translation	
+PHM 1:9	4	préférence	_	préférence	noun	3	de préférence	n57001009004	μᾶλλον	μᾶλλον	G3123	translation	
+PHM 1:9	5	au	_	au	contracted_article	5	au nom de	n57001009001	διὰ	διά	G1223	translation	
+PHM 1:9	6	nom	_	nom	noun	5	au nom de	n57001009001	διὰ	διά	G1223	translation	
+PHM 1:9	7	de	_	de	preposition	5	au nom de	n57001009001	διὰ	διά	G1223	translation	
+PHM 1:9	8	la	_	le	definite_article			n57001009002	τὴν	ὁ	G3588	translation	
+PHM 1:9	9	charité	_	charité	noun			n57001009003	ἀγάπην	ἀγάπη	G26	translation	
+PHM 1:9	10	que	_	que	subordinating_conjunction								
+PHM 1:9	11	je	_	je	personal_pronoun			n57001009005	παρακαλῶ	παρακαλέω	G3870	subject	person:BP2474
+PHM 1:9	12	t	’	te	personal_pronoun								person:BP2337
+PHM 1:9	13	adresse	_	adresser	verb	13	adresser une prière	n57001009005	παρακαλῶ	παρακαλέω	G3870	translation	
+PHM 1:9	14	une	_	un	indefinite_article	13	adresser une prière	n57001009005	παρακαλῶ	παρακαλέω	G3870	translation	
+PHM 1:9	15	prière	,_	prière	noun	13	adresser une prière	n57001009005	παρακαλῶ	παρακαλέω	G3870	translation	
+PHM 1:9	16	étant	_	être	verb			n57001009007	ὢν	εἰμί	G1510	translation	
+PHM 1:9	17	ce	_	ce	demonstrative_pronoun			n57001009006	τοιοῦτος	τοιοῦτος	G5108	translation	
+PHM 1:9	18	que	_	que	relative_pronoun			n57001009008	ὡς	ὡς	G5613	translation	
+PHM 1:9	19	je	_	je	personal_pronoun								person:BP2474
+PHM 1:9	20	suis	,_	être	verb								
+PHM 1:9	21	Paul	,_	Paul	proper_noun			n57001009009	Παῦλος	Παῦλος	G3972	translation	person:BP2474
+PHM 1:9	22	vieillard	,_	vieillard	noun			n57001009010	πρεσβύτης	πρεσβύτης	G4246	translation	person:BP2474
+PHM 1:9	23	et	_	et	coordinating_conjunction			n57001009012	δὲ	δέ	G1161	translation	
+PHM 1:9	24	de	_	de	preposition	24	de plus	n57001009013	καὶ	καί	G2532	translation	
+PHM 1:9	25	plus	_	plus	adverb	24	de plus	n57001009013	καὶ	καί	G2532	translation	
+PHM 1:9	26	maintenant	_	maintenant	adverb			n57001009011	νυνὶ	νυνί	G3570	translation	
+PHM 1:9	27	prisonnier	_	prisonnier	adjective			n57001009014	δέσμιος	δέσμιος	G1198	translation	person:BP2474
+PHM 1:9	28	de	_	de	preposition								
+PHM 1:9	29	Jésus	-	Jésus	proper_noun			n57001009016	Ἰησοῦ	Ἰησοῦς	G2424	translation	person:BD0002
+PHM 1:9	30	Christ	.	christ	noun			n57001009015	Χριστοῦ	Χριστός	G5547	translation	person:BD0002
+PHM 1:10	1	Je	_	je	personal_pronoun			n57001010001	παρακαλῶ	παρακαλέω	G3870	subject	person:BP2474
+PHM 1:10	2	te	_	te	personal_pronoun			n57001010002	σε	σύ	G4771	translation	person:BP2337
+PHM 1:10	3	prie	_	prier	verb			n57001010001	παρακαλῶ	παρακαλέω	G3870	translation	
+PHM 1:10	4	pour	_	pour	preposition			n57001010003	περὶ	περί	G4012	translation	
+PHM 1:10	5	mon	_	mon	possessive_determiner			n57001010005	ἐμοῦ	ἐμός	G1699	translation	person:BP2474
+PHM 1:10	6	enfant	,_	enfant	noun			n57001010006	τέκνου	τέκνον	G5043	translation	person:BP2246
+PHM 1:10	7	que	_	que	relative_pronoun			n57001010007	ὃν	ὅς	G3739	translation	person:BP2246
+PHM 1:10	8	j’		je	personal_pronoun			n57001010008	ἐγέννησα	γεννάω	G1080	subject	person:BP2474
+PHM 1:10	9	ai	_	avoir	auxiliary			n57001010008	ἐγέννησα	γεννάω	G1080	auxiliary	
+PHM 1:10	10	engendré	_	engendrer	verb			n57001010008	ἐγέννησα	γεννάω	G1080	translation	
+PHM 1:10	11	étant	_	être	verb								
+PHM 1:10	12	dans	_	dans	preposition			n57001010009	ἐν	ἐν	G1722	translation	
+PHM 1:10	13	les	_	le	definite_article			n57001010010	τοῖς	ὁ	G3588	translation	
+PHM 1:10	14	chaînes	,_	chaîne	noun			n57001010011	δεσμοῖς	δεσμός	G1199	translation	object:O:2.4.19
+PHM 1:10	15	Onésime	,	Onésime	proper_noun			n57001010012	Ὀνήσιμον	Ὀνήσιμος	G3682	translation	person:BP2246
+PHM 1:11	1	qui	_	qui	relative_pronoun			n57001011001	τόν	ὁ	G3588	translation	person:BP2246
+PHM 1:11	2	autrefois	_	autrefois	adverb			n57001011002	ποτέ	ποτέ	G4218	translation	
+PHM 1:11	3	t’		te	personal_pronoun			n57001011003	σοι	σύ	G4771	translation	person:BP2337
+PHM 1:11	4	a	_	avoir	auxiliary								
+PHM 1:11	5	été	_	être	verb								
+PHM 1:11	6	inutile	,_	inutile	adjective			n57001011004	ἄχρηστον	ἄχρηστος	G890	translation	
+PHM 1:11	7	mais	_	mais	coordinating_conjunction			n57001011006	δὲ	δέ	G1161	translation	
+PHM 1:11	8	qui	_	qui	relative_pronoun								person:BP2246
+PHM 1:11	9	maintenant	_	maintenant	adverb			n57001011005	νυνὶ	νυνί	G3570	translation	
+PHM 1:11	10	est	_	être	verb								
+PHM 1:11	11	utile	,_	utile	adjective			n57001011010	εὔχρηστον	εὔχρηστος	G2173	translation	
+PHM 1:11	12	et	_	et	coordinating_conjunction								
+PHM 1:11	13	à	_	à	preposition								
+PHM 1:11	14	toi	_	toi	personal_pronoun			n57001011007	σοὶ	σύ	G4771	translation	person:BP2337
+PHM 1:11	15	et	_	et	coordinating_conjunction			n57001011008	καὶ	καί	G2532	translation	
+PHM 1:11	16	à	_	à	preposition								
+PHM 1:11	17	moi	.	moi	personal_pronoun			n57001011009	ἐμοὶ	ἐγώ	G1473	translation	person:BP2474
+PHM 1:12	1	Je	_	je	personal_pronoun			n57001012002	ἀνέπεμψά	ἀναπέμπω	G375	subject	person:BP2474
+PHM 1:12	2	te	_	te	personal_pronoun			n57001012003	σοι	σύ	G4771	translation	person:BP2337
+PHM 1:12	3	le	_	le	personal_pronoun			n57001012001	ὃν	ὅς	G3739	translation	person:BP2246
+PHM 1:12	4	renvoie	_	renvoyer	verb			n57001012002	ἀνέπεμψά	ἀναπέμπω	G375	translation	
+PHM 1:12	5	lui	,_	lui	personal_pronoun			n57001012004	αὐτόν	αὐτός	G846	translation	person:BP2246
+PHM 1:12	6	mes	_	mon	possessive_determiner			n57001012008	ἐμὰ	ἐμός	G1699	translation	person:BP2474
+PHM 1:12	7	propres	_	propre	adjective			n57001012008	ἐμὰ	ἐμός	G1699	translation	
+PHM 1:12	8	entrailles	.	entrailles	noun			n57001012009	σπλάγχνα	σπλάγχνον	G4698	translation	
+PHM 1:13	1	J	’	je	personal_pronoun			n57001013002	ἐγὼ	ἐγώ	G1473	translation	person:BP2474
+PHM 1:13	2	aurais	_	avoir	auxiliary			n57001013003	ἐβουλόμην	βούλομαι	G1014	auxiliary	
+PHM 1:13	3	désiré	_	désirer	verb			n57001013003	ἐβουλόμην	βούλομαι	G1014	translation	
+PHM 1:13	4	le	_	le	personal_pronoun			n57001013001	ὃν	ὅς	G3739	translation	person:BP2246
+PHM 1:13	5	retenir	_	retenir	verb			n57001013006	κατέχειν	κατέχω	G2722	translation	
+PHM 1:13	6	auprès	_	auprès	preposition			n57001013004	πρὸς	πρός	G4314	translation	
+PHM 1:13	7	de	_	de	preposition			n57001013004	πρὸς	πρός	G4314	translation	
+PHM 1:13	8	moi	,_	moi	personal_pronoun			n57001013005	ἐμαυτὸν	ἐμαυτοῦ	G1683	translation	person:BP2474
+PHM 1:13	9	pour	_	pour	preposition	9	pour que	n57001013007	ἵνα	ἵνα	G2443	translation	
+PHM 1:13	10	qu	’	que	subordinating_conjunction	9	pour que	n57001013007	ἵνα	ἵνα	G2443	translation	
+PHM 1:13	11	il	_	il	personal_pronoun			n57001013011	διακονῇ	διακονέω	G1247	subject	person:BP2246
+PHM 1:13	12	me	_	me	personal_pronoun			n57001013010	μοι	ἐγώ	G1473	translation	person:BP2474
+PHM 1:13	13	servît	_	servir	verb			n57001013011	διακονῇ	διακονέω	G1247	translation	
+PHM 1:13	14	à	_	à	preposition			n57001013008	ὑπὲρ	ὑπέρ	G5228	translation	
+PHM 1:13	15	ta	_	ton	possessive_determiner			n57001013009	σοῦ	σύ	G4771	translation	person:BP2337
+PHM 1:13	16	place	,_	place	noun			n57001013008	ὑπὲρ	ὑπέρ	G5228	translation	
+PHM 1:13	17	pendant	_	pendant	preposition								
+PHM 1:13	18	que	_	que	subordinating_conjunction								
+PHM 1:13	19	je	_	je	personal_pronoun								person:BP2474
+PHM 1:13	20	suis	_	être	verb								
+PHM 1:13	21	dans	_	dans	preposition			n57001013012	ἐν	ἐν	G1722	translation	
+PHM 1:13	22	les	_	le	definite_article			n57001013013	τοῖς	ὁ	G3588	translation	
+PHM 1:13	23	chaînes	_	chaîne	noun			n57001013014	δεσμοῖς	δεσμός	G1199	translation	object:O:2.4.19
+PHM 1:13	24	pour	_	pour	preposition								
+PHM 1:13	25	l	’	le	definite_article			n57001013015	τοῦ	ὁ	G3588	translation	
+PHM 1:13	26	Évangile	.	évangile	noun			n57001013016	εὐαγγελίου	εὐαγγέλιον	G2098	translation	
+PHM 1:14	1	Toutefois	,_	toutefois	adverb			n57001014002	δὲ	δέ	G1161	translation	
+PHM 1:14	2	je	_	je	personal_pronoun			n57001014007	ἠθέλησα	θέλω	G2309	translation	person:BP2474
+PHM 1:14	3	n	’	ne	negation			n57001014006	οὐδὲν	οὐδείς	G3762	translation	
+PHM 1:14	4	ai	_	avoir	auxiliary			n57001014007	ἠθέλησα	θέλω	G2309	auxiliary	
+PHM 1:14	5	rien	_	rien	indefinite_pronoun			n57001014006	οὐδὲν	οὐδείς	G3762	translation	
+PHM 1:14	6	voulu	_	vouloir	verb			n57001014007	ἠθέλησα	θέλω	G2309	translation	
+PHM 1:14	7	faire	_	faire	verb			n57001014008	ποιῆσαι	ποιέω	G4160	translation	
+PHM 1:14	8	sans	_	sans	preposition			n57001014001	χωρὶς	χωρίς	G5565	translation	
+PHM 1:14	9	ton	_	ton	possessive_determiner			n57001014004	σῆς	σός	G4674	translation	person:BP2337
+PHM 1:14	10	avis	,_	avis	noun			n57001014005	γνώμης	γνώμη	G1106	translation	
+PHM 1:14	11	afin	_	afin	subordinating_conjunction			n57001014009	ἵνα	ἵνα	G2443	translation	
+PHM 1:14	12	que	_	que	subordinating_conjunction			n57001014009	ἵνα	ἵνα	G2443	translation	
+PHM 1:14	13	ton	_	ton	possessive_determiner			n57001014016	σου	σύ	G4771	translation	person:BP2337
+PHM 1:14	14	bienfait	_	bienfait	noun			n57001014015	ἀγαθόν	ἀγαθός	G18	translation	
+PHM 1:14	15	ne	_	ne	negation			n57001014010	μὴ	μή	G3361	translation	
+PHM 1:14	16	soit	_	être	verb			n57001014017	ᾖ	εἰμί	G1510	translation	
+PHM 1:14	17	pas	_	pas	negation			n57001014010	μὴ	μή	G3361	translation	
+PHM 1:14	18	comme	_	comme	subordinating_conjunction			n57001014011	ὡς	ὡς	G5613	translation	
+PHM 1:14	19	forcé	,_	forcé	adjective			n57001014013	ἀνάγκην	ἀνάγκη	G318	translation	
+PHM 1:14	20	mais	_	mais	coordinating_conjunction			n57001014018	ἀλλὰ	ἀλλά	G235	translation	
+PHM 1:14	21	qu’		que	subordinating_conjunction								
+PHM 1:14	22	il	_	il	personal_pronoun								
+PHM 1:14	23	soit	_	être	verb								
+PHM 1:14	24	volontaire	.	volontaire	adjective			n57001014020	ἑκούσιον	ἑκούσιος	G1595	translation	
+PHM 1:15	1	Peut-être	_	peut-être	adverb			n57001015001	τάχα	τάχα	G5029	translation	
+PHM 1:15	2	a	-	avoir	auxiliary			n57001015005	ἐχωρίσθη	χωρίζω	G5563	auxiliary	
+PHM 1:15	3	t	-		personal_pronoun								
+PHM 1:15	4	il	_	il	personal_pronoun			n57001015005	ἐχωρίσθη	χωρίζω	G5563	subject	person:BP2246
+PHM 1:15	5	été	_	être	auxiliary			n57001015005	ἐχωρίσθη	χωρίζω	G5563	auxiliary	
+PHM 1:15	6	séparé	_	séparer	verb			n57001015005	ἐχωρίσθη	χωρίζω	G5563	translation	
+PHM 1:15	7	de	_	de	preposition								
+PHM 1:15	8	toi	_	toi	personal_pronoun								person:BP2337
+PHM 1:15	9	pour	_	pour	preposition			n57001015006	πρὸς	πρός	G4314	translation	
+PHM 1:15	10	un	_	un	indefinite_article								
+PHM 1:15	11	temps	,_	temps	noun			n57001015007	ὥραν	ὥρα	G5610	translation	
+PHM 1:15	12	afin	_	afin	subordinating_conjunction			n57001015008	ἵνα	ἵνα	G2443	translation	
+PHM 1:15	13	que	_	que	subordinating_conjunction			n57001015008	ἵνα	ἵνα	G2443	translation	
+PHM 1:15	14	tu	_	tu	personal_pronoun			n57001015011	ἀπέχῃς	ἀπέχω	G568	subject	person:BP2337
+PHM 1:15	15	le	_	le	personal_pronoun			n57001015010	αὐτὸν	αὐτός	G846	translation	person:BP2246
+PHM 1:15	16	recouvres	_	recouvrer	verb			n57001015011	ἀπέχῃς	ἀπέχω	G568	translation	
+PHM 1:15	17	pour	_	pour	preposition	17	pour l’éternité	n57001015009	αἰώνιον	αἰώνιος	G166	translation	
+PHM 1:15	18	l	’	le	definite_article	17	pour l’éternité	n57001015009	αἰώνιον	αἰώνιος	G166	translation	
+PHM 1:15	19	éternité	,	éternité	noun	17	pour l’éternité	n57001015009	αἰώνιον	αἰώνιος	G166	translation	
+PHM 1:16	1	non	_	non	negation	1	non plus	n57001016001	οὐκέτι	οὐκέτι	G3765	translation	
+PHM 1:16	2	plus	_	plus	adverb	1	non plus	n57001016001	οὐκέτι	οὐκέτι	G3765	translation	
+PHM 1:16	3	comme	_	comme	subordinating_conjunction			n57001016002	ὡς	ὡς	G5613	translation	
+PHM 1:16	4	un	_	un	indefinite_article								
+PHM 1:16	5	esclave	,_	esclave	noun			n57001016003	δοῦλον	δοῦλος	G1401	translation	object:O:2.1.14
+PHM 1:16	6	mais	_	mais	coordinating_conjunction			n57001016004	ἀλλὰ	ἀλλά	G235	translation	
+PHM 1:16	7	comme	_	comme	subordinating_conjunction			n57001016002	ὡς	ὡς	G5613	translation	
+PHM 1:16	8	supérieur	_	supérieur	noun	8	supérieur à	n57001016005	ὑπὲρ	ὑπέρ	G5228	translation	
+PHM 1:16	9	à	_	à	preposition	8	supérieur à	n57001016005	ὑπὲρ	ὑπέρ	G5228	translation	
+PHM 1:16	10	un	_	un	indefinite_article								
+PHM 1:16	11	esclave	,_	esclave	noun			n57001016006	δοῦλον	δοῦλος	G1401	translation	object:O:2.1.14
+PHM 1:16	12	comme	_	comme	subordinating_conjunction			n57001016002	ὡς	ὡς	G5613	translation	
+PHM 1:16	13	un	_	un	indefinite_article								
+PHM 1:16	14	frère	_	frère	noun			n57001016007	ἀδελφὸν	ἀδελφός	G80	translation	
+PHM 1:16	15	bien-aimé	,_	bien-aimé	adjective			n57001016008	ἀγαπητόν	ἀγαπητός	G27	translation	
+PHM 1:16	16	de	_	de	preposition								
+PHM 1:16	17	moi	_	moi	personal_pronoun			n57001016010	ἐμοί	ἐγώ	G1473	translation	person:BP2474
+PHM 1:16	18	particulièrement	,_	particulièrement	adverb			n57001016009	μάλιστα	μάλιστα	G3122	translation	
+PHM 1:16	19	et	_	et	coordinating_conjunction			n57001016012	δὲ	δέ	G1161	translation	
+PHM 1:16	20	de	_	de	preposition								
+PHM 1:16	21	toi	_	toi	personal_pronoun			n57001016014	σοὶ	σύ	G4771	translation	person:BP2337
+PHM 1:16	22	à	_	à	preposition								
+PHM 1:16	23	plus	_	plus	adverb			n57001016013	μᾶλλον	μᾶλλον	G3123	translation	
+PHM 1:16	24	forte	_	fort	adjective			n57001016011	πόσῳ	πόσος	G4214	translation	
+PHM 1:16	25	raison	,_	raison	noun			n57001016011	πόσῳ	πόσος	G4214	translation	
+PHM 1:16	26	soit	_	soit	coordinating_conjunction			n57001016015	καὶ	καί	G2532	translation	
+PHM 1:16	27	dans	_	dans	preposition			n57001016016	ἐν	ἐν	G1722	translation	
+PHM 1:16	28	la	_	le	definite_article								
+PHM 1:16	29	chair	,_	chair	noun			n57001016017	σαρκὶ	σάρξ	G4561	translation	
+PHM 1:16	30	soit	_	soit	coordinating_conjunction			n57001016018	καὶ	καί	G2532	translation	
+PHM 1:16	31	dans	_	dans	preposition			n57001016019	ἐν	ἐν	G1722	translation	
+PHM 1:16	32	le	_	le	definite_article								
+PHM 1:16	33	Seigneur	.	seigneur	noun			n57001016020	κυρίῳ	κύριος	G2962	translation	person:BD0002
+PHM 1:17	1	Si	_	si	subordinating_conjunction			n57001017001	Εἰ	εἰ	G1487	translation	
+PHM 1:17	2	donc	_	donc	coordinating_conjunction			n57001017002	οὖν	οὖν	G3767	translation	
+PHM 1:17	3	tu	_	tu	personal_pronoun			n57001017004	ἔχεις	ἔχω	G2192	subject	person:BP2337
+PHM 1:17	4	me	_	me	personal_pronoun			n57001017003	με	ἐγώ	G1473	translation	person:BP2474
+PHM 1:17	5	tiens	_	tenir	verb			n57001017004	ἔχεις	ἔχω	G2192	translation	
+PHM 1:17	6	pour	_	pour	preposition								
+PHM 1:17	7	ton	_	ton	possessive_determiner								person:BP2337
+PHM 1:17	8	ami	,_	ami	noun			n57001017005	κοινωνόν	κοινωνός	G2844	translation	
+PHM 1:17	9	reçois	-	recevoir	verb			n57001017006	προσλαβοῦ	προσλαμβάνομαι	G4355	translation	
+PHM 1:17	10	le	_	le	definite_article			n57001017007	αὐτὸν	αὐτός	G846	translation	person:BP2246
+PHM 1:17	11	comme	_	comme	subordinating_conjunction			n57001017008	ὡς	ὡς	G5613	translation	
+PHM 1:17	12	moi	-	moi	personal_pronoun	12	moi-même	n57001017009	ἐμέ	ἐγώ	G1473	translation	person:BP2474
+PHM 1:17	13	même	.	même	adjective	12	moi-même	n57001017009	ἐμέ	ἐγώ	G1473	translation	
+PHM 1:18	1	Et	_	et	coordinating_conjunction			n57001018002	δέ	δέ	G1161	translation	
+PHM 1:18	2	s’		si	subordinating_conjunction			n57001018001	εἰ	εἰ	G1487	translation	
+PHM 1:18	3	il	_	il	personal_pronoun			n57001018004	ἠδίκησέν	ἀδικέω	G91	translation	person:BP2246
+PHM 1:18	4	t	’	te	personal_pronoun			n57001018005	σε	σύ	G4771	translation	person:BP2337
+PHM 1:18	5	a	_	avoir	auxiliary			n57001018004	ἠδίκησέν	ἀδικέω	G91	auxiliary	
+PHM 1:18	6	fait	_	faire	verb			n57001018004	ἠδίκησέν	ἀδικέω	G91	translation	
+PHM 1:18	7	quelque	_	quelque	indefinite_determiner			n57001018003	τι	τις	G5100	translation	
+PHM 1:18	8	tort	,_	tort	noun			n57001018004	ἠδίκησέν	ἀδικέω	G91	translation	
+PHM 1:18	9	ou	_	ou	coordinating_conjunction			n57001018006	ἢ	ἤ	G2228	translation	
+PHM 1:18	10	s	’	si	subordinating_conjunction								
+PHM 1:18	11	il	_	il	personal_pronoun			n57001018007	ὀφείλει	ὀφείλω	G3784	subject	person:BP2246
+PHM 1:18	12	te	_	te	personal_pronoun								person:BP2337
+PHM 1:18	13	doit	_	devoir	verb			n57001018007	ὀφείλει	ὀφείλω	G3784	translation	
+PHM 1:18	14	quelque	_	quelque	indefinite_determiner	14	quelque chose	n57001018003	τι	τις	G5100	translation	
+PHM 1:18	15	chose	,_	chose	noun	14	quelque chose	n57001018003	τι	τις	G5100	translation	
+PHM 1:18	16	mets	-	mettre	verb			n57001018010	ἐλλόγα	ἐλλογέω	G1677	translation	
+PHM 1:18	17	le	_	le	definite_article			n57001018008	τοῦτο	οὗτος	G3778	translation	
+PHM 1:18	18	sur	_	sur	preposition			n57001018010	ἐλλόγα	ἐλλογέω	G1677	translation	
+PHM 1:18	19	mon	_	mon	possessive_determiner			n57001018009	ἐμοὶ	ἐγώ	G1473	translation	person:BP2474
+PHM 1:18	20	compte	.	compte	noun			n57001018010	ἐλλόγα	ἐλλογέω	G1677	translation	
+PHM 1:19	1	Moi	_	moi	personal_pronoun			n57001019001	ἐγὼ	ἐγώ	G1473	translation	person:BP2474
+PHM 1:19	2	Paul	,_	Paul	proper_noun			n57001019002	Παῦλος	Παῦλος	G3972	translation	person:BP2474
+PHM 1:19	3	je	_	je	personal_pronoun			n57001019003	ἔγραψα	γράφω	G1125	subject	person:BP2474
+PHM 1:19	4	l	’	le	personal_pronoun								
+PHM 1:19	5	écris	_	écrire	verb			n57001019003	ἔγραψα	γράφω	G1125	translation	
+PHM 1:19	6	de	_	de	preposition								
+PHM 1:19	7	ma	_	mon	possessive_determiner			n57001019005	ἐμῇ	ἐμός	G1699	translation	person:BP2474
+PHM 1:19	8	propre	_	propre	adjective			n57001019005	ἐμῇ	ἐμός	G1699	translation	
+PHM 1:19	9	main	,_-	main	noun			n57001019006	χειρί	χείρ	G5495	translation	
+PHM 1:19	10	je	_	je	personal_pronoun			n57001019007	ἐγὼ	ἐγώ	G1473	translation	person:BP2474
+PHM 1:19	11	paierai	,_	payer	verb			n57001019008	ἀποτίσω	ἀποτίνω	G661	translation	
+PHM 1:19	12	pour	_	pour	preposition			n57001019009	ἵνα	ἵνα	G2443	translation	
+PHM 1:19	13	ne	_	ne	negation			n57001019010	μὴ	μή	G3361	translation	
+PHM 1:19	14	pas	_	pas	negation			n57001019010	μὴ	μή	G3361	translation	
+PHM 1:19	15	te	_	te	personal_pronoun			n57001019012	σοι	σύ	G4771	translation	person:BP2337
+PHM 1:19	16	dire	_	dire	verb			n57001019011	λέγω	λέγω	G3004	translation	
+PHM 1:19	17	que	_	que	subordinating_conjunction			n57001019013	ὅτι	ὅτι	G3754	translation	
+PHM 1:19	18	tu	_	tu	personal_pronoun			n57001019017	προσοφείλεις	προσοφείλω	G4359	subject	person:BP2337
+PHM 1:19	19	te	_	te	personal_pronoun			n57001019015	σεαυτόν	σεαυτοῦ	G4572	translation	person:BP2337
+PHM 1:19	20	dois	_	devoir	verb			n57001019017	προσοφείλεις	προσοφείλω	G4359	translation	
+PHM 1:19	21	toi-même	_	toi-même	personal_pronoun			n57001019015	σεαυτόν	σεαυτοῦ	G4572	translation	person:BP2337
+PHM 1:19	22	à	_	à	preposition								
+PHM 1:19	23	moi	.	moi	personal_pronoun			n57001019016	μοι	ἐγώ	G1473	translation	person:BP2474
+PHM 1:20	1	Oui	,_	oui	adverb			n57001020001	ναί	ναί	G3483	translation	
+PHM 1:20	2	frère	,_	frère	noun			n57001020002	ἀδελφέ	ἀδελφός	G80	translation	person:BP2337
+PHM 1:20	3	que	_	que	relative_pronoun								
+PHM 1:20	4	j	’	je	personal_pronoun			n57001020003	ἐγώ	ἐγώ	G1473	translation	person:BP2474
+PHM 1:20	5	obtienne	_	obtenir	verb			n57001020005	ὀναίμην	ὀνίνημι	G3685	translation	
+PHM 1:20	6	de	_	de	preposition								
+PHM 1:20	7	toi	_	toi	personal_pronoun			n57001020004	σου	σύ	G4771	translation	person:BP2337
+PHM 1:20	8	cet	_	cet	demonstrative_determiner								
+PHM 1:20	9	avantage	,_	avantage	noun			n57001020005	ὀναίμην	ὀνίνημι	G3685	translation	
+PHM 1:20	10	dans	_	dans	preposition			n57001020006	ἐν	ἐν	G1722	translation	
+PHM 1:20	11	le	_	le	definite_article								
+PHM 1:20	12	Seigneur	_;_	seigneur	noun			n57001020007	κυρίῳ	κύριος	G2962	translation	person:BD0002
+PHM 1:20	13	tranquillise	_	tranquilliser	verb			n57001020008	ἀνάπαυσόν	ἀναπαύω	G373	translation	
+PHM 1:20	14	mon	_	mon	possessive_determiner			n57001020009	μου	ἐγώ	G1473	translation	person:BP2474
+PHM 1:20	15	cœur	_	cœur	noun			n57001020011	σπλάγχνα	σπλάγχνον	G4698	translation	
+PHM 1:20	16	en	_	en	preposition			n57001020012	ἐν	ἐν	G1722	translation	
+PHM 1:20	17	Christ	.	christ	noun			n57001020013	Χριστῷ	Χριστός	G5547	translation	person:BD0002
+PHM 1:21	1	C	’	ce	demonstrative_pronoun								
+PHM 1:21	2	est	_	être	verb								
+PHM 1:21	3	en	_	en	preposition								
+PHM 1:21	4	comptant	_	compter	verb	4	compter sur	n57001021001	πεποιθὼς	πείθω	G3982	translation	
+PHM 1:21	5	sur	_	sur	preposition	4	compter sur	n57001021001	πεποιθὼς	πείθω	G3982	translation	
+PHM 1:21	6	ton	_	ton	possessive_determiner			n57001021004	σου	σύ	G4771	translation	person:BP2337
+PHM 1:21	7	obéissance	_	obéissance	noun			n57001021003	ὑπακοῇ	ὑπακοή	G5218	translation	
+PHM 1:21	8	que	_	que	subordinating_conjunction								
+PHM 1:21	9	je	_	je	personal_pronoun			n57001021005	ἔγραψά	γράφω	G1125	subject	person:BP2474
+PHM 1:21	10	t’		te	personal_pronoun			n57001021006	σοι	σύ	G4771	translation	person:BP2337
+PHM 1:21	11	écris	,_	écrire	verb			n57001021005	ἔγραψά	γράφω	G1125	translation	
+PHM 1:21	12	sachant	_	savoir	verb			n57001021007	εἰδὼς	ὁράω	G1492	translation	
+PHM 1:21	13	que	_	que	subordinating_conjunction			n57001021008	ὅτι	ὅτι	G3754	translation	
+PHM 1:21	14	tu	_	tu	personal_pronoun			n57001021013	ποιήσεις	ποιέω	G4160	subject	person:BP2337
+PHM 1:21	15	feras	_	faire	verb			n57001021013	ποιήσεις	ποιέω	G4160	translation	
+PHM 1:21	16	même	_	même	adverb			n57001021009	καὶ	καί	G2532	translation	
+PHM 1:21	17	au	_	au	contracted_article	17	au delà de	n57001021010	ὑπὲρ	ὑπέρ	G5228	translation	
+PHM 1:21	18	delà	_	delà	adverb	17	au delà de	n57001021010	ὑπὲρ	ὑπέρ	G5228	translation	
+PHM 1:21	19	de	_	de	preposition	17	au delà de	n57001021010	ὑπὲρ	ὑπέρ	G5228	translation	
+PHM 1:21	20	ce	_	ce	demonstrative_pronoun			n57001021011	ἃ	ὅς	G3739	translation	
+PHM 1:21	21	que	_	que	relative_pronoun			n57001021011	ἃ	ὅς	G3739	translation	
+PHM 1:21	22	je	_	je	personal_pronoun			n57001021012	λέγω	λέγω	G3004	subject	person:BP2474
+PHM 1:21	23	dis	.	dire	verb			n57001021012	λέγω	λέγω	G3004	translation	
+PHM 1:22	1	En	_	en	preposition	1	en même temps	n57001022001	ἅμα	ἅμα	G260	translation	
+PHM 1:22	2	même	_	même	adjective	1	en même temps	n57001022001	ἅμα	ἅμα	G260	translation	
+PHM 1:22	3	temps	,_	temps	noun	1	en même temps	n57001022001	ἅμα	ἅμα	G260	translation	
+PHM 1:22	4	prépare		préparer	verb			n57001022004	ἑτοίμαζέ	ἑτοιμάζω	G2090	translation	
+PHM 1:22	5	-											
+PHM 1:22	6	moi	_	moi	personal_pronoun			n57001022005	μοι	ἐγώ	G1473	translation	person:BP2474
+PHM 1:22	7	un	_	un	indefinite_article								
+PHM 1:22	8	logement	,_	logement	noun			n57001022006	ξενίαν	ξενία	G3578	translation	object:Z:3.1.6.9
+PHM 1:22	9	car	_	car	coordinating_conjunction			n57001022008	γὰρ	γάρ	G1063	translation	
+PHM 1:22	10	j	’	je	personal_pronoun			n57001022007	ἐλπίζω	ἐλπίζω	G1679	subject	person:BP2474
+PHM 1:22	11	espère	_	espérer	verb			n57001022007	ἐλπίζω	ἐλπίζω	G1679	translation	
+PHM 1:22	12	vous	_	vous	personal_pronoun			n57001022015	ὑμῖν	σύ	G4771	translation	group:G20?
+PHM 1:22	13	être	_	être	auxiliary			n57001022014	χαρισθήσομαι	χαρίζομαι	G5483	auxiliary	
+PHM 1:22	14	rendu	,_	rendre	verb			n57001022014	χαρισθήσομαι	χαρίζομαι	G5483	translation	
+PHM 1:22	15	grâce	_	grâce	noun	15	grâce à	n57001022010	διὰ	διά	G1223	translation	
+PHM 1:22	16	à	_	à	preposition	15	grâce à	n57001022010	διὰ	διά	G1223	translation	
+PHM 1:22	17	vos	_	votre	possessive_determiner			n57001022013	ὑμῶν	σύ	G4771	translation	group:G20?
+PHM 1:22	18	prières	.	prière	noun			n57001022012	προσευχῶν	προσευχή	G4335	translation	
+PHM 1:23	1	Épaphras	,_	Épaphras	proper_noun			n57001023003	Ἐπαφρᾶς	Ἐπαφρᾶς	G1889	translation	person:BP1194
+PHM 1:23	2	mon	_	mon	possessive_determiner			n57001023006	μου	ἐγώ	G1473	translation	person:BP2474
+PHM 1:23	3	compagnon	_	compagnon	noun	3	compagnon de captivité	n57001023005	συναιχμάλωτός	συναιχμάλωτος	G4869	translation	person:BP1194
+PHM 1:23	4	de	_	de	preposition	3	compagnon de captivité	n57001023005	συναιχμάλωτός	συναιχμάλωτος	G4869	translation	
+PHM 1:23	5	captivité	_	captivité	noun	3	compagnon de captivité	n57001023005	συναιχμάλωτός	συναιχμάλωτος	G4869	translation	
+PHM 1:23	6	en	_	en	preposition			n57001023007	ἐν	ἐν	G1722	translation	
+PHM 1:23	7	Jésus	-	Jésus	proper_noun			n57001023009	Ἰησοῦ	Ἰησοῦς	G2424	translation	person:BD0002
+PHM 1:23	8	Christ	,	christ	noun			n57001023008	Χριστῷ	Χριστός	G5547	translation	person:BD0002
+PHM 1:24	1	te	_	te	personal_pronoun			n57001023002	σε	σύ	G4571	translation	person:BP2337
+PHM 1:24	2	salue	,_	saluer	verb			n57001023001	Ἀσπάζεταί	ἀσπάζομαι	G782	translation	
+PHM 1:24	3	ainsi	_	ainsi	adverb								
+PHM 1:24	4	que	_	que	subordinating_conjunction								
+PHM 1:24	5	Marc	,_	Marc	proper_noun			n57001024001	Μᾶρκος	Μᾶρκος	G3138	translation	person:BP1676
+PHM 1:24	6	Aristarque	,_	Aristarque	proper_noun			n57001024002	Ἀρίσταρχος	Ἀρίσταρχος	G708	translation	person:BP0306
+PHM 1:24	7	Démas	,_	Démas	proper_noun			n57001024003	Δημᾶς	Δημᾶς	G1214	translation	person:BP1005
+PHM 1:24	8	Luc	,_	Luc	proper_noun			n57001024004	Λουκᾶς	Λουκᾶς	G3065	translation	person:BP1833
+PHM 1:24	9	mes	_	mon	possessive_determiner			n57001024007	μου	ἐγώ	G1473	translation	person:BP2474
+PHM 1:24	10	compagnons	_	compagnon	noun	10	compagnon d’œuvre	n57001024006	συνεργοί	συνεργός	G4904	translation	
+PHM 1:24	11	d	’	de	preposition	10	compagnon d’œuvre	n57001024006	συνεργοί	συνεργός	G4904	translation	
+PHM 1:24	12	œuvre	.	œuvre	noun	10	compagnon d’œuvre	n57001024006	συνεργοί	συνεργός	G4904	translation	
+PHM 1:25	1	Que	_	que	subordinating_conjunction								
+PHM 1:25	2	la	_	le	definite_article			n57001025001	Ἡ	ὁ	G3588	translation	
+PHM 1:25	3	grâce	_	grâce	noun			n57001025002	χάρις	χάρις	G5485	translation	
+PHM 1:25	4	de	_	de	preposition								
+PHM 1:25	5	notre	_	notre	possessive_determiner								
+PHM 1:25	6	Seigneur	_	seigneur	noun			n57001025004	κυρίου	κύριος	G2962	translation	person:BD0002
+PHM 1:25	7	Jésus	-	Jésus	proper_noun			n57001025005	Ἰησοῦ	Ἰησοῦς	G2424	translation	person:BD0002
+PHM 1:25	8	Christ	_	christ	noun			n57001025006	Χριστοῦ	Χριστός	G5547	translation	person:BD0002
+PHM 1:25	9	soit	_	être	coordinating_conjunction								
+PHM 1:25	10	avec	_	avec	preposition			n57001025007	μετὰ	μετά	G3326	translation	
+PHM 1:25	11	votre	_	votre	possessive_determiner			n57001025010	ὑμῶν	σύ	G4771	translation	group:G20?
+PHM 1:25	12	esprit	_!	esprit	noun			n57001025009	πνεύματος	πνεῦμα	G4151	translation	

@@ -1,0 +1,2187 @@
+ref	n	word	after	lemma	pos	expression_start	expression	greek_id	greek	greek_lemma	strong	link	entities
+COL 1:1	1	Paul	,_	Paul	proper_noun			n51001001001	Παῦλος	Παῦλος	G3972	translation	person:BP2474
+COL 1:1	2	apôtre	_	apôtre	noun			n51001001002	ἀπόστολος	ἀπόστολος	G652	translation	person:BP2474|object:O:25.2.1
+COL 1:1	3	de	_	de	preposition								
+COL 1:1	4	Jésus	_	Jésus	proper_noun			n51001001004	Ἰησοῦ	Ἰησοῦς	G2424	translation	person:BD0002
+COL 1:1	5	Christ	_	christ	noun			n51001001003	Χριστοῦ	Χριστός	G5547	translation	person:BD0002
+COL 1:1	6	par	_	par	preposition			n51001001005	διὰ	διά	G1223	translation	
+COL 1:1	7	la	_	le	definite_article								
+COL 1:1	8	volonté	_	volonté	noun			n51001001006	θελήματος	θέλημα	G2307	translation	
+COL 1:1	9	de	_	de	preposition								
+COL 1:1	10	Dieu	,_	Dieu	proper_noun			n51001001007	θεοῦ	θεός	G2316	translation	person:BD0001
+COL 1:1	11	et	_	et	coordinating_conjunction			n51001001008	καὶ	καί	G2532	translation	
+COL 1:1	12	le	_	le	definite_article			n51001001010	ὁ	ὁ	G3588	translation	
+COL 1:1	13	frère	_	frère	noun			n51001001011	ἀδελφὸς	ἀδελφός	G80	translation	person:BP2832
+COL 1:1	14	Timothée	,	Timothée	proper_noun			n51001001009	Τιμόθεος	Τιμόθεος	G5095	translation	person:BP2832
+COL 1:2	1	aux	_	au	contracted_article								
+COL 1:2	2	saints	_	saint	noun			n51001002004	ἁγίοις	ἅγιος	G40	translation	
+COL 1:2	3	et	_	et	coordinating_conjunction			n51001002005	καὶ	καί	G2532	translation	
+COL 1:2	4	fidèles	_	fidèle	noun			n51001002006	πιστοῖς	πιστός	G4103	translation	
+COL 1:2	5	frères	_	frère	noun			n51001002007	ἀδελφοῖς	ἀδελφός	G80	translation	group:G08?
+COL 1:2	6	en	_	en	preposition			n51001002008	ἐν	ἐν	G1722	translation	
+COL 1:2	7	Christ	_	christ	noun			n51001002009	Χριστῷ	Χριστός	G5547	translation	person:BD0002
+COL 1:2	8	qui	_	qui	relative_pronoun			n51001002001	τοῖς	ὁ	G3588	translation	
+COL 1:2	9	sont	_	être	verb								
+COL 1:2	10	à	_	à	preposition			n51001002002	ἐν	ἐν	G1722	translation	
+COL 1:2	11	Colosses	_;_	Colosses	proper_noun			n51001002003	Κολοσσαῖς	Κολοσσαί	G2857	translation	place:Colossae
+COL 1:2	12	que	_	que	subordinating_conjunction								
+COL 1:2	13	la	_	le	definite_article								
+COL 1:2	14	grâce	_	grâce	noun			n51001002010	χάρις	χάρις	G5485	translation	
+COL 1:2	15	et	_	et	coordinating_conjunction			n51001002012	καὶ	καί	G2532	translation	
+COL 1:2	16	la	_	le	definite_article								
+COL 1:2	17	paix	_	paix	noun			n51001002013	εἰρήνη	εἰρήνη	G1515	translation	
+COL 1:2	18	vous	_	vous	personal_pronoun			n51001002011	ὑμῖν	σύ	G4771	translation	group:G08?
+COL 1:2	19	soient	_	être	auxiliary								
+COL 1:2	20	données	_	donner	verb								
+COL 1:2	21	de	_	de	preposition	21	de la part de	n51001002014	ἀπὸ	ἀπό	G575	translation	
+COL 1:2	22	la	_	le	definite_article	21	de la part de	n51001002014	ἀπὸ	ἀπό	G575	translation	
+COL 1:2	23	part	_	part	noun	21	de la part de	n51001002014	ἀπὸ	ἀπό	G575	translation	
+COL 1:2	24	de	_	de	preposition	21	de la part de	n51001002014	ἀπὸ	ἀπό	G575	translation	
+COL 1:2	25	Dieu	_	Dieu	proper_noun			n51001002015	θεοῦ	θεός	G2316	translation	person:BD0001
+COL 1:2	26	notre	_	notre	possessive_determiner			n51001002017	ἡμῶν	ἐγώ	G1473	translation	
+COL 1:2	27	Père	_!	père	noun			n51001002016	πατρὸς	πατήρ	G3962	translation	person:BD0001
+COL 1:3	1	Nous	_	nous	personal_pronoun			n51001003001	Εὐχαριστοῦμεν	εὐχαριστέω	G2168	subject	
+COL 1:3	2	rendons	_	rendre	verb			n51001003001	Εὐχαριστοῦμεν	εὐχαριστέω	G2168	translation	
+COL 1:3	3	grâces	_	grâce	noun			n51001003001	Εὐχαριστοῦμεν	εὐχαριστέω	G2168	translation	
+COL 1:3	4	à	_	à	preposition								
+COL 1:3	5	Dieu	,_	Dieu	proper_noun			n51001003003	θεῷ	θεός	G2316	translation	person:BD0001
+COL 1:3	6	le	_	le	definite_article			n51001003002	τῷ	ὁ	G3588	translation	
+COL 1:3	7	Père	_	père	noun			n51001003004	πατρὶ	πατήρ	G3962	translation	person:BD0001
+COL 1:3	8	de	_	de	preposition								
+COL 1:3	9	notre	_	notre	possessive_determiner			n51001003007	ἡμῶν	ἐγώ	G1473	translation	
+COL 1:3	10	Seigneur	_	seigneur	noun			n51001003006	κυρίου	κύριος	G2962	translation	person:BD0002
+COL 1:3	11	Jésus	-	Jésus	proper_noun			n51001003008	Ἰησοῦ	Ἰησοῦς	G2424	translation	person:BD0002
+COL 1:3	12	Christ	,_	christ	noun			n51001003009	Χριστοῦ	Χριστός	G5547	translation	person:BD0002
+COL 1:3	13	et	_	et	coordinating_conjunction								
+COL 1:3	14	nous	_	nous	personal_pronoun			n51001003013	προσευχόμενοι	προσεύχομαι	G4336	subject	
+COL 1:3	15	ne	_	ne	negation								
+COL 1:3	16	cessons	_	cesser	verb			n51001003010	πάντοτε	πάντοτε	G3842	translation	
+COL 1:3	17	de	_	de	preposition								
+COL 1:3	18	prier	_	prier	verb			n51001003013	προσευχόμενοι	προσεύχομαι	G4336	translation	
+COL 1:3	19	pour	_	pour	preposition			n51001003011	περὶ	περί	G4012	translation	
+COL 1:3	20	vous	,	vous	personal_pronoun			n51001003012	ὑμῶν	σύ	G4771	translation	group:G08?
+COL 1:4	1	ayant	_	avoir	auxiliary			n51001004001	ἀκούσαντες	ἀκούω	G191	auxiliary	
+COL 1:4	2	été	_	être	auxiliary			n51001004001	ἀκούσαντες	ἀκούω	G191	auxiliary	
+COL 1:4	3	informés	_	informer	verb			n51001004001	ἀκούσαντες	ἀκούω	G191	translation	
+COL 1:4	4	de	_	de	preposition								
+COL 1:4	5	votre	_	votre	possessive_determiner			n51001004004	ὑμῶν	σύ	G4771	translation	group:G08?
+COL 1:4	6	foi	_	foi	noun			n51001004003	πίστιν	πίστις	G4102	translation	
+COL 1:4	7	en	_	en	preposition			n51001004005	ἐν	ἐν	G1722	translation	
+COL 1:4	8	Jésus	-	Jésus	proper_noun			n51001004007	Ἰησοῦ	Ἰησοῦς	G2424	translation	person:BD0002
+COL 1:4	9	Christ	_	christ	noun			n51001004006	Χριστῷ	Χριστός	G5547	translation	person:BD0002
+COL 1:4	10	et	_	et	coordinating_conjunction			n51001004008	καὶ	καί	G2532	translation	
+COL 1:4	11	de	_	de	preposition								
+COL 1:4	12	votre	_	votre	possessive_determiner								group:G08?
+COL 1:4	13	charité	_	charité	noun			n51001004010	ἀγάπην	ἀγάπη	G26	translation	
+COL 1:4	14	pour	_	pour	preposition			n51001004013	εἰς	εἰς	G1519	translation	
+COL 1:4	15	tous	_	tout	indefinite_determiner			n51001004014	πάντας	πᾶς	G3956	translation	
+COL 1:4	16	les	_	le	definite_article			n51001004015	τοὺς	ὁ	G3588	translation	
+COL 1:4	17	saints	,	saint	noun			n51001004016	ἁγίους	ἅγιος	G40	translation	group:G31
+COL 1:5	1	à	_	à	preposition			n51001005001	διὰ	διά	G1223	translation	
+COL 1:5	2	cause	_	cause	noun			n51001005001	διὰ	διά	G1223	translation	
+COL 1:5	3	de	_	de	preposition			n51001005001	διὰ	διά	G1223	translation	
+COL 1:5	4	l	’	le	definite_article			n51001005002	τὴν	ὁ	G3588	translation	
+COL 1:5	5	espérance	_	espérance	noun			n51001005003	ἐλπίδα	ἐλπίς	G1680	translation	
+COL 1:5	6	qui	_	qui	relative_pronoun			n51001005004	τὴν	ὁ	G3588	translation	
+COL 1:5	7	vous	_	vous	personal_pronoun			n51001005006	ὑμῖν	σύ	G4771	translation	group:G08?
+COL 1:5	8	est	_	être	auxiliary			n51001005005	ἀποκειμένην	ἀπόκειμαι	G606	auxiliary	
+COL 1:5	9	réservée	_	réserver	verb			n51001005005	ἀποκειμένην	ἀπόκειμαι	G606	translation	
+COL 1:5	10	dans	_	dans	preposition			n51001005007	ἐν	ἐν	G1722	translation	
+COL 1:5	11	les	_	le	definite_article			n51001005008	τοῖς	ὁ	G3588	translation	
+COL 1:5	12	cieux	,_	cieux	noun			n51001005009	οὐρανοῖς	οὐρανός	G3772	translation	
+COL 1:5	13	et	_	et	coordinating_conjunction								
+COL 1:5	14	que	_	que	subordinating_conjunction			n51001005010	ἣν	ὅς	G3739	translation	
+COL 1:5	15	la	_	le	definite_article			n51001005013	τῷ	ὁ	G3588	translation	
+COL 1:5	16	parole	_	parole	noun			n51001005014	λόγῳ	λόγος	G3056	translation	
+COL 1:5	17	de	_	de	preposition								
+COL 1:5	18	la	_	le	definite_article			n51001005015	τῆς	ὁ	G3588	translation	
+COL 1:5	19	vérité	,_	vérité	noun			n51001005016	ἀληθείας	ἀλήθεια	G225	translation	
+COL 1:5	20	la	_	le	definite_article								
+COL 1:5	21	parole	_	parole	noun								
+COL 1:5	22	de	_	de	preposition								
+COL 1:5	23	l	’	le	definite_article			n51001005017	τοῦ	ὁ	G3588	translation	
+COL 1:5	24	Évangile	_	évangile	noun			n51001005018	εὐαγγελίου	εὐαγγέλιον	G2098	translation	
+COL 1:5	25	vous	_	vous	personal_pronoun								group:G08?
+COL 1:5	26	a	_	avoir	auxiliary			n51001005011	προηκούσατε	προακούω	G4257	translation	
+COL 1:5	27	précédemment	_	précédemment	adverb			n51001005011	προηκούσατε	προακούω	G4257	translation	
+COL 1:5	28	fait	_	faire	verb			n51001005011	προηκούσατε	προακούω	G4257	translation	
+COL 1:5	29	connaître	.	connaître	verb			n51001005011	προηκούσατε	προακούω	G4257	translation	
+COL 1:6	1	Il	_	il	personal_pronoun			n51001006002	παρόντος	πάρειμι	G3918	subject	
+COL 1:6	2	est	_	être	verb			n51001006002	παρόντος	πάρειμι	G3918	translation	
+COL 1:6	3	au	_	au	contracted_article			n51001006003	εἰς	εἰς	G1519	translation	
+COL 1:6	4	milieu	_	milieu	noun			n51001006003	εἰς	εἰς	G1519	translation	
+COL 1:6	5	de	_	de	preposition			n51001006003	εἰς	εἰς	G1519	translation	
+COL 1:6	6	vous	,_	vous	personal_pronoun			n51001006004	ὑμᾶς	σύ	G4771	translation	group:G08?
+COL 1:6	7	et	_	et	coordinating_conjunction			n51001006006	καὶ	καί	G2532	translation	
+COL 1:6	8	dans	_	dans	preposition			n51001006007	ἐν	ἐν	G1722	translation	
+COL 1:6	9	le	_	le	definite_article			n51001006009	τῷ	ὁ	G3588	translation	
+COL 1:6	10	monde	_	monde	noun			n51001006010	κόσμῳ	κόσμος	G2889	translation	
+COL 1:6	11	entier	_;_	entier	adjective			n51001006008	παντὶ	πᾶς	G3956	translation	
+COL 1:6	12	il	_	il	personal_pronoun			n51001006011	ἐστὶν	εἰμί	G1510	subject	
+COL 1:6	13	porte	_	porter	verb	13	porter des fruits	n51001006012	καρποφορούμενον	καρποφορέω	G2592	translation	
+COL 1:6	14	des	_	des	indefinite_article	13	porter des fruits	n51001006012	καρποφορούμενον	καρποφορέω	G2592	translation	
+COL 1:6	15	fruits	,_	fruit	noun	13	porter des fruits	n51001006012	καρποφορούμενον	καρποφορέω	G2592	translation	
+COL 1:6	16	et	_	et	coordinating_conjunction			n51001006013	καὶ	καί	G2532	translation	
+COL 1:6	17	il	_	il	personal_pronoun			n51001006014	αὐξανόμενον	αὐξάνω	G837	subject	
+COL 1:6	18	va	_	aller	verb	18	aller grandissant	n51001006014	αὐξανόμενον	αὐξάνω	G837	translation	
+COL 1:6	19	grandissant	,_	grandir	verb	18	aller grandissant	n51001006014	αὐξανόμενον	αὐξάνω	G837	translation	
+COL 1:6	20	comme	_	comme	subordinating_conjunction			n51001006015	καθὼς	καθώς	G2531	translation	
+COL 1:6	21	c	’	ce	demonstrative_pronoun								
+COL 1:6	22	est	_	être	verb								
+COL 1:6	23	aussi	_	aussi	adverb			n51001006016	καὶ	καί	G2532	translation	
+COL 1:6	24	le	_	le	definite_article								
+COL 1:6	25	cas	_	cas	noun								
+COL 1:6	26	parmi	_	parmi	preposition			n51001006017	ἐν	ἐν	G1722	translation	
+COL 1:6	27	vous	,_	vous	personal_pronoun			n51001006018	ὑμῖν	σύ	G4771	translation	group:G08?
+COL 1:6	28	depuis	_	depuis	preposition			n51001006019	ἀφ’	ἀπό	G575	translation	
+COL 1:6	29	le	_	le	definite_article								
+COL 1:6	30	jour	_	jour	noun			n51001006021	ἡμέρας	ἡμέρα	G2250	translation	object:O:6.5.5
+COL 1:6	31	où	_	où	relative_pronoun			n51001006020	ἧς	ὅς	G3739	translation	
+COL 1:6	32	vous	_	vous	personal_pronoun			n51001006022	ἠκούσατε	ἀκούω	G191	subject	group:G08?
+COL 1:6	33	avez	_	avoir	auxiliary			n51001006022	ἠκούσατε	ἀκούω	G191	auxiliary	
+COL 1:6	34	entendu	_	entendre	verb			n51001006022	ἠκούσατε	ἀκούω	G191	translation	
+COL 1:6	35	et	_	et	coordinating_conjunction			n51001006023	καὶ	καί	G2532	translation	
+COL 1:6	36	connu	_	connaître	verb			n51001006024	ἐπέγνωτε	ἐπιγινώσκω	G1921	translation	
+COL 1:6	37	la	_	le	definite_article			n51001006025	τὴν	ὁ	G3588	translation	
+COL 1:6	38	grâce	_	grâce	noun			n51001006026	χάριν	χάρις	G5485	translation	
+COL 1:6	39	de	_	de	preposition								
+COL 1:6	40	Dieu	_	Dieu	proper_noun			n51001006028	θεοῦ	θεός	G2316	translation	person:BD0001
+COL 1:6	41	conformément	_	conformément	adverb	41	conformément à	n51001006029	ἐν	ἐν	G1722	translation	
+COL 1:6	42	à	_	à	preposition	41	conformément à	n51001006029	ἐν	ἐν	G1722	translation	
+COL 1:6	43	la	_	le	definite_article								
+COL 1:6	44	vérité	,	vérité	noun			n51001006030	ἀληθείᾳ	ἀλήθεια	G225	translation	
+COL 1:7	1	d	’	de	preposition	1	d’après	n51001007001	καθὼς	καθώς	G2531	translation	
+COL 1:7	2	après	_	après	preposition	1	d’après	n51001007001	καθὼς	καθώς	G2531	translation	
+COL 1:7	3	les	_	le	definite_article								
+COL 1:7	4	instructions	_	instruction	noun								
+COL 1:7	5	que	_	que	relative_pronoun								
+COL 1:7	6	vous	_	vous	personal_pronoun			n51001007002	ἐμάθετε	μανθάνω	G3129	subject	group:G08?
+COL 1:7	7	avez	_	avoir	auxiliary			n51001007002	ἐμάθετε	μανθάνω	G3129	auxiliary	
+COL 1:7	8	reçues	_	recevoir	verb			n51001007002	ἐμάθετε	μανθάνω	G3129	translation	
+COL 1:7	9	d’		de	preposition			n51001007003	ἀπὸ	ἀπό	G575	translation	
+COL 1:7	10	Épaphras	,_	Épaphras	proper_noun			n51001007004	Ἐπαφρᾶ	Ἐπαφρᾶς	G1889	translation	person:BP1194
+COL 1:7	11	notre	_	notre	possessive_determiner			n51001007008	ἡμῶν	ἐγώ	G1473	translation	
+COL 1:7	12	bien-aimé	_	bien-aimé	noun			n51001007006	ἀγαπητοῦ	ἀγαπητός	G27	translation	person:BP1194
+COL 1:7	13	compagnon	_	compagnon	noun	13	compagnon de service	n51001007007	συνδούλου	σύνδουλος	G4889	translation	person:BP1194
+COL 1:7	14	de	_	de	preposition	13	compagnon de service	n51001007007	συνδούλου	σύνδουλος	G4889	translation	
+COL 1:7	15	service	,_	service	noun	13	compagnon de service	n51001007007	συνδούλου	σύνδουλος	G4889	translation	person:BP1194
+COL 1:7	16	qui	_	qui	relative_pronoun			n51001007009	ὅς	ὅς	G3739	translation	person:BP1194
+COL 1:7	17	est	_	être	verb			n51001007010	ἐστιν	εἰμί	G1510	translation	
+COL 1:7	18	pour	_	pour	preposition			n51001007012	ὑπὲρ	ὑπέρ	G5228	translation	
+COL 1:7	19	vous	_	vous	personal_pronoun								group:G08?
+COL 1:7	20	un	_	un	indefinite_article								
+COL 1:7	21	fidèle	_	fidèle	adjective			n51001007011	πιστὸς	πιστός	G4103	translation	
+COL 1:7	22	ministre	_	ministre	noun			n51001007014	διάκονος	διάκονος	G1249	translation	person:BP1194
+COL 1:7	23	de	_	de	preposition								
+COL 1:7	24	Christ	,	christ	noun			n51001007016	Χριστοῦ	Χριστός	G5547	translation	person:BD0002
+COL 1:8	1	et	_	et	coordinating_conjunction			n51001008002	καὶ	καί	G2532	translation	
+COL 1:8	2	qui	_	qui	relative_pronoun			n51001008001	ὁ	ὁ	G3588	translation	person:BP1194
+COL 1:8	3	nous	_	nous	personal_pronoun			n51001008004	ἡμῖν	ἐγώ	G1473	translation	
+COL 1:8	4	a	_	avoir	auxiliary			n51001008003	δηλώσας	δηλόω	G1213	auxiliary	
+COL 1:8	5	appris	_	apprendre	verb			n51001008003	δηλώσας	δηλόω	G1213	translation	
+COL 1:8	6	de	_	de	preposition								
+COL 1:8	7	quelle	_	quel	interrogative_determiner								
+COL 1:8	8	charité	_	charité	noun			n51001008007	ἀγάπην	ἀγάπη	G26	translation	
+COL 1:8	9	l	’	le	definite_article								
+COL 1:8	10	Esprit	_	esprit	noun			n51001008009	πνεύματι	πνεῦμα	G4151	translation	object:O:12.1.12
+COL 1:8	11	vous	_	vous	personal_pronoun			n51001008006	ὑμῶν	σύ	G4771	translation	group:G08?
+COL 1:8	12	anime	.	animer	verb								
+COL 1:9	1	C	’	ce	demonstrative_pronoun								
+COL 1:9	2	est	_	être	verb								
+COL 1:9	3	pour	_	pour	preposition			n51001009001	Διὰ	διά	G1223	translation	
+COL 1:9	4	cela	_	cela	demonstrative_pronoun			n51001009002	τοῦτο	οὗτος	G3778	translation	
+COL 1:9	5	que	_	que	subordinating_conjunction								
+COL 1:9	6	nous	_	nous	personal_pronoun			n51001009004	ἡμεῖς	ἐγώ	G1473	translation	
+COL 1:9	7	aussi	,_	aussi	adverb			n51001009003	καὶ	καί	G2532	translation	
+COL 1:9	8	depuis	_	depuis	preposition			n51001009005	ἀφ’	ἀπό	G575	translation	
+COL 1:9	9	le	_	le	definite_article								
+COL 1:9	10	jour	_	jour	noun			n51001009007	ἡμέρας	ἡμέρα	G2250	translation	object:O:6.5.5
+COL 1:9	11	où	_	où	relative_pronoun			n51001009006	ἧς	ὅς	G3739	translation	
+COL 1:9	12	nous	_	nous	personal_pronoun			n51001009008	ἠκούσαμεν	ἀκούω	G191	subject	
+COL 1:9	13	en	_	en	personal_pronoun								
+COL 1:9	14	avons	_	avoir	auxiliary			n51001009008	ἠκούσαμεν	ἀκούω	G191	auxiliary	
+COL 1:9	15	été	_	être	auxiliary			n51001009008	ἠκούσαμεν	ἀκούω	G191	auxiliary	
+COL 1:9	16	informés	,_	informer	verb			n51001009008	ἠκούσαμεν	ἀκούω	G191	translation	
+COL 1:9	17	nous	_	nous	personal_pronoun			n51001009010	παυόμεθα	παύω	G3973	subject	
+COL 1:9	18	ne	_	ne	negation			n51001009009	οὐ	οὐ	G3756	translation	
+COL 1:9	19	cessons	_	cesser	verb			n51001009010	παυόμεθα	παύω	G3973	translation	
+COL 1:9	20	de	_	de	preposition								
+COL 1:9	21	prier	_	prier	verb			n51001009013	προσευχόμενοι	προσεύχομαι	G4336	translation	
+COL 1:9	22	Dieu	_	Dieu	proper_noun								person:BD0001
+COL 1:9	23	pour	_	pour	preposition			n51001009011	ὑπὲρ	ὑπέρ	G5228	translation	
+COL 1:9	24	vous	,_	vous	personal_pronoun			n51001009012	ὑμῶν	σύ	G4771	translation	group:G08?
+COL 1:9	25	et	_	et	coordinating_conjunction			n51001009014	καὶ	καί	G2532	translation	
+COL 1:9	26	de	_	de	preposition								
+COL 1:9	27	demander	_	demander	verb			n51001009015	αἰτούμενοι	αἰτέω	G154	translation	
+COL 1:9	28	que	_	que	subordinating_conjunction			n51001009016	ἵνα	ἵνα	G2443	translation	
+COL 1:9	29	vous	_	vous	personal_pronoun			n51001009017	πληρωθῆτε	πληρόω	G4137	subject	group:G08?
+COL 1:9	30	soyez	_	être	auxiliary			n51001009017	πληρωθῆτε	πληρόω	G4137	auxiliary	
+COL 1:9	31	remplis	_	remplir	verb			n51001009017	πληρωθῆτε	πληρόω	G4137	translation	
+COL 1:9	32	de	_	de	preposition								
+COL 1:9	33	la	_	le	definite_article			n51001009018	τὴν	ὁ	G3588	translation	
+COL 1:9	34	connaissance	_	connaissance	noun			n51001009019	ἐπίγνωσιν	ἐπίγνωσις	G1922	translation	
+COL 1:9	35	de	_	de	preposition								
+COL 1:9	36	sa	_	son	possessive_determiner			n51001009022	αὐτοῦ	αὐτός	G846	translation	person:BD0001
+COL 1:9	37	volonté	,_	volonté	noun			n51001009021	θελήματος	θέλημα	G2307	translation	
+COL 1:9	38	en	_	en	preposition			n51001009023	ἐν	ἐν	G1722	translation	
+COL 1:9	39	toute	_	tout	indefinite_determiner			n51001009024	πάσῃ	πᾶς	G3956	translation	
+COL 1:9	40	sagesse	_	sagesse	noun			n51001009025	σοφίᾳ	σοφία	G4678	translation	
+COL 1:9	41	et	_	et	coordinating_conjunction			n51001009026	καὶ	καί	G2532	translation	
+COL 1:9	42	intelligence	_	intelligence	noun			n51001009027	συνέσει	σύνεσις	G4907	translation	
+COL 1:9	43	spirituelle	,	spirituel	adjective			n51001009028	πνευματικῇ	πνευματικός	G4152	translation	
+COL 1:10	1	pour	_	pour	preposition								
+COL 1:10	2	marcher	_	marcher	verb			n51001010001	περιπατῆσαι	περιπατέω	G4043	translation	
+COL 1:10	3	d	’	de	preposition	3	d’une manière digne	n51001010002	ἀξίως	ἀξίως	G516	translation	
+COL 1:10	4	une	_	un	indefinite_article	3	d’une manière digne	n51001010002	ἀξίως	ἀξίως	G516	translation	
+COL 1:10	5	manière	_	manière	noun	3	d’une manière digne	n51001010002	ἀξίως	ἀξίως	G516	translation	
+COL 1:10	6	digne	_	digne	adjective	3	d’une manière digne	n51001010002	ἀξίως	ἀξίως	G516	translation	
+COL 1:10	7	du	_	du	contracted_article								
+COL 1:10	8	Seigneur	_	seigneur	noun			n51001010004	κυρίου	κύριος	G2962	translation	person:BD0002
+COL 1:10	9	et	_	et	coordinating_conjunction								
+COL 1:10	10	lui	_	lui	personal_pronoun								person:BD0002
+COL 1:10	11	être	_	être	verb								
+COL 1:10	12	entièrement	_	entièrement	adverb			n51001010006	πᾶσαν	πᾶς	G3956	translation	
+COL 1:10	13	agréables	,_	agréable	adjective			n51001010007	ἀρεσκείαν	ἀρεσκεία	G699	translation	
+COL 1:10	14	portant	_	porter	verb	14	porter des fruits	n51001010012	καρποφοροῦντες	καρποφορέω	G2592	translation	
+COL 1:10	15	des	_	des	indefinite_article	14	porter des fruits	n51001010012	καρποφοροῦντες	καρποφορέω	G2592	translation	
+COL 1:10	16	fruits	_	fruit	noun	14	porter des fruits	n51001010012	καρποφοροῦντες	καρποφορέω	G2592	translation	
+COL 1:10	17	en	_	en	preposition			n51001010008	ἐν	ἐν	G1722	translation	
+COL 1:10	18	toutes	_	tout	indefinite_determiner	18	toute sorte de	n51001010009	παντὶ	πᾶς	G3956	translation	
+COL 1:10	19	sortes	_	sorte	noun	18	toute sorte de	n51001010009	παντὶ	πᾶς	G3956	translation	
+COL 1:10	20	de	_	de	preposition	18	toute sorte de	n51001010009	παντὶ	πᾶς	G3956	translation	
+COL 1:10	21	bonnes	_	bon	adjective			n51001010011	ἀγαθῷ	ἀγαθός	G18	translation	
+COL 1:10	22	œuvres	_	œuvre	noun			n51001010010	ἔργῳ	ἔργον	G2041	translation	
+COL 1:10	23	et	_	et	coordinating_conjunction			n51001010013	καὶ	καί	G2532	translation	
+COL 1:10	24	croissant	_	croître	verb			n51001010014	αὐξανόμενοι	αὐξάνω	G837	translation	
+COL 1:10	25	par	_	par	preposition								
+COL 1:10	26	la	_	le	definite_article			n51001010015	τῇ	ὁ	G3588	translation	
+COL 1:10	27	connaissance	_	connaissance	noun			n51001010016	ἐπιγνώσει	ἐπίγνωσις	G1922	translation	
+COL 1:10	28	de	_	de	preposition								
+COL 1:10	29	Dieu	,	Dieu	proper_noun			n51001010018	θεοῦ	θεός	G2316	translation	person:BD0001
+COL 1:11	1	fortifiés	_	fortifier	verb			n51001011004	δυναμούμενοι	δυναμόω	G1412	translation	
+COL 1:11	2	à	_	à	preposition			n51001011001	ἐν	ἐν	G1722	translation	
+COL 1:11	3	tous	_	tout	indefinite_determiner			n51001011002	πάσῃ	πᾶς	G3956	translation	
+COL 1:11	4	égards	_	égard	noun			n51001011002	πάσῃ	πᾶς	G3956	translation	
+COL 1:11	5	par	_	par	preposition			n51001011005	κατὰ	κατά	G2596	translation	
+COL 1:11	6	sa	_	son	possessive_determiner			n51001011010	αὐτοῦ	αὐτός	G846	translation	person:BD0001
+COL 1:11	7	puissance	_	puissance	noun			n51001011007	κράτος	κράτος	G2904	translation	
+COL 1:11	8	glorieuse	,_	glorieux	adjective			n51001011009	δόξης	δόξα	G1391	translation	
+COL 1:11	9	en	_	en	preposition	9	en sorte que	n51001011011	εἰς	εἰς	G1519	translation	
+COL 1:11	10	sorte	_	sorte	noun	9	en sorte que	n51001011011	εἰς	εἰς	G1519	translation	
+COL 1:11	11	que	_	que	subordinating_conjunction	9	en sorte que	n51001011011	εἰς	εἰς	G1519	translation	
+COL 1:11	12	vous	_	vous	personal_pronoun								group:G08?
+COL 1:11	13	soyez	_	être	verb								
+COL 1:11	14	toujours	_	toujours	adverb			n51001011012	πᾶσαν	πᾶς	G3956	translation	
+COL 1:11	15	et	_	et	coordinating_conjunction								
+COL 1:11	16	avec	_	avec	preposition			n51001011016	μετὰ	μετά	G3326	translation	
+COL 1:11	17	joie	_	joie	noun			n51001011017	χαρᾶς	χαρά	G5479	translation	
+COL 1:11	18	persévérants	_	persévérant	noun			n51001011013	ὑπομονὴν	ὑπομονή	G5281	translation	
+COL 1:11	19	et	_	et	coordinating_conjunction			n51001011014	καὶ	καί	G2532	translation	
+COL 1:11	20	patients	.	patient	noun			n51001011015	μακροθυμίαν	μακροθυμία	G3115	translation	
+COL 1:12	1	Rendez	_	rendre	verb			n51001012001	εὐχαριστοῦντες	εὐχαριστέω	G2168	translation	
+COL 1:12	2	grâces	_	grâce	noun			n51001012001	εὐχαριστοῦντες	εὐχαριστέω	G2168	translation	
+COL 1:12	3	au	_	au	contracted_article								
+COL 1:12	4	Père	,_	père	noun			n51001012003	πατρὶ	πατήρ	G3962	translation	person:BD0001
+COL 1:12	5	qui	_	qui	relative_pronoun			n51001012004	τῷ	ὁ	G3588	translation	person:BD0001
+COL 1:12	6	vous	_	vous	personal_pronoun			n51001012006	ὑμᾶς	σύ	G5210	translation	group:G08?
+COL 1:12	7	a	_	avoir	auxiliary			n51001012005	ἱκανώσαντι	ἱκανόω	G2427	translation	
+COL 1:12	8	rendus	_	rendre	verb	8	rendre capable	n51001012005	ἱκανώσαντι	ἱκανόω	G2427	translation	
+COL 1:12	9	capables	_	capable	adjective	8	rendre capable	n51001012005	ἱκανώσαντι	ἱκανόω	G2427	translation	
+COL 1:12	10	d’		de	preposition								
+COL 1:12	11	avoir	_	avoir	verb								
+COL 1:12	12	part	_	part	noun			n51001012009	μερίδα	μερίς	G3310	translation	
+COL 1:12	13	à	_	à	preposition			n51001012007	εἰς	εἰς	G1519	translation	
+COL 1:12	14	l	’	le	definite_article			n51001012010	τοῦ	ὁ	G3588	translation	
+COL 1:12	15	héritage	_	héritage	noun			n51001012011	κλήρου	κλῆρος	G2819	translation	
+COL 1:12	16	des	_	des	contracted_article								
+COL 1:12	17	saints	_	saint	noun			n51001012013	ἁγίων	ἅγιος	G40	translation	group:G31
+COL 1:12	18	dans	_	dans	preposition			n51001012014	ἐν	ἐν	G1722	translation	
+COL 1:12	19	la	_	le	definite_article			n51001012015	τῷ	ὁ	G3588	translation	
+COL 1:12	20	lumière	,	lumière	noun			n51001012016	φωτί	φῶς	G5457	translation	
+COL 1:13	1	qui	_	qui	relative_pronoun			n51001013001	ὃς	ὅς	G3739	translation	person:BD0001
+COL 1:13	2	nous	_	nous	personal_pronoun			n51001013003	ἡμᾶς	ἐγώ	G1473	translation	
+COL 1:13	3	a	_	avoir	auxiliary			n51001013002	ἐρρύσατο	ῥύομαι	G4506	auxiliary	
+COL 1:13	4	délivrés	_	délivrer	verb			n51001013002	ἐρρύσατο	ῥύομαι	G4506	translation	
+COL 1:13	5	de	_	de	preposition			n51001013004	ἐκ	ἐκ	G1537	translation	
+COL 1:13	6	la	_	le	definite_article			n51001013005	τῆς	ὁ	G3588	translation	
+COL 1:13	7	puissance	_	puissance	noun			n51001013006	ἐξουσίας	ἐξουσία	G1849	translation	
+COL 1:13	8	des	_	des	contracted_article			n51001013007	τοῦ	ὁ	G3588	translation	
+COL 1:13	9	ténèbres	_	ténèbre	noun			n51001013008	σκότους	σκότος	G4655	translation	
+COL 1:13	10	et	_	et	coordinating_conjunction			n51001013009	καὶ	καί	G2532	translation	
+COL 1:13	11	nous	_	nous	personal_pronoun								
+COL 1:13	12	a	_	avoir	auxiliary			n51001013010	μετέστησεν	μεθίστημι	G3179	auxiliary	
+COL 1:13	13	transportés	_	transporter	verb			n51001013010	μετέστησεν	μεθίστημι	G3179	translation	
+COL 1:13	14	dans	_	dans	preposition			n51001013011	εἰς	εἰς	G1519	translation	
+COL 1:13	15	le	_	le	definite_article			n51001013012	τὴν	ὁ	G3588	translation	
+COL 1:13	16	royaume	_	royaume	noun			n51001013013	βασιλείαν	βασιλεία	G932	translation	
+COL 1:13	17	du	_	du	contracted_article			n51001013014	τοῦ	ὁ	G3588	translation	
+COL 1:13	18	Fils	_	fils	noun			n51001013015	υἱοῦ	υἱός	G5207	translation	person:BD0002
+COL 1:13	19	de	_	de	preposition								
+COL 1:13	20	son	_	son	possessive_determiner			n51001013018	αὐτοῦ	αὐτός	G846	translation	person:BD0001
+COL 1:13	21	amour	,	amour	noun			n51001013017	ἀγάπης	ἀγάπη	G26	translation	
+COL 1:14	1	en	_	en	preposition			n51001014001	ἐν	ἐν	G1722	translation	
+COL 1:14	2	qui	_	qui	relative_pronoun			n51001014002	ᾧ	ὅς	G3739	translation	person:BD0002
+COL 1:14	3	nous	_	nous	personal_pronoun			n51001014003	ἔχομεν	ἔχω	G2192	subject	
+COL 1:14	4	avons	_	avoir	verb			n51001014003	ἔχομεν	ἔχω	G2192	translation	
+COL 1:14	5	la	_	le	definite_article			n51001014004	τὴν	ὁ	G3588	translation	
+COL 1:14	6	rédemption	,_	rédemption	noun			n51001014005	ἀπολύτρωσιν	ἀπολύτρωσις	G629	translation	
+COL 1:14	7	la	_	le	definite_article			n51001014006	τὴν	ὁ	G3588	translation	
+COL 1:14	8	rémission	_	rémission	noun			n51001014007	ἄφεσιν	ἄφεσις	G859	translation	
+COL 1:14	9	des	_	des	contracted_article			n51001014008	τῶν	ὁ	G3588	translation	
+COL 1:14	10	péchés	.	péché	noun			n51001014009	ἁμαρτιῶν	ἁμαρτία	G266	translation	
+COL 1:15	1	Il	_	il	personal_pronoun			n51001015001	ὅς	ὅς	G3739	translation	person:BD0002
+COL 1:15	2	est	_	être	verb			n51001015002	ἐστιν	εἰμί	G1510	translation	
+COL 1:15	3	l	’	le	definite_article								
+COL 1:15	4	image	_	image	noun			n51001015003	εἰκὼν	εἰκών	G1504	translation	
+COL 1:15	5	du	_	du	contracted_article								
+COL 1:15	6	Dieu	_	Dieu	proper_noun			n51001015005	θεοῦ	θεός	G2316	translation	person:BD0001
+COL 1:15	7	invisible	,_	invisible	adjective			n51001015007	ἀοράτου	ἀόρατος	G517	translation	
+COL 1:15	8	le	_	le	definite_article								
+COL 1:15	9	premier-né	_	premier-né	noun			n51001015008	πρωτότοκος	πρωτότοκος	G4416	translation	
+COL 1:15	10	de	_	de	preposition								
+COL 1:15	11	toute	_	tout	indefinite_determiner			n51001015009	πάσης	πᾶς	G3956	translation	
+COL 1:15	12	la	_	le	definite_article								
+COL 1:15	13	création	.	création	noun			n51001015010	κτίσεως	κτίσις	G2937	translation	
+COL 1:16	1	Car	_	car	coordinating_conjunction			n51001016001	ὅτι	ὅτι	G3754	translation	
+COL 1:16	2	en	_	en	preposition			n51001016002	ἐν	ἐν	G1722	translation	
+COL 1:16	3	lui	_	lui	personal_pronoun			n51001016003	αὐτῷ	αὐτός	G846	translation	person:BD0002
+COL 1:16	4	ont	_	avoir	auxiliary			n51001016004	ἐκτίσθη	κτίζω	G2936	auxiliary	
+COL 1:16	5	été	_	être	auxiliary			n51001016004	ἐκτίσθη	κτίζω	G2936	auxiliary	
+COL 1:16	6	créées	_	créer	verb			n51001016004	ἐκτίσθη	κτίζω	G2936	translation	
+COL 1:16	7	toutes	_	tout	indefinite_determiner			n51001016006	πάντα	πᾶς	G3956	translation	
+COL 1:16	8	les	_	le	definite_article			n51001016005	τὰ	ὁ	G3588	translation	
+COL 1:16	9	choses	_	chose	noun			n51001016006	πάντα	πᾶς	G3956	translation	
+COL 1:16	10	qui	_	qui	relative_pronoun								
+COL 1:16	11	sont	_	être	verb								
+COL 1:16	12	dans	_	dans	preposition			n51001016007	ἐν	ἐν	G1722	translation	
+COL 1:16	13	les	_	le	definite_article			n51001016008	τοῖς	ὁ	G3588	translation	
+COL 1:16	14	cieux	_	cieux	noun			n51001016009	οὐρανοῖς	οὐρανός	G3772	translation	
+COL 1:16	15	et	_	et	coordinating_conjunction			n51001016010	καὶ	καί	G2532	translation	
+COL 1:16	16	sur	_	sur	preposition			n51001016011	ἐπὶ	ἐπί	G1909	translation	
+COL 1:16	17	la	_	le	definite_article			n51001016012	τῆς	ὁ	G3588	translation	
+COL 1:16	18	terre	,_	terre	noun			n51001016013	γῆς	γῆ	G1093	translation	
+COL 1:16	19	les	_	le	definite_article			n51001016014	τὰ	ὁ	G3588	translation	
+COL 1:16	20	visibles	_	visible	adjective			n51001016015	ὁρατὰ	ὁρατός	G3707	translation	
+COL 1:16	21	et	_	et	coordinating_conjunction			n51001016016	καὶ	καί	G2532	translation	
+COL 1:16	22	les	_	le	definite_article			n51001016017	τὰ	ὁ	G3588	translation	
+COL 1:16	23	invisibles	,_	invisible	adjective			n51001016018	ἀόρατα	ἀόρατος	G517	translation	
+COL 1:16	24	trônes	,_	trône	noun			n51001016020	θρόνοι	θρόνος	G2362	translation	
+COL 1:16	25	dignités	,_	dignité	noun			n51001016022	κυριότητες	κυριότης	G2963	translation	
+COL 1:16	26	dominations	,_	domination	noun			n51001016024	ἀρχαὶ	ἀρχή	G746	translation	
+COL 1:16	27	autorités	._	autorité	noun			n51001016026	ἐξουσίαι	ἐξουσία	G1849	translation	
+COL 1:16	28	Tout	_	tout	indefinite_pronoun			n51001016028	πάντα	πᾶς	G3956	translation	
+COL 1:16	29	a	_	avoir	auxiliary			n51001016034	ἔκτισται	κτίζω	G2936	auxiliary	
+COL 1:16	30	été	_	être	auxiliary			n51001016034	ἔκτισται	κτίζω	G2936	auxiliary	
+COL 1:16	31	créé	_	créer	verb			n51001016034	ἔκτισται	κτίζω	G2936	translation	
+COL 1:16	32	par	_	par	preposition			n51001016029	δι’	διά	G1223	translation	
+COL 1:16	33	lui	_	lui	personal_pronoun			n51001016030	αὐτοῦ	αὐτός	G846	translation	person:BD0002
+COL 1:16	34	et	_	et	coordinating_conjunction			n51001016031	καὶ	καί	G2532	translation	
+COL 1:16	35	pour	_	pour	preposition			n51001016032	εἰς	εἰς	G1519	translation	
+COL 1:16	36	lui	.	lui	personal_pronoun			n51001016033	αὐτὸν	αὐτός	G846	translation	person:BD0002
+COL 1:17	1	Il	_	il	personal_pronoun			n51001017002	αὐτός	αὐτός	G846	translation	person:BD0002
+COL 1:17	2	est	_	être	verb			n51001017003	ἐστιν	εἰμί	G1510	translation	
+COL 1:17	3	avant	_	avant	preposition			n51001017004	πρὸ	πρό	G4253	translation	
+COL 1:17	4	toutes	_	tout	indefinite_determiner			n51001017005	πάντων	πᾶς	G3956	translation	
+COL 1:17	5	choses	,_	chose	noun			n51001017005	πάντων	πᾶς	G3956	translation	
+COL 1:17	6	et	_	et	coordinating_conjunction			n51001017006	καὶ	καί	G2532	translation	
+COL 1:17	7	toutes	_	tout	indefinite_determiner			n51001017008	πάντα	πᾶς	G3956	translation	
+COL 1:17	8	choses	_	chose	noun			n51001017008	πάντα	πᾶς	G3956	translation	
+COL 1:17	9	subsistent	_	subsister	verb			n51001017011	συνέστηκεν	συνίστημι	G4921	translation	
+COL 1:17	10	en	_	en	preposition			n51001017009	ἐν	ἐν	G1722	translation	
+COL 1:17	11	lui	.	lui	personal_pronoun			n51001017010	αὐτῷ	αὐτός	G846	translation	person:BD0002
+COL 1:18	1	Il	_	il	personal_pronoun			n51001018002	αὐτός	αὐτός	G846	translation	person:BD0002
+COL 1:18	2	est	_	être	verb			n51001018003	ἐστιν	εἰμί	G1510	translation	
+COL 1:18	3	la	_	le	definite_article			n51001018004	ἡ	ὁ	G3588	translation	
+COL 1:18	4	tête	_	tête	noun			n51001018005	κεφαλὴ	κεφαλή	G2776	translation	
+COL 1:18	5	du	_	du	contracted_article								
+COL 1:18	6	corps	_	corps	noun			n51001018007	σώματος	σῶμα	G4983	translation	
+COL 1:18	7	de	_	de	preposition								
+COL 1:18	8	l	’	le	definite_article			n51001018008	τῆς	ὁ	G3588	translation	
+COL 1:18	9	Église	_;_	église	noun			n51001018009	ἐκκλησίας	ἐκκλησία	G1577	translation	group:G30?|object:O:2.2.10
+COL 1:18	10	il	_	il	personal_pronoun			n51001018010	ὅς	ὅς	G3739	translation	person:BD0002
+COL 1:18	11	est	_	être	verb			n51001018011	ἐστιν	εἰμί	G1510	translation	
+COL 1:18	12	le	_	le	definite_article								
+COL 1:18	13	commencement	,_	commencement	noun			n51001018012	ἀρχή	ἀρχή	G746	translation	
+COL 1:18	14	le	_	le	definite_article								
+COL 1:18	15	premier-né	_	premier-né	noun			n51001018013	πρωτότοκος	πρωτότοκος	G4416	translation	
+COL 1:18	16	d	’	de	preposition	16	d’entre	n51001018014	ἐκ	ἐκ	G1537	translation	
+COL 1:18	17	entre	_	entre	preposition	16	d’entre	n51001018014	ἐκ	ἐκ	G1537	translation	
+COL 1:18	18	les	_	le	definite_article			n51001018015	τῶν	ὁ	G3588	translation	
+COL 1:18	19	morts	,_	mort	noun			n51001018016	νεκρῶν	νεκρός	G3498	translation	
+COL 1:18	20	afin	_	afin	subordinating_conjunction			n51001018017	ἵνα	ἵνα	G2443	translation	
+COL 1:18	21	d	’	de	preposition			n51001018017	ἵνα	ἵνα	G2443	translation	
+COL 1:18	22	être	_	être	verb			n51001018018	γένηται	γίνομαι	G1096	translation	
+COL 1:18	23	en	_	en	preposition			n51001018019	ἐν	ἐν	G1722	translation	
+COL 1:18	24	tout	_	tout	indefinite_determiner			n51001018020	πᾶσιν	πᾶς	G3956	translation	
+COL 1:18	25	le	_	le	definite_article								
+COL 1:18	26	premier	.	premier	adjective			n51001018022	πρωτεύων	πρωτεύω	G4409	translation	
+COL 1:19	1	Car	_	car	coordinating_conjunction			n51001019001	ὅτι	ὅτι	G3754	translation	
+COL 1:19	2	Dieu	_	Dieu	proper_noun								person:BD0001
+COL 1:19	3	a	_	avoir	auxiliary			n51001019004	εὐδόκησεν	εὐδοκέω	G2106	auxiliary	
+COL 1:19	4	voulu	_	vouloir	verb			n51001019004	εὐδόκησεν	εὐδοκέω	G2106	translation	
+COL 1:19	5	que	_	que	subordinating_conjunction								
+COL 1:19	6	toute	_	tout	indefinite_determiner			n51001019005	πᾶν	πᾶς	G3956	translation	
+COL 1:19	7	plénitude	_	plénitude	noun			n51001019007	πλήρωμα	πλήρωμα	G4138	translation	
+COL 1:19	8	habitât	_	habiter	verb			n51001019008	κατοικῆσαι	κατοικέω	G2730	translation	
+COL 1:19	9	en	_	en	preposition			n51001019002	ἐν	ἐν	G1722	translation	
+COL 1:19	10	lui	_;	lui	personal_pronoun			n51001019003	αὐτῷ	αὐτός	G846	translation	person:BD0002
+COL 1:20	1	il	_	il	personal_pronoun								person:BD0001
+COL 1:20	2	a	_	avoir	auxiliary								
+COL 1:20	3	voulu	_	vouloir	verb								
+COL 1:20	4	par	_	par	preposition			n51001020002	δι’	διά	G1223	translation	
+COL 1:20	5	lui	_	lui	personal_pronoun			n51001020003	αὐτοῦ	αὐτός	G846	translation	person:BD0002
+COL 1:20	6	réconcilier	_	réconcilier	verb			n51001020004	ἀποκαταλλάξαι	ἀποκαταλλάσσω	G604	translation	
+COL 1:20	7	tout	_	tout	indefinite_pronoun			n51001020006	πάντα	πᾶς	G3956	translation	
+COL 1:20	8	avec	_	avec	preposition			n51001020007	εἰς	εἰς	G1519	translation	
+COL 1:20	9	lui-même	,_	lui-même	personal_pronoun			n51001020008	αὐτόν	αὐτός	G846	translation	person:BD0001
+COL 1:20	10	tant	_	tant	adverb			n51001020018	εἴτε	εἴτε	G1535	translation	
+COL 1:20	11	ce	_	ce	demonstrative_pronoun			n51001020019	τὰ	ὁ	G3588	translation	
+COL 1:20	12	qui	_	qui	relative_pronoun								
+COL 1:20	13	est	_	être	verb								
+COL 1:20	14	sur	_	sur	preposition			n51001020020	ἐπὶ	ἐπί	G1909	translation	
+COL 1:20	15	la	_	le	definite_article			n51001020021	τῆς	ὁ	G3588	translation	
+COL 1:20	16	terre	_	terre	noun			n51001020022	γῆς	γῆ	G1093	translation	
+COL 1:20	17	que	_	que	subordinating_conjunction			n51001020023	εἴτε	εἴτε	G1535	translation	
+COL 1:20	18	ce	_	ce	demonstrative_pronoun			n51001020024	τὰ	ὁ	G3588	translation	
+COL 1:20	19	qui	_	qui	relative_pronoun								
+COL 1:20	20	est	_	être	verb								
+COL 1:20	21	dans	_	dans	preposition			n51001020025	ἐν	ἐν	G1722	translation	
+COL 1:20	22	les	_	le	definite_article			n51001020026	τοῖς	ὁ	G3588	translation	
+COL 1:20	23	cieux	,_	cieux	noun			n51001020027	οὐρανοῖς	οὐρανός	G3772	translation	
+COL 1:20	24	en	_	en	preposition								
+COL 1:20	25	faisant	_	faire	verb	25	faire la paix	n51001020009	εἰρηνοποιήσας	εἰρηνοποιέω	G1517	translation	
+COL 1:20	26	la	_	le	definite_article	25	faire la paix	n51001020009	εἰρηνοποιήσας	εἰρηνοποιέω	G1517	translation	
+COL 1:20	27	paix	_	paix	noun	25	faire la paix	n51001020009	εἰρηνοποιήσας	εἰρηνοποιέω	G1517	translation	
+COL 1:20	28	par	_	par	preposition			n51001020016	δι’	διά	G1223	translation	
+COL 1:20	29	lui	,_	lui	personal_pronoun			n51001020017	αὐτοῦ	αὐτός	G846	translation	person:BD0002
+COL 1:20	30	par	_	par	preposition			n51001020010	διὰ	διά	G1223	translation	
+COL 1:20	31	le	_	le	definite_article			n51001020011	τοῦ	ὁ	G3588	translation	
+COL 1:20	32	sang	_	sang	noun			n51001020012	αἵματος	αἷμα	G129	translation	object:O:13.1.53
+COL 1:20	33	de	_	de	preposition								
+COL 1:20	34	sa	_	son	possessive_determiner			n51001020015	αὐτοῦ	αὐτός	G846	translation	person:BD0002
+COL 1:20	35	croix	.	croix	noun			n51001020014	σταυροῦ	σταυρός	G4716	translation	object:Z:3.21.3
+COL 1:21	1	Et	_	et	coordinating_conjunction			n51001021001	καὶ	καί	G2532	translation	
+COL 1:21	2	vous	,_	vous	personal_pronoun			n51001021002	ὑμᾶς	σύ	G4771	translation	group:G08?
+COL 1:21	3	qui	_	qui	relative_pronoun								
+COL 1:21	4	étiez	_	être	verb			n51001021004	ὄντας	εἰμί	G1510	translation	
+COL 1:21	5	autrefois	_	autrefois	adverb			n51001021003	ποτε	ποτέ	G4218	translation	
+COL 1:21	6	étrangers	_	étranger	adjective			n51001021005	ἀπηλλοτριωμένους	ἀπαλλοτριόομαι	G526	translation	
+COL 1:21	7	et	_	et	coordinating_conjunction			n51001021006	καὶ	καί	G2532	translation	
+COL 1:21	8	ennemis	_	ennemi	adjective			n51001021007	ἐχθροὺς	ἐχθρός	G2190	translation	
+COL 1:21	9	par	_	par	preposition								
+COL 1:21	10	vos	_	votre	possessive_determiner								group:G08?
+COL 1:21	11	pensées	_	pensée	noun			n51001021009	διανοίᾳ	διάνοια	G1271	translation	
+COL 1:21	12	et	_	et	coordinating_conjunction								
+COL 1:21	13	par	_	par	preposition			n51001021010	ἐν	ἐν	G1722	translation	
+COL 1:21	14	vos	_	votre	possessive_determiner								group:G08?
+COL 1:21	15	mauvaises	_	mauvais	adjective			n51001021014	πονηροῖς	πονηρός	G4190	translation	
+COL 1:21	16	œuvres	,	œuvre	noun			n51001021012	ἔργοις	ἔργον	G2041	translation	
+COL 1:22	1	il	_	il	personal_pronoun								person:BD0001?
+COL 1:22	2	vous	_	vous	personal_pronoun								group:G08?
+COL 1:22	3	a	_	avoir	auxiliary			n51001022003	ἀποκατηλλάγητε	ἀποκαταλλάσσω	G604	auxiliary	
+COL 1:22	4	maintenant	_	maintenant	adverb			n51001022001	νυνὶ	νυνί	G3570	translation	
+COL 1:22	5	réconciliés	_	réconcilier	verb			n51001022003	ἀποκατηλλάγητε	ἀποκαταλλάσσω	G604	translation	
+COL 1:22	6	par	_	par	preposition			n51001022010	διὰ	διά	G1223	translation	
+COL 1:22	7	sa	_	son	possessive_determiner								person:BD0002
+COL 1:22	8	mort	_	mort	noun			n51001022012	θανάτου	θάνατος	G2288	translation	object:O:13.5.26
+COL 1:22	9	dans	_	dans	preposition			n51001022004	ἐν	ἐν	G1722	translation	
+COL 1:22	10	le	_	le	definite_article			n51001022005	τῷ	ὁ	G3588	translation	
+COL 1:22	11	corps	_	corps	noun			n51001022006	σώματι	σῶμα	G4983	translation	
+COL 1:22	12	de	_	de	preposition								
+COL 1:22	13	sa	_	son	possessive_determiner			n51001022009	αὐτοῦ	αὐτός	G846	translation	person:BD0002
+COL 1:22	14	chair	,_	chair	noun			n51001022008	σαρκὸς	σάρξ	G4561	translation	
+COL 1:22	15	pour	_	pour	preposition								
+COL 1:22	16	vous	_	vous	personal_pronoun			n51001022014	ὑμᾶς	σύ	G4771	translation	group:G08?
+COL 1:22	17	faire	_	faire	verb			n51001022013	παραστῆσαι	παρίστημι	G3936	translation	
+COL 1:22	18	paraître	_	paraître	verb			n51001022013	παραστῆσαι	παρίστημι	G3936	translation	
+COL 1:22	19	devant	_	devant	preposition			n51001022020	κατενώπιον	κατενώπιον	G2714	translation	
+COL 1:22	20	lui	_	lui	personal_pronoun			n51001022021	αὐτοῦ	αὐτός	G846	translation	person:BD0001?
+COL 1:22	21	saints	,_	saint	adjective			n51001022015	ἁγίους	ἅγιος	G40	translation	
+COL 1:22	22	irrépréhensibles	_	irrépréhensible	adjective			n51001022017	ἀμώμους	ἄμωμος	G299	translation	
+COL 1:22	23	et	_	et	coordinating_conjunction			n51001022018	καὶ	καί	G2532	translation	
+COL 1:22	24	sans	_	sans	preposition	24	sans reproche	n51001022019	ἀνεγκλήτους	ἀνέγκλητος	G410	translation	
+COL 1:22	25	reproche	,	reproche	noun	24	sans reproche	n51001022019	ἀνεγκλήτους	ἀνέγκλητος	G410	translation	
+COL 1:23	1	si	_	si	subordinating_conjunction			n51001023001	εἴ	εἰ	G1487	translation	
+COL 1:23	2	du	_	du	contracted_article	2	du moins	n51001023002	γε	γέ	G1065	translation	
+COL 1:23	3	moins	_	moins	adverb	2	du moins	n51001023002	γε	γέ	G1065	translation	
+COL 1:23	4	vous	_	vous	personal_pronoun			n51001023003	ἐπιμένετε	ἐπιμένω	G1961	subject	group:G08?
+COL 1:23	5	demeurez	_	demeurer	verb			n51001023003	ἐπιμένετε	ἐπιμένω	G1961	translation	
+COL 1:23	6	fondés	_	fonder	verb			n51001023006	τεθεμελιωμένοι	θεμελιόω	G2311	translation	
+COL 1:23	7	et	_	et	coordinating_conjunction			n51001023007	καὶ	καί	G2532	translation	
+COL 1:23	8	inébranlables	_	inébranlable	adjective			n51001023008	ἑδραῖοι	ἑδραῖος	G1476	translation	
+COL 1:23	9	dans	_	dans	preposition								
+COL 1:23	10	la	_	le	definite_article			n51001023004	τῇ	ὁ	G3588	translation	
+COL 1:23	11	foi	,_	foi	noun			n51001023005	πίστει	πίστις	G4102	translation	
+COL 1:23	12	sans	_	sans	preposition			n51001023010	μὴ	μή	G3361	translation	
+COL 1:23	13	vous	_	vous	reflexive_pronoun								group:G08?
+COL 1:23	14	détourner	_	détourner	verb			n51001023011	μετακινούμενοι	μετακινέω	G3334	translation	
+COL 1:23	15	de	_	de	preposition			n51001023012	ἀπὸ	ἀπό	G575	translation	
+COL 1:23	16	l	’	le	definite_article			n51001023013	τῆς	ὁ	G3588	translation	
+COL 1:23	17	espérance	_	espérance	noun			n51001023014	ἐλπίδος	ἐλπίς	G1680	translation	
+COL 1:23	18	de	_	de	preposition								
+COL 1:23	19	l	’	le	definite_article			n51001023015	τοῦ	ὁ	G3588	translation	
+COL 1:23	20	Évangile	_	évangile	noun			n51001023016	εὐαγγελίου	εὐαγγέλιον	G2098	translation	
+COL 1:23	21	que	_	que	relative_pronoun			n51001023017	οὗ	ὅς	G3739	translation	
+COL 1:23	22	vous	_	vous	personal_pronoun			n51001023018	ἠκούσατε	ἀκούω	G191	subject	group:G08?
+COL 1:23	23	avez	_	avoir	auxiliary			n51001023018	ἠκούσατε	ἀκούω	G191	auxiliary	
+COL 1:23	24	entendu	,_	entendre	verb			n51001023018	ἠκούσατε	ἀκούω	G191	translation	
+COL 1:23	25	qui	_	qui	interrogative_pronoun			n51001023019	τοῦ	ὁ	G3588	translation	
+COL 1:23	26	a	_	avoir	auxiliary			n51001023020	κηρυχθέντος	κηρύσσω	G2784	auxiliary	
+COL 1:23	27	été	_	être	auxiliary			n51001023020	κηρυχθέντος	κηρύσσω	G2784	auxiliary	
+COL 1:23	28	prêché	_	prêcher	verb			n51001023020	κηρυχθέντος	κηρύσσω	G2784	translation	
+COL 1:23	29	à	_	à	preposition			n51001023021	ἐν	ἐν	G1722	translation	
+COL 1:23	30	toute	_	tout	indefinite_determiner			n51001023022	πάσῃ	πᾶς	G3956	translation	
+COL 1:23	31	créature	_	créature	noun			n51001023023	κτίσει	κτίσις	G2937	translation	
+COL 1:23	32	sous	_	sous	preposition			n51001023025	ὑπὸ	ὑπό	G5259	translation	
+COL 1:23	33	le	_	le	definite_article			n51001023026	τὸν	ὁ	G3588	translation	
+COL 1:23	34	ciel	,_	ciel	noun			n51001023027	οὐρανόν	οὐρανός	G3772	translation	
+COL 1:23	35	et	_	et	coordinating_conjunction								
+COL 1:23	36	dont	_	dont	relative_pronoun			n51001023028	οὗ	ὅς	G3739	translation	
+COL 1:23	37	moi	_	moi	personal_pronoun			n51001023030	ἐγὼ	ἐγώ	G1473	translation	person:BP2474
+COL 1:23	38	Paul	,_	Paul	proper_noun			n51001023031	Παῦλος	Παῦλος	G3972	translation	person:BP2474
+COL 1:23	39	j	’	je	personal_pronoun			n51001023029	ἐγενόμην	γίνομαι	G1096	subject	person:BP2474
+COL 1:23	40	ai	_	avoir	auxiliary			n51001023029	ἐγενόμην	γίνομαι	G1096	auxiliary	
+COL 1:23	41	été	_	être	auxiliary			n51001023029	ἐγενόμην	γίνομαι	G1096	auxiliary	
+COL 1:23	42	fait	_	faire	verb			n51001023029	ἐγενόμην	γίνομαι	G1096	translation	
+COL 1:23	43	ministre	.	ministre	noun			n51001023032	διάκονος	διάκονος	G1249	translation	person:BP2474
+COL 1:24	1	Je	_	je	personal_pronoun			n51001024002	χαίρω	χαίρω	G5463	subject	person:BP2474
+COL 1:24	2	me	_	me	reflexive_pronoun								person:BP2474
+COL 1:24	3	réjouis	_	réjouir	verb			n51001024002	χαίρω	χαίρω	G5463	translation	
+COL 1:24	4	maintenant	_	maintenant	adverb			n51001024001	Νῦν	νῦν	G3568	translation	
+COL 1:24	5	dans	_	dans	preposition			n51001024003	ἐν	ἐν	G1722	translation	
+COL 1:24	6	mes	_	mon	possessive_determiner								person:BP2474
+COL 1:24	7	souffrances	_	souffrance	noun			n51001024005	παθήμασιν	πάθημα	G3804	translation	
+COL 1:24	8	pour	_	pour	preposition			n51001024006	ὑπὲρ	ὑπέρ	G5228	translation	
+COL 1:24	9	vous	_;_	vous	personal_pronoun			n51001024007	ὑμῶν	σύ	G4771	translation	group:G08?
+COL 1:24	10	et	_	et	coordinating_conjunction			n51001024008	καὶ	καί	G2532	translation	
+COL 1:24	11	ce	_	ce	demonstrative_pronoun			n51001024010	τὰ	ὁ	G3588	translation	
+COL 1:24	12	qui	_	qui	relative_pronoun								
+COL 1:24	13	manque	_	manquer	verb			n51001024011	ὑστερήματα	ὑστέρημα	G5303	translation	
+COL 1:24	14	aux	_	au	contracted_article			n51001024012	τῶν	ὁ	G3588	translation	
+COL 1:24	15	souffrances	_	souffrance	noun			n51001024013	θλίψεων	θλῖψις	G2347	translation	
+COL 1:24	16	de	_	de	preposition								
+COL 1:24	17	Christ	,_	christ	noun			n51001024015	Χριστοῦ	Χριστός	G5547	translation	person:BD0002
+COL 1:24	18	je	_	je	personal_pronoun			n51001024009	ἀνταναπληρῶ	ἀνταναπληρόω	G466	subject	person:BP2474
+COL 1:24	19	l	’	le	personal_pronoun								
+COL 1:24	20	achève	_	achever	verb			n51001024009	ἀνταναπληρῶ	ἀνταναπληρόω	G466	translation	
+COL 1:24	21	en	_	en	preposition			n51001024016	ἐν	ἐν	G1722	translation	
+COL 1:24	22	ma	_	mon	possessive_determiner			n51001024019	μου	ἐγώ	G1473	translation	person:BP2474
+COL 1:24	23	chair	,_	chair	noun			n51001024018	σαρκί	σάρξ	G4561	translation	
+COL 1:24	24	pour	_	pour	preposition			n51001024020	ὑπὲρ	ὑπέρ	G5228	translation	
+COL 1:24	25	son	_	son	possessive_determiner			n51001024023	αὐτοῦ	αὐτός	G846	translation	person:BD0002
+COL 1:24	26	corps	,_	corps	noun			n51001024022	σώματος	σῶμα	G4983	translation	
+COL 1:24	27	qui	_	qui	relative_pronoun			n51001024024	ὅ	ὅς	G3739	translation	
+COL 1:24	28	est	_	être	verb			n51001024025	ἐστιν	εἰμί	G1510	translation	
+COL 1:24	29	l’		le	definite_article			n51001024026	ἡ	ὁ	G3588	translation	
+COL 1:24	30	Église	.	église	noun			n51001024027	ἐκκλησία	ἐκκλησία	G1577	translation	group:G30?|object:O:2.2.10
+COL 1:25	1	C	’	ce	demonstrative_pronoun								
+COL 1:25	2	est	_	être	verb								
+COL 1:25	3	d	’	de	preposition								
+COL 1:25	4	elle	_	elle	personal_pronoun			n51001025001	ἧς	ὅς	G3739	translation	
+COL 1:25	5	que	_	que	subordinating_conjunction								
+COL 1:25	6	j’		je	personal_pronoun			n51001025003	ἐγὼ	ἐγώ	G1473	translation	person:BP2474
+COL 1:25	7	ai	_	avoir	auxiliary			n51001025002	ἐγενόμην	γίνομαι	G1096	auxiliary	
+COL 1:25	8	été	_	être	auxiliary			n51001025002	ἐγενόμην	γίνομαι	G1096	auxiliary	
+COL 1:25	9	fait	_	faire	verb			n51001025002	ἐγενόμην	γίνομαι	G1096	translation	
+COL 1:25	10	ministre	,_	ministre	noun			n51001025004	διάκονος	διάκονος	G1249	translation	person:BP2474
+COL 1:25	11	selon	_	selon	preposition			n51001025005	κατὰ	κατά	G2596	translation	
+COL 1:25	12	la	_	le	definite_article			n51001025006	τὴν	ὁ	G3588	translation	
+COL 1:25	13	charge	_	charge	noun			n51001025007	οἰκονομίαν	οἰκονομία	G3622	translation	
+COL 1:25	14	que	_	que	subordinating_conjunction			n51001025010	τὴν	ὁ	G3588	translation	
+COL 1:25	15	Dieu	_	Dieu	proper_noun			n51001025009	θεοῦ	θεός	G2316	translation	person:BD0001
+COL 1:25	16	m’		me	personal_pronoun			n51001025012	μοι	ἐγώ	G1473	translation	person:BP2474
+COL 1:25	17	a	_	avoir	auxiliary			n51001025011	δοθεῖσάν	δίδωμι	G1325	auxiliary	
+COL 1:25	18	donnée	_	donner	verb			n51001025011	δοθεῖσάν	δίδωμι	G1325	translation	
+COL 1:25	19	auprès	_	auprès	preposition			n51001025013	εἰς	εἰς	G1519	translation	
+COL 1:25	20	de	_	de	preposition			n51001025013	εἰς	εἰς	G1519	translation	
+COL 1:25	21	vous	,_	vous	personal_pronoun			n51001025014	ὑμᾶς	σύ	G4771	translation	group:G08?
+COL 1:25	22	afin	_	afin	subordinating_conjunction								
+COL 1:25	23	que	_	que	subordinating_conjunction								
+COL 1:25	24	j	’	je	personal_pronoun								person:BP2474
+COL 1:25	25	annonçasse	_	annoncer	verb	25	annoncer pleinement	n51001025015	πληρῶσαι	πληρόω	G4137	translation	
+COL 1:25	26	pleinement	_	pleinement	adverb	25	annoncer pleinement	n51001025015	πληρῶσαι	πληρόω	G4137	translation	
+COL 1:25	27	la	_	le	definite_article			n51001025016	τὸν	ὁ	G3588	translation	
+COL 1:25	28	parole	_	parole	noun			n51001025017	λόγον	λόγος	G3056	translation	
+COL 1:25	29	de	_	de	preposition								
+COL 1:25	30	Dieu	,	Dieu	proper_noun			n51001025019	θεοῦ	θεός	G2316	translation	person:BD0001
+COL 1:26	1	le	_	le	definite_article			n51001026001	τὸ	ὁ	G3588	translation	
+COL 1:26	2	mystère	_	mystère	noun			n51001026002	μυστήριον	μυστήριον	G3466	translation	
+COL 1:26	3	caché	_	caché	adjective			n51001026004	ἀποκεκρυμμένον	ἀποκρύπτω	G613	translation	
+COL 1:26	4	de	_	de	preposition			n51001026005	ἀπὸ	ἀπό	G575	translation	
+COL 1:26	5	tout	_	tout	indefinite_determiner								
+COL 1:26	6	temps	_	temps	noun			n51001026007	αἰώνων	αἰών	G165	translation	
+COL 1:26	7	et	_	et	coordinating_conjunction			n51001026008	καὶ	καί	G2532	translation	
+COL 1:26	8	dans	_	dans	preposition			n51001026009	ἀπὸ	ἀπό	G575	translation	
+COL 1:26	9	tous	_	tout	indefinite_determiner								
+COL 1:26	10	les	_	le	definite_article			n51001026010	τῶν	ὁ	G3588	translation	
+COL 1:26	11	âges	,_	âge	noun			n51001026011	γενεῶν	γενεά	G1074	translation	
+COL 1:26	12	mais	_	mais	coordinating_conjunction			n51001026013	δὲ	δέ	G1161	translation	
+COL 1:26	13	révélé	_	révéler	verb			n51001026014	ἐφανερώθη	φανερόω	G5319	translation	
+COL 1:26	14	maintenant	_	maintenant	adverb			n51001026012	νῦν	νῦν	G3568	translation	
+COL 1:26	15	à	_	à	preposition								
+COL 1:26	16	ses	_	son	possessive_determiner			n51001026017	αὐτοῦ	αὐτός	G846	translation	person:BD0001
+COL 1:26	17	saints	,	saint	noun			n51001026016	ἁγίοις	ἅγιος	G40	translation	group:G31
+COL 1:27	1	à	_	à	preposition								
+COL 1:27	2	qui	_	qui	interrogative_pronoun			n51001027001	οἷς	ὅς	G3739	translation	
+COL 1:27	3	Dieu	_	Dieu	proper_noun			n51001027004	θεὸς	θεός	G2316	translation	person:BD0001
+COL 1:27	4	a	_	avoir	auxiliary			n51001027002	ἠθέλησεν	θέλω	G2309	auxiliary	
+COL 1:27	5	voulu	_	vouloir	verb			n51001027002	ἠθέλησεν	θέλω	G2309	translation	
+COL 1:27	6	faire	_	faire	verb			n51001027005	γνωρίσαι	γνωρίζω	G1107	translation	
+COL 1:27	7	connaître	_	connaître	verb			n51001027005	γνωρίσαι	γνωρίζω	G1107	translation	
+COL 1:27	8	quelle	_	quel	interrogative_determiner			n51001027006	τί	τίς	G5101	translation	
+COL 1:27	9	est	_	être	verb								
+COL 1:27	10	la	_	le	definite_article			n51001027007	τὸ	ὁ	G3588	translation	
+COL 1:27	11	glorieuse	_	glorieux	adjective			n51001027010	δόξης	δόξα	G1391	translation	
+COL 1:27	12	richesse	_	richesse	noun			n51001027008	πλοῦτος	πλοῦτος	G4149	translation	
+COL 1:27	13	de	_	de	preposition								
+COL 1:27	14	ce	_	ce	demonstrative_determiner			n51001027013	τούτου	οὗτος	G3778	translation	
+COL 1:27	15	mystère	_	mystère	noun			n51001027012	μυστηρίου	μυστήριον	G3466	translation	
+COL 1:27	16	parmi	_	parmi	preposition			n51001027014	ἐν	ἐν	G1722	translation	
+COL 1:27	17	les	_	le	definite_article			n51001027015	τοῖς	ὁ	G3588	translation	
+COL 1:27	18	païens	,_	païen	noun			n51001027016	ἔθνεσιν	ἔθνος	G1484	translation	group:G53
+COL 1:27	19	savoir	_:_	savoir	verb			n51001027017	ὅ	ὅς	G3588	translation	
+COL 1:27	20	Christ	_	christ	noun			n51001027019	Χριστὸς	Χριστός	G5547	translation	person:BD0002
+COL 1:27	21	en	_	en	preposition			n51001027020	ἐν	ἐν	G1722	translation	
+COL 1:27	22	vous	,_	vous	personal_pronoun			n51001027021	ὑμῖν	σύ	G4771	translation	group:G08?
+COL 1:27	23	l’		le	definite_article			n51001027022	ἡ	ὁ	G3588	translation	
+COL 1:27	24	espérance	_	espérance	noun			n51001027023	ἐλπὶς	ἐλπίς	G1680	translation	
+COL 1:27	25	de	_	de	preposition								
+COL 1:27	26	la	_	le	definite_article			n51001027024	τῆς	ὁ	G3588	translation	
+COL 1:27	27	gloire	.	gloire	noun			n51001027025	δόξης	δόξα	G1391	translation	
+COL 1:28	1	C	’	ce	demonstrative_pronoun								
+COL 1:28	2	est	_	être	auxiliary								
+COL 1:28	3	lui	_	lui	personal_pronoun								person:BD0002
+COL 1:28	4	que	_	que	subordinating_conjunction			n51001028001	ὃν	ὅς	G3739	translation	person:BD0002
+COL 1:28	5	nous	_	nous	personal_pronoun			n51001028002	ἡμεῖς	ἐγώ	G1473	translation	
+COL 1:28	6	annonçons	,_	annoncer	verb			n51001028003	καταγγέλλομεν	καταγγέλλω	G2605	translation	
+COL 1:28	7	exhortant	_	exhorter	verb			n51001028004	νουθετοῦντες	νουθετέω	G3560	translation	
+COL 1:28	8	tout	_	tout	indefinite_determiner			n51001028005	πάντα	πᾶς	G3956	translation	
+COL 1:28	9	homme	,_	homme	noun			n51001028006	ἄνθρωπον	ἄνθρωπος	G444	translation	
+COL 1:28	10	et	_	et	coordinating_conjunction			n51001028007	καὶ	καί	G2532	translation	
+COL 1:28	11	instruisant	_	instruire	verb			n51001028008	διδάσκοντες	διδάσκω	G1321	translation	
+COL 1:28	12	tout	_	tout	indefinite_determiner			n51001028009	πάντα	πᾶς	G3956	translation	
+COL 1:28	13	homme	_	homme	noun			n51001028010	ἄνθρωπον	ἄνθρωπος	G444	translation	
+COL 1:28	14	en	_	en	preposition			n51001028011	ἐν	ἐν	G1722	translation	
+COL 1:28	15	toute	_	tout	indefinite_determiner			n51001028012	πάσῃ	πᾶς	G3956	translation	
+COL 1:28	16	sagesse	,_	sagesse	noun			n51001028013	σοφίᾳ	σοφία	G4678	translation	
+COL 1:28	17	afin	_	afin	subordinating_conjunction			n51001028014	ἵνα	ἵνα	G2443	translation	
+COL 1:28	18	de	_	de	preposition			n51001028014	ἵνα	ἵνα	G2443	translation	
+COL 1:28	19	présenter	_	présenter	verb			n51001028015	παραστήσωμεν	παρίστημι	G3936	translation	
+COL 1:28	20	à	_	à	preposition								
+COL 1:28	21	Dieu	_	Dieu	proper_noun								person:BD0001
+COL 1:28	22	tout	_	tout	indefinite_determiner			n51001028016	πάντα	πᾶς	G3956	translation	
+COL 1:28	23	homme	,_	homme	noun			n51001028017	ἄνθρωπον	ἄνθρωπος	G444	translation	
+COL 1:28	24	devenu	_	devenir	verb								
+COL 1:28	25	parfait	_	parfait	noun			n51001028018	τέλειον	τέλειος	G5046	translation	
+COL 1:28	26	en	_	en	preposition			n51001028019	ἐν	ἐν	G1722	translation	
+COL 1:28	27	Christ	.	christ	noun			n51001028020	Χριστῷ	Χριστός	G5547	translation	person:BD0002
+COL 1:29	1	C	’	ce	demonstrative_pronoun								
+COL 1:29	2	est	_	être	verb								
+COL 1:29	3	à	_	à	preposition			n51001029001	εἰς	εἰς	G1519	translation	
+COL 1:29	4	quoi	_	quoi	interrogative_pronoun			n51001029002	ὃ	ὅς	G3739	translation	
+COL 1:29	5	je	_	je	personal_pronoun			n51001029004	κοπιῶ	κοπιάω	G2872	subject	person:BP2474
+COL 1:29	6	travaille	,_	travailler	verb			n51001029004	κοπιῶ	κοπιάω	G2872	translation	
+COL 1:29	7	en	_	en	preposition								
+COL 1:29	8	combattant	_	combattre	verb			n51001029005	ἀγωνιζόμενος	ἀγωνίζομαι	G75	translation	
+COL 1:29	9	avec	_	avec	preposition			n51001029006	κατὰ	κατά	G2596	translation	
+COL 1:29	10	sa	_	son	possessive_determiner			n51001029009	αὐτοῦ	αὐτός	G846	translation	person:BD0002
+COL 1:29	11	force	,_	force	noun			n51001029008	ἐνέργειαν	ἐνέργεια	G1753	translation	
+COL 1:29	12	qui	_	qui	relative_pronoun			n51001029010	τὴν	ὁ	G3588	translation	
+COL 1:29	13	agit	_	agir	verb			n51001029011	ἐνεργουμένην	ἐνεργέω	G1754	translation	
+COL 1:29	14	puissamment	_	puissamment	adverb			n51001029015	δυνάμει	δύναμις	G1411	translation	
+COL 1:29	15	en	_	en	preposition			n51001029012	ἐν	ἐν	G1722	translation	
+COL 1:29	16	moi	.	moi	personal_pronoun			n51001029013	ἐμοὶ	ἐγώ	G1473	translation	person:BP2474
+COL 2:1	1	Je	_	je	personal_pronoun			n51002001001	Θέλω	θέλω	G2309	subject	person:BP2474
+COL 2:1	2	veux	,_	vouloir	verb			n51002001001	Θέλω	θέλω	G2309	translation	
+COL 2:1	3	en	_	en	preposition			n51002001002	γὰρ	γάρ	G1063	translation	
+COL 2:1	4	effet	,_	effet	noun			n51002001002	γὰρ	γάρ	G1063	translation	
+COL 2:1	5	que	_	que	subordinating_conjunction								
+COL 2:1	6	vous	_	vous	personal_pronoun			n51002001003	ὑμᾶς	σύ	G4771	translation	group:G08?
+COL 2:1	7	sachiez	_	savoir	verb			n51002001004	εἰδέναι	οἶδα	G1492	translation	
+COL 2:1	8	combien	_	combien	adverb								
+COL 2:1	9	est	_	être	verb								
+COL 2:1	10	grand	_	grand	adjective			n51002001005	ἡλίκον	ἡλίκος	G2245	translation	
+COL 2:1	11	le	_	le	definite_article								
+COL 2:1	12	combat	_	combat	noun			n51002001006	ἀγῶνα	ἀγών	G73	translation	
+COL 2:1	13	que	_	que	relative_pronoun								
+COL 2:1	14	je	_	je	personal_pronoun			n51002001007	ἔχω	ἔχω	G2192	subject	person:BP2474
+COL 2:1	15	soutiens	_	soutenir	verb			n51002001007	ἔχω	ἔχω	G2192	translation	
+COL 2:1	16	pour	_	pour	preposition			n51002001008	ὑπὲρ	ὑπέρ	G5228	translation	
+COL 2:1	17	vous	,_	vous	personal_pronoun			n51002001009	ὑμῶν	σύ	G4771	translation	group:G08?
+COL 2:1	18	et	_	et	coordinating_conjunction			n51002001010	καὶ	καί	G2532	translation	
+COL 2:1	19	pour	_	pour	preposition								
+COL 2:1	20	ceux	_	ceux	demonstrative_pronoun			n51002001011	τῶν	ὁ	G3588	translation	
+COL 2:1	21	qui	_	qui	relative_pronoun								
+COL 2:1	22	sont	_	être	verb								
+COL 2:1	23	à	_	à	preposition			n51002001012	ἐν	ἐν	G1722	translation	
+COL 2:1	24	Laodicée	,_	Laodicée	proper_noun			n51002001013	Λαοδικείᾳ	Λαοδίκεια	G2993	translation	place:Laodicea
+COL 2:1	25	et	_	et	coordinating_conjunction			n51002001014	καὶ	καί	G2532	translation	
+COL 2:1	26	pour	_	pour	preposition								
+COL 2:1	27	tous	_	tout	indefinite_pronoun			n51002001015	ὅσοι	ὅσος	G3745	translation	
+COL 2:1	28	ceux	_	ceux	demonstrative_pronoun			n51002001015	ὅσοι	ὅσος	G3745	translation	
+COL 2:1	29	qui	_	qui	relative_pronoun			n51002001015	ὅσοι	ὅσος	G3745	translation	
+COL 2:1	30	n	’	ne	negation			n51002001016	οὐχ	οὐ	G3756	translation	
+COL 2:1	31	ont	_	avoir	auxiliary			n51002001017	ἑόρακαν	ὁράω	G3708	auxiliary	
+COL 2:1	32	pas	_	pas	negation			n51002001016	οὐχ	οὐ	G3756	translation	
+COL 2:1	33	vu	_	voir	verb			n51002001017	ἑόρακαν	ὁράω	G3708	translation	
+COL 2:1	34	mon	_	mon	possessive_determiner			n51002001020	μου	ἐγώ	G1473	translation	person:BP2474
+COL 2:1	35	visage	_	visage	noun			n51002001019	πρόσωπόν	πρόσωπον	G4383	translation	
+COL 2:1	36	en	_	en	preposition			n51002001021	ἐν	ἐν	G1722	translation	
+COL 2:1	37	la	_	le	definite_article								
+COL 2:1	38	chair	,	chair	noun			n51002001022	σαρκί	σάρξ	G4561	translation	
+COL 2:2	1	afin	_	afin	subordinating_conjunction			n51002002001	ἵνα	ἵνα	G2443	translation	
+COL 2:2	2	qu’		que	subordinating_conjunction			n51002002001	ἵνα	ἵνα	G2443	translation	
+COL 2:2	3	ils	_	ils	personal_pronoun			n51002002005	αὐτῶν	αὐτός	G846	translation	
+COL 2:2	4	aient	_	avoir	verb								
+COL 2:2	5	le	_	le	definite_article								
+COL 2:2	6	cœur	_	cœur	noun			n51002002004	καρδίαι	καρδία	G2588	translation	
+COL 2:2	7	rempli	_	remplir	verb	7	remplir de consolation	n51002002002	παρακληθῶσιν	παρακαλέω	G3870	translation	
+COL 2:2	8	de	_	de	preposition	7	remplir de consolation	n51002002002	παρακληθῶσιν	παρακαλέω	G3870	translation	
+COL 2:2	9	consolation	,_	consolation	noun	7	remplir de consolation	n51002002002	παρακληθῶσιν	παρακαλέω	G3870	translation	
+COL 2:2	10	qu	’	que	relative_pronoun								
+COL 2:2	11	ils	_	ils	personal_pronoun			n51002002006	συμβιβασθέντες	συμβιβάζω	G4822	subject	
+COL 2:2	12	soient	_	être	auxiliary			n51002002006	συμβιβασθέντες	συμβιβάζω	G4822	auxiliary	
+COL 2:2	13	unis	_	unir	verb			n51002002006	συμβιβασθέντες	συμβιβάζω	G4822	translation	
+COL 2:2	14	dans	_	dans	preposition			n51002002007	ἐν	ἐν	G1722	translation	
+COL 2:2	15	la	_	le	definite_article								
+COL 2:2	16	charité	,_	charité	noun			n51002002008	ἀγάπῃ	ἀγάπη	G26	translation	
+COL 2:2	17	et	_	et	coordinating_conjunction			n51002002009	καὶ	καί	G2532	translation	
+COL 2:2	18	enrichis	_	enrichir	verb			n51002002012	πλοῦτος	πλοῦτος	G4149	translation	
+COL 2:2	19	d’		de	preposition								
+COL 2:2	20	une	_	un	indefinite_article								
+COL 2:2	21	pleine	_	plein	adjective			n51002002014	πληροφορίας	πληροφορία	G4136	translation	
+COL 2:2	22	intelligence	_	intelligence	noun			n51002002016	συνέσεως	σύνεσις	G4907	translation	
+COL 2:2	23	pour	_	pour	preposition			n51002002017	εἰς	εἰς	G1519	translation	
+COL 2:2	24	connaître	_	connaître	verb			n51002002018	ἐπίγνωσιν	ἐπίγνωσις	G1922	translation	
+COL 2:2	25	le	_	le	definite_article			n51002002019	τοῦ	ὁ	G3588	translation	
+COL 2:2	26	mystère	_	mystère	noun			n51002002020	μυστηρίου	μυστήριον	G3466	translation	
+COL 2:2	27	de	_	de	preposition								
+COL 2:2	28	Dieu	,_	Dieu	proper_noun			n51002002022	θεοῦ	θεός	G2316	translation	person:BD0001
+COL 2:2	29	savoir	_	savoir	verb								
+COL 2:2	30	Christ	,	christ	noun			n51002002023	Χριστοῦ	Χριστός	G5547	translation	person:BD0002
+COL 2:3	1	mystère	_	mystère	noun								
+COL 2:3	2	dans	_	dans	preposition			n51002003001	ἐν	ἐν	G1722	translation	
+COL 2:3	3	lequel	_	lequel	relative_pronoun			n51002003002	ᾧ	ὅς	G3739	translation	
+COL 2:3	4	sont	_	être	auxiliary			n51002003003	εἰσιν	εἰμί	G1510	translation	
+COL 2:3	5	cachés	_	cacher	verb			n51002003011	ἀπόκρυφοι	ἀπόκρυφος	G614	translation	
+COL 2:3	6	tous	_	tout	indefinite_determiner			n51002003004	πάντες	πᾶς	G3956	translation	
+COL 2:3	7	les	_	le	definite_article			n51002003005	οἱ	ὁ	G3588	translation	
+COL 2:3	8	trésors	_	trésor	noun			n51002003006	θησαυροὶ	θησαυρός	G2344	translation	
+COL 2:3	9	de	_	de	preposition								
+COL 2:3	10	la	_	le	definite_article			n51002003007	τῆς	ὁ	G3588	translation	
+COL 2:3	11	sagesse	_	sagesse	noun			n51002003008	σοφίας	σοφία	G4678	translation	
+COL 2:3	12	et	_	et	coordinating_conjunction			n51002003009	καὶ	καί	G2532	translation	
+COL 2:3	13	de	_	de	preposition								
+COL 2:3	14	la	_	le	definite_article								
+COL 2:3	15	science	.	science	noun			n51002003010	γνώσεως	γνῶσις	G1108	translation	
+COL 2:4	1	Je	_	je	personal_pronoun			n51002004002	λέγω	λέγω	G3004	subject	person:BP2474
+COL 2:4	2	dis	_	dire	verb			n51002004002	λέγω	λέγω	G3004	translation	
+COL 2:4	3	cela	_	cela	demonstrative_pronoun			n51002004001	τοῦτο	οὗτος	G3778	translation	
+COL 2:4	4	afin	_	afin	subordinating_conjunction			n51002004003	ἵνα	ἵνα	G2443	translation	
+COL 2:4	5	que	_	que	subordinating_conjunction			n51002004003	ἵνα	ἵνα	G2443	translation	
+COL 2:4	6	personne	_	personne	indefinite_pronoun			n51002004004	μηδεὶς	μηδείς	G3367	translation	
+COL 2:4	7	ne	_	ne	negation			n51002004004	μηδεὶς	μηδείς	G3367	translation	
+COL 2:4	8	vous	_	vous	personal_pronoun			n51002004005	ὑμᾶς	σύ	G4771	translation	group:G08?
+COL 2:4	9	trompe	_	tromper	verb			n51002004006	παραλογίζηται	παραλογίζομαι	G3884	translation	
+COL 2:4	10	par	_	par	preposition			n51002004007	ἐν	ἐν	G1722	translation	
+COL 2:4	11	des	_	des	indefinite_article								
+COL 2:4	12	discours	_	discours	noun	12	discours séduisant	n51002004008	πιθανολογίᾳ	πιθανολογία	G4086	translation	
+COL 2:4	13	séduisants	.	séduisant	adjective	12	discours séduisant	n51002004008	πιθανολογίᾳ	πιθανολογία	G4086	translation	
+COL 2:5	1	Car	,_	car	coordinating_conjunction			n51002005002	γὰρ	γάρ	G1063	translation	
+COL 2:5	2	si	_	si	subordinating_conjunction			n51002005001	εἰ	εἰ	G1487	translation	
+COL 2:5	3	je	_	je	personal_pronoun			n51002005006	ἄπειμι	ἄπειμι	G548	subject	person:BP2474
+COL 2:5	4	suis	_	être	verb			n51002005006	ἄπειμι	ἄπειμι	G548	translation	
+COL 2:5	5	absent	_	absent	adjective			n51002005006	ἄπειμι	ἄπειμι	G548	translation	
+COL 2:5	6	de	_	de	preposition								
+COL 2:5	7	corps	,_	corps	noun			n51002005005	σαρκὶ	σάρξ	G4561	translation	
+COL 2:5	8	je	_	je	personal_pronoun			n51002005012	εἰμι	εἰμί	G1510	subject	person:BP2474
+COL 2:5	9	suis	_	être	verb			n51002005012	εἰμι	εἰμί	G1510	translation	
+COL 2:5	10	avec	_	avec	preposition			n51002005010	σὺν	σύν	G4862	translation	
+COL 2:5	11	vous	_	vous	personal_pronoun			n51002005011	ὑμῖν	σύ	G4771	translation	group:G08?
+COL 2:5	12	en	_	en	preposition								
+COL 2:5	13	esprit	,_	esprit	noun			n51002005009	πνεύματι	πνεῦμα	G4151	translation	
+COL 2:5	14	voyant	_	voir	verb			n51002005015	βλέπων	βλέπω	G991	translation	
+COL 2:5	15	avec	_	avec	preposition	15	avec joie	n51002005013	χαίρων	χαίρω	G5463	translation	
+COL 2:5	16	joie	_	joie	noun	15	avec joie	n51002005013	χαίρων	χαίρω	G5463	translation	
+COL 2:5	17	le	_	le	definite_article			n51002005017	τὴν	ὁ	G3588	translation	
+COL 2:5	18	bon	_	bon	adjective								
+COL 2:5	19	ordre	_	ordre	noun			n51002005018	τάξιν	τάξις	G5010	translation	
+COL 2:5	20	qui	_	qui	relative_pronoun								
+COL 2:5	21	règne	_	régner	verb								
+COL 2:5	22	parmi	_	parmi	preposition								
+COL 2:5	23	vous	,_	vous	personal_pronoun			n51002005016	ὑμῶν	σύ	G4771	translation	group:G08?
+COL 2:5	24	et	_	et	coordinating_conjunction			n51002005019	καὶ	καί	G2532	translation	
+COL 2:5	25	la	_	le	definite_article			n51002005020	τὸ	ὁ	G3588	translation	
+COL 2:5	26	fermeté	_	fermeté	noun			n51002005021	στερέωμα	στερέωμα	G4733	translation	
+COL 2:5	27	de	_	de	preposition								
+COL 2:5	28	votre	_	votre	possessive_determiner			n51002005026	ὑμῶν	σύ	G4771	translation	group:G08?
+COL 2:5	29	foi	_	foi	noun			n51002005025	πίστεως	πίστις	G4102	translation	
+COL 2:5	30	en	_	en	preposition			n51002005023	εἰς	εἰς	G1519	translation	
+COL 2:5	31	Christ	.	christ	noun			n51002005024	Χριστὸν	Χριστός	G5547	translation	person:BD0002
+COL 2:6	1	Ainsi	_	ainsi	adverb								
+COL 2:6	2	donc	,_	donc	coordinating_conjunction			n51002006002	οὖν	οὖν	G3767	translation	
+COL 2:6	3	comme	_	comme	subordinating_conjunction			n51002006001	Ὡς	ὡς	G5613	translation	
+COL 2:6	4	vous	_	vous	personal_pronoun			n51002006003	παρελάβετε	παραλαμβάνω	G3880	subject	group:G08?
+COL 2:6	5	avez	_	avoir	auxiliary			n51002006003	παρελάβετε	παραλαμβάνω	G3880	auxiliary	
+COL 2:6	6	reçu	_	recevoir	verb			n51002006003	παρελάβετε	παραλαμβάνω	G3880	translation	
+COL 2:6	7	le	_	le	definite_article			n51002006007	τὸν	ὁ	G3588	translation	
+COL 2:6	8	Seigneur	_	seigneur	noun			n51002006008	κύριον	κύριος	G2962	translation	person:BD0002
+COL 2:6	9	Jésus	-	Jésus	proper_noun			n51002006006	Ἰησοῦν	Ἰησοῦς	G2424	translation	person:BD0002
+COL 2:6	10	Christ	,_	christ	noun			n51002006005	Χριστὸν	Χριστός	G5547	translation	person:BD0002
+COL 2:6	11	marchez	_	marcher	verb			n51002006011	περιπατεῖτε	περιπατέω	G4043	translation	
+COL 2:6	12	en	_	en	preposition			n51002006009	ἐν	ἐν	G1722	translation	
+COL 2:6	13	lui	,	lui	personal_pronoun			n51002006010	αὐτῷ	αὐτός	G846	translation	person:BD0002
+COL 2:7	1	étant	_	être	auxiliary			n51002007001	ἐρριζωμένοι	ῥιζόομαι	G4492	auxiliary	
+COL 2:7	2	enracinés	_	enraciner	verb			n51002007001	ἐρριζωμένοι	ῥιζόομαι	G4492	translation	
+COL 2:7	3	et	_	et	coordinating_conjunction			n51002007002	καὶ	καί	G2532	translation	
+COL 2:7	4	fondés	_	fonder	verb			n51002007003	ἐποικοδομούμενοι	ἐποικοδομέω	G2026	translation	
+COL 2:7	5	en	_	en	preposition			n51002007004	ἐν	ἐν	G1722	translation	
+COL 2:7	6	lui	,_	lui	personal_pronoun			n51002007005	αὐτῷ	αὐτός	G846	translation	person:BD0002
+COL 2:7	7	et	_	et	coordinating_conjunction			n51002007006	καὶ	καί	G2532	translation	
+COL 2:7	8	affermis	_	affermir	verb			n51002007007	βεβαιούμενοι	βεβαιόω	G950	translation	
+COL 2:7	9	par	_	par	preposition								
+COL 2:7	10	la	_	le	definite_article			n51002007008	τῇ	ὁ	G3588	translation	
+COL 2:7	11	foi	,_	foi	noun			n51002007009	πίστει	πίστις	G4102	translation	
+COL 2:7	12	d	’	de	preposition	12	d’après	n51002007010	καθὼς	καθώς	G2531	translation	
+COL 2:7	13	après	_	après	preposition	12	d’après	n51002007010	καθὼς	καθώς	G2531	translation	
+COL 2:7	14	les	_	le	definite_article								
+COL 2:7	15	instructions	_	instruction	noun								
+COL 2:7	16	qui	_	qui	relative_pronoun								
+COL 2:7	17	vous	_	vous	personal_pronoun								group:G08?
+COL 2:7	18	ont	_	avoir	auxiliary			n51002007011	ἐδιδάχθητε	διδάσκω	G1321	auxiliary	
+COL 2:7	19	été	_	être	auxiliary			n51002007011	ἐδιδάχθητε	διδάσκω	G1321	auxiliary	
+COL 2:7	20	données	,_	donner	verb			n51002007011	ἐδιδάχθητε	διδάσκω	G1321	translation	
+COL 2:7	21	et	_	et	coordinating_conjunction								
+COL 2:7	22	abondez	_	abonder	verb			n51002007012	περισσεύοντες	περισσεύω	G4052	translation	
+COL 2:7	23	en	_	en	preposition			n51002007013	ἐν	ἐν	G1722	translation	
+COL 2:7	24	actions	_	action	noun	24	action de grâces	n51002007014	εὐχαριστίᾳ	εὐχαριστία	G2169	translation	object:O:1.5.4
+COL 2:7	25	de	_	de	preposition	24	action de grâces	n51002007014	εὐχαριστίᾳ	εὐχαριστία	G2169	translation	
+COL 2:7	26	grâces	.	grâce	noun	24	action de grâces	n51002007014	εὐχαριστίᾳ	εὐχαριστία	G2169	translation	
+COL 2:8	1	Prenez	_	prendre	verb			n51002008001	Βλέπετε	βλέπω	G991	translation	
+COL 2:8	2	garde	_	garde	noun			n51002008001	Βλέπετε	βλέπω	G991	translation	
+COL 2:8	3	que	_	que	subordinating_conjunction			n51002008002	μή	μή	G3361	translation	
+COL 2:8	4	personne	_	personne	indefinite_pronoun			n51002008003	τις	τις	G5100	translation	
+COL 2:8	5	ne	_	ne	negation								
+COL 2:8	6	fasse	_	faire	verb			n51002008007	συλαγωγῶν	συλαγωγέω	G4812	translation	
+COL 2:8	7	de	_	de	preposition								
+COL 2:8	8	vous	_	vous	personal_pronoun			n51002008004	ὑμᾶς	σύ	G4771	translation	group:G08?
+COL 2:8	9	sa	_	son	possessive_determiner								
+COL 2:8	10	proie	_	proie	noun			n51002008007	συλαγωγῶν	συλαγωγέω	G4812	translation	
+COL 2:8	11	par	_	par	preposition			n51002008008	διὰ	διά	G1223	translation	
+COL 2:8	12	la	_	le	definite_article			n51002008009	τῆς	ὁ	G3588	translation	
+COL 2:8	13	philosophie	_	philosophie	noun			n51002008010	φιλοσοφίας	φιλοσοφία	G5385	translation	
+COL 2:8	14	et	_	et	coordinating_conjunction			n51002008011	καὶ	καί	G2532	translation	
+COL 2:8	15	par	_	par	preposition								
+COL 2:8	16	une	_	un	indefinite_article								
+COL 2:8	17	vaine	_	vain	adjective			n51002008012	κενῆς	κενός	G2756	translation	
+COL 2:8	18	tromperie	,_	tromperie	noun			n51002008013	ἀπάτης	ἀπάτη	G539	translation	
+COL 2:8	19	s	’	se	reflexive_pronoun								
+COL 2:8	20	appuyant	_	appuyer	verb								
+COL 2:8	21	sur	_	sur	preposition			n51002008014	κατὰ	κατά	G2596	translation	
+COL 2:8	22	la	_	le	definite_article			n51002008015	τὴν	ὁ	G3588	translation	
+COL 2:8	23	tradition	_	tradition	noun			n51002008016	παράδοσιν	παράδοσις	G3862	translation	
+COL 2:8	24	des	_	des	contracted_article			n51002008017	τῶν	ὁ	G3588	translation	
+COL 2:8	25	hommes	,_	homme	noun			n51002008018	ἀνθρώπων	ἄνθρωπος	G444	translation	
+COL 2:8	26	sur	_	sur	preposition			n51002008019	κατὰ	κατά	G2596	translation	
+COL 2:8	27	les	_	le	definite_article			n51002008020	τὰ	ὁ	G3588	translation	
+COL 2:8	28	rudiments	_	rudiment	noun			n51002008021	στοιχεῖα	στοιχεῖον	G4747	translation	
+COL 2:8	29	du	_	du	contracted_article			n51002008022	τοῦ	ὁ	G3588	translation	
+COL 2:8	30	monde	,_	monde	noun			n51002008023	κόσμου	κόσμος	G2889	translation	
+COL 2:8	31	et	_	et	coordinating_conjunction			n51002008024	καὶ	καί	G2532	translation	
+COL 2:8	32	non	_	non	negation			n51002008025	οὐ	οὐ	G3756	translation	
+COL 2:8	33	sur	_	sur	preposition			n51002008026	κατὰ	κατά	G2596	translation	
+COL 2:8	34	Christ	.	christ	noun			n51002008027	Χριστόν	Χριστός	G5547	translation	person:BD0002
+COL 2:9	1	Car	_	car	coordinating_conjunction			n51002009001	ὅτι	ὅτι	G3754	translation	
+COL 2:9	2	en	_	en	preposition			n51002009002	ἐν	ἐν	G1722	translation	
+COL 2:9	3	lui	_	lui	personal_pronoun			n51002009003	αὐτῷ	αὐτός	G846	translation	person:BD0002
+COL 2:9	4	habite	_	habiter	verb			n51002009004	κατοικεῖ	κατοικέω	G2730	translation	
+COL 2:9	5	corporellement	_	corporellement	adverb			n51002009010	σωματικῶς	σωματικῶς	G4985	translation	
+COL 2:9	6	toute	_	tout	indefinite_determiner			n51002009005	πᾶν	πᾶς	G3956	translation	
+COL 2:9	7	la	_	le	definite_article			n51002009006	τὸ	ὁ	G3588	translation	
+COL 2:9	8	plénitude	_	plénitude	noun			n51002009007	πλήρωμα	πλήρωμα	G4138	translation	
+COL 2:9	9	de	_	de	preposition								
+COL 2:9	10	la	_	le	definite_article			n51002009008	τῆς	ὁ	G3588	translation	
+COL 2:9	11	divinité	.	divinité	noun			n51002009009	θεότητος	θεότης	G2320	translation	
+COL 2:10	1	Vous	_	vous	personal_pronoun			n51002010002	ἐστὲ	εἰμί	G1510	subject	group:G08?
+COL 2:10	2	avez	_	avoir	verb			n51002010002	ἐστὲ	εἰμί	G1510	translation	
+COL 2:10	3	tout	_	tout	adverb			n51002010005	πεπληρωμένοι	πληρόω	G4137	translation	
+COL 2:10	4	pleinement	_	pleinement	adverb			n51002010005	πεπληρωμένοι	πληρόω	G4137	translation	
+COL 2:10	5	en	_	en	preposition			n51002010003	ἐν	ἐν	G1722	translation	
+COL 2:10	6	lui	,_	lui	personal_pronoun			n51002010004	αὐτῷ	αὐτός	G846	translation	person:BD0002
+COL 2:10	7	qui	_	qui	relative_pronoun			n51002010006	ὅς	ὅς	G3739	translation	person:BD0002
+COL 2:10	8	est	_	être	verb			n51002010007	ἐστιν	εἰμί	G1510	translation	
+COL 2:10	9	le	_	le	definite_article			n51002010008	ἡ	ὁ	G3588	translation	
+COL 2:10	10	chef	_	chef	noun			n51002010009	κεφαλὴ	κεφαλή	G2776	translation	
+COL 2:10	11	de	_	de	preposition								
+COL 2:10	12	toute	_	tout	indefinite_determiner			n51002010010	πάσης	πᾶς	G3956	translation	
+COL 2:10	13	domination	_	domination	noun			n51002010011	ἀρχῆς	ἀρχή	G746	translation	
+COL 2:10	14	et	_	et	coordinating_conjunction			n51002010012	καὶ	καί	G2532	translation	
+COL 2:10	15	de	_	de	preposition								
+COL 2:10	16	toute	_	tout	indefinite_determiner			n51002010010	πάσης	πᾶς	G3956	translation	
+COL 2:10	17	autorité	.	autorité	noun			n51002010013	ἐξουσίας	ἐξουσία	G1849	translation	
+COL 2:11	1	Et	_	et	coordinating_conjunction			n51002011003	καὶ	καί	G2532	translation	
+COL 2:11	2	c	’	ce	demonstrative_pronoun								
+COL 2:11	3	est	_	être	verb								
+COL 2:11	4	en	_	en	preposition			n51002011001	ἐν	ἐν	G1722	translation	
+COL 2:11	5	lui	_	lui	personal_pronoun			n51002011002	ᾧ	ὅς	G3739	translation	person:BD0002
+COL 2:11	6	que	_	que	subordinating_conjunction								
+COL 2:11	7	vous	_	vous	personal_pronoun			n51002011004	περιετμήθητε	περιτέμνω	G4059	subject	group:G08?
+COL 2:11	8	avez	_	avoir	auxiliary			n51002011004	περιετμήθητε	περιτέμνω	G4059	auxiliary	
+COL 2:11	9	été	_	être	auxiliary			n51002011004	περιετμήθητε	περιτέμνω	G4059	auxiliary	
+COL 2:11	10	circoncis	_	circoncire	verb			n51002011004	περιετμήθητε	περιτέμνω	G4059	translation	
+COL 2:11	11	d	’	de	preposition								
+COL 2:11	12	une	_	un	indefinite_article								
+COL 2:11	13	circoncision	_	circoncision	noun			n51002011005	περιτομῇ	περιτομή	G4061	translation	object:O:1.4.9
+COL 2:11	14	que	_	que	subordinating_conjunction	14	que la main n’a pas faite	n51002011006	ἀχειροποιήτῳ	ἀχειροποίητος	G886	translation	
+COL 2:11	15	la	_	le	definite_article	14	que la main n’a pas faite	n51002011006	ἀχειροποιήτῳ	ἀχειροποίητος	G886	translation	
+COL 2:11	16	main	_	main	noun	14	que la main n’a pas faite	n51002011006	ἀχειροποιήτῳ	ἀχειροποίητος	G886	translation	
+COL 2:11	17	n	’	ne	negation	14	que la main n’a pas faite	n51002011006	ἀχειροποιήτῳ	ἀχειροποίητος	G886	translation	
+COL 2:11	18	a	_	avoir	auxiliary	14	que la main n’a pas faite	n51002011006	ἀχειροποιήτῳ	ἀχειροποίητος	G886	translation	
+COL 2:11	19	pas	_	pas	negation	14	que la main n’a pas faite	n51002011006	ἀχειροποιήτῳ	ἀχειροποίητος	G886	translation	
+COL 2:11	20	faite	,_	faire	verb	14	que la main n’a pas faite	n51002011006	ἀχειροποιήτῳ	ἀχειροποίητος	G886	translation	
+COL 2:11	21	mais	_	mais	coordinating_conjunction								
+COL 2:11	22	de	_	de	preposition			n51002011014	ἐν	ἐν	G1722	translation	
+COL 2:11	23	la	_	le	definite_article			n51002011015	τῇ	ὁ	G3588	translation	
+COL 2:11	24	circoncision	_	circoncision	noun			n51002011016	περιτομῇ	περιτομή	G4061	translation	object:O:1.4.9
+COL 2:11	25	de	_	de	preposition								
+COL 2:11	26	Christ	,_	christ	noun			n51002011018	Χριστοῦ	Χριστός	G5547	translation	person:BD0002
+COL 2:11	27	qui	_	qui	relative_pronoun								
+COL 2:11	28	consiste	_	consister	verb								
+COL 2:11	29	dans	_	dans	preposition			n51002011007	ἐν	ἐν	G1722	translation	
+COL 2:11	30	le	_	le	definite_article			n51002011008	τῇ	ὁ	G3588	translation	
+COL 2:11	31	dépouillement	_	dépouillement	noun			n51002011009	ἀπεκδύσει	ἀπέκδυσις	G555	translation	
+COL 2:11	32	du	_	du	contracted_article								
+COL 2:11	33	corps	_	corps	noun			n51002011011	σώματος	σῶμα	G4983	translation	
+COL 2:11	34	de	_	de	preposition								
+COL 2:11	35	la	_	le	definite_article			n51002011012	τῆς	ὁ	G3588	translation	
+COL 2:11	36	chair	_:	chair	noun			n51002011013	σαρκός	σάρξ	G4561	translation	
+COL 2:12	1	ayant	_	avoir	auxiliary			n51002012001	συνταφέντες	συνθάπτομαι	G4916	auxiliary	
+COL 2:12	2	été	_	être	auxiliary			n51002012001	συνταφέντες	συνθάπτομαι	G4916	auxiliary	
+COL 2:12	3	ensevelis	_	ensevelir	verb			n51002012001	συνταφέντες	συνθάπτομαι	G4916	translation	
+COL 2:12	4	avec	_	avec	preposition			n51002012001	συνταφέντες	συνθάπτομαι	G4916	translation	
+COL 2:12	5	lui	_	lui	personal_pronoun			n51002012002	αὐτῷ	αὐτός	G846	translation	person:BD0002
+COL 2:12	6	par	_	par	preposition			n51002012003	ἐν	ἐν	G1722	translation	
+COL 2:12	7	le	_	le	definite_article			n51002012004	τῷ	ὁ	G3588	translation	
+COL 2:12	8	baptême	,_	baptême	noun			n51002012005	βαπτισμῷ	βαπτισμός	G909	translation	object:O:1.4.16
+COL 2:12	9	vous	_	vous	personal_pronoun			n51002012009	συνηγέρθητε	συνεγείρω	G4891	subject	group:G08?
+COL 2:12	10	êtes	_	être	auxiliary			n51002012009	συνηγέρθητε	συνεγείρω	G4891	auxiliary	
+COL 2:12	11	aussi	_	aussi	adverb			n51002012008	καὶ	καί	G2532	translation	
+COL 2:12	12	ressuscités	_	ressusciter	verb			n51002012009	συνηγέρθητε	συνεγείρω	G4891	translation	
+COL 2:12	13	en	_	en	preposition			n51002012006	ἐν	ἐν	G1722	translation	
+COL 2:12	14	lui	_	lui	personal_pronoun			n51002012007	ᾧ	ὅς	G3739	translation	person:BD0002
+COL 2:12	15	et	_	et	coordinating_conjunction								
+COL 2:12	16	avec	_	avec	preposition								
+COL 2:12	17	lui	,_	lui	personal_pronoun								person:BD0002
+COL 2:12	18	par	_	par	preposition			n51002012010	διὰ	διά	G1223	translation	
+COL 2:12	19	la	_	le	definite_article			n51002012011	τῆς	ὁ	G3588	translation	
+COL 2:12	20	foi	_	foi	noun			n51002012012	πίστεως	πίστις	G4102	translation	
+COL 2:12	21	en	_	en	preposition								
+COL 2:12	22	la	_	le	definite_article			n51002012013	τῆς	ὁ	G3588	translation	
+COL 2:12	23	puissance	_	puissance	noun			n51002012014	ἐνεργείας	ἐνέργεια	G1753	translation	
+COL 2:12	24	de	_	de	preposition								
+COL 2:12	25	Dieu	,_	Dieu	proper_noun			n51002012016	θεοῦ	θεός	G2316	translation	person:BD0001
+COL 2:12	26	qui	_	qui	relative_pronoun			n51002012017	τοῦ	ὁ	G3588	translation	person:BD0001
+COL 2:12	27	l’		le	personal_pronoun			n51002012019	αὐτὸν	αὐτός	G846	translation	person:BD0002
+COL 2:12	28	a	_	avoir	auxiliary			n51002012018	ἐγείραντος	ἐγείρω	G1453	auxiliary	
+COL 2:12	29	ressuscité	_	ressusciter	verb			n51002012018	ἐγείραντος	ἐγείρω	G1453	translation	
+COL 2:12	30	des	_	des	contracted_article			n51002012020	ἐκ	ἐκ	G1537	translation	
+COL 2:12	31	morts	.	mort	noun			n51002012021	νεκρῶν	νεκρός	G3498	translation	
+COL 2:13	1	Vous	_	vous	personal_pronoun			n51002013002	ὑμᾶς	σύ	G4771	translation	group:G08?
+COL 2:13	2	qui	_	qui	relative_pronoun								
+COL 2:13	3	étiez	_	être	verb			n51002013004	ὄντας	εἰμί	G1510	translation	
+COL 2:13	4	morts	_	mort	adjective			n51002013003	νεκροὺς	νεκρός	G3498	translation	
+COL 2:13	5	par	_	par	preposition			n51002013005	ἐν	ἐν	G1722	translation	
+COL 2:13	6	vos	_	votre	possessive_determiner								group:G08?
+COL 2:13	7	offenses	_	offense	noun			n51002013007	παραπτώμασιν	παράπτωμα	G3900	translation	
+COL 2:13	8	et	_	et	coordinating_conjunction			n51002013008	καὶ	καί	G2532	translation	
+COL 2:13	9	par	_	par	preposition								
+COL 2:13	10	l’		le	definite_article			n51002013009	τῇ	ὁ	G3588	translation	
+COL 2:13	11	incirconcision	_	incirconcision	noun			n51002013010	ἀκροβυστίᾳ	ἀκροβυστία	G203	translation	
+COL 2:13	12	de	_	de	preposition								
+COL 2:13	13	votre	_	votre	possessive_determiner			n51002013013	ὑμῶν	σύ	G4771	translation	group:G08?
+COL 2:13	14	chair	,_	chair	noun			n51002013012	σαρκὸς	σάρξ	G4561	translation	
+COL 2:13	15	il	_	il	personal_pronoun			n51002013014	συνεζωοποίησεν	συζωοποιέω	G4806	subject	person:BD0001
+COL 2:13	16	vous	_	vous	personal_pronoun			n51002013015	ὑμᾶς	σύ	G4771	translation	group:G08?
+COL 2:13	17	a	_	avoir	auxiliary			n51002013014	συνεζωοποίησεν	συζωοποιέω	G4806	translation	
+COL 2:13	18	rendus	_	rendre	verb	18	rendre à la vie	n51002013014	συνεζωοποίησεν	συζωοποιέω	G4806	translation	
+COL 2:13	19	à	_	à	preposition	18	rendre à la vie	n51002013014	συνεζωοποίησεν	συζωοποιέω	G4806	translation	
+COL 2:13	20	la	_	le	definite_article	18	rendre à la vie	n51002013014	συνεζωοποίησεν	συζωοποιέω	G4806	translation	
+COL 2:13	21	vie	_	vie	noun	18	rendre à la vie	n51002013014	συνεζωοποίησεν	συζωοποιέω	G4806	translation	
+COL 2:13	22	avec	_	avec	preposition			n51002013016	σὺν	σύν	G4862	translation	
+COL 2:13	23	lui	,_	lui	personal_pronoun			n51002013017	αὐτῷ	αὐτός	G846	translation	person:BD0002
+COL 2:13	24	en	_	en	preposition								
+COL 2:13	25	nous	_	nous	personal_pronoun			n51002013019	ἡμῖν	ἐγώ	G1473	translation	
+COL 2:13	26	faisant	_	faire	verb	26	faire grâce	n51002013018	χαρισάμενος	χαρίζομαι	G5483	translation	
+COL 2:13	27	grâce	_	grâce	noun	26	faire grâce	n51002013018	χαρισάμενος	χαρίζομαι	G5483	translation	
+COL 2:13	28	pour	_	pour	preposition								
+COL 2:13	29	toutes	_	tout	indefinite_determiner			n51002013020	πάντα	πᾶς	G3956	translation	
+COL 2:13	30	nos	_	notre	possessive_determiner								
+COL 2:13	31	offenses	_;	offense	noun			n51002013022	παραπτώματα	παράπτωμα	G3900	translation	
+COL 2:14	1	il	_	il	personal_pronoun			n51002014001	ἐξαλείψας	ἐξαλείφω	G1813	subject	person:BD0001
+COL 2:14	2	a	_	avoir	auxiliary			n51002014001	ἐξαλείψας	ἐξαλείφω	G1813	auxiliary	
+COL 2:14	3	effacé	_	effacer	verb			n51002014001	ἐξαλείψας	ἐξαλείφω	G1813	translation	
+COL 2:14	4	l’		le	definite_article			n51002014002	τὸ	ὁ	G3588	translation	
+COL 2:14	5	acte	_	acte	noun			n51002014005	χειρόγραφον	χειρόγραφον	G5498	translation	
+COL 2:14	6	dont	_	dont	relative_pronoun								
+COL 2:14	7	les	_	le	definite_article			n51002014006	τοῖς	ὁ	G3588	translation	
+COL 2:14	8	ordonnances	_	ordonnance	noun			n51002014007	δόγμασιν	δόγμα	G1378	translation	
+COL 2:14	9	nous	_	nous	personal_pronoun			n51002014004	ἡμῶν	ἐγώ	G1473	translation	
+COL 2:14	10	condamnaient	_	condamner	verb			n51002014003	καθ’	κατά	G2596	translation	
+COL 2:14	11	et	_	et	coordinating_conjunction								
+COL 2:14	12	qui	_	qui	relative_pronoun			n51002014008	ὃ	ὅς	G3739	translation	
+COL 2:14	13	subsistait	_	subsister	verb			n51002014009	ἦν	εἰμί	G1510	translation	
+COL 2:14	14	contre	_	contre	preposition			n51002014010	ὑπεναντίον	ὑπεναντίος	G5227	translation	
+COL 2:14	15	nous	,_	nous	personal_pronoun			n51002014011	ἡμῖν	ἐγώ	G1473	translation	
+COL 2:14	16	et	_	et	coordinating_conjunction			n51002014012	καὶ	καί	G2532	translation	
+COL 2:14	17	il	_	il	personal_pronoun			n51002014014	ἦρκεν	αἴρω	G142	subject	person:BD0001
+COL 2:14	18	l’		le	personal_pronoun			n51002014013	αὐτὸ	αὐτός	G846	translation	
+COL 2:14	19	a	_	avoir	auxiliary			n51002014014	ἦρκεν	αἴρω	G142	auxiliary	
+COL 2:14	20	détruit	_	détruire	verb			n51002014014	ἦρκεν	αἴρω	G142	translation	
+COL 2:14	21	en	_	en	preposition								
+COL 2:14	22	le	_	le	definite_article			n51002014019	αὐτὸ	αὐτός	G846	translation	
+COL 2:14	23	clouant	_	clouer	verb			n51002014018	προσηλώσας	προσηλόω	G4338	translation	
+COL 2:14	24	à	_	à	preposition								
+COL 2:14	25	la	_	le	definite_article			n51002014020	τῷ	ὁ	G3588	translation	
+COL 2:14	26	croix	_;	croix	noun			n51002014021	σταυρῷ	σταυρός	G4716	translation	object:Z:3.21.3
+COL 2:15	1	il	_	il	personal_pronoun			n51002015001	ἀπεκδυσάμενος	ἀπεκδύομαι	G554	subject	person:BD0001
+COL 2:15	2	a	_	avoir	auxiliary			n51002015001	ἀπεκδυσάμενος	ἀπεκδύομαι	G554	auxiliary	
+COL 2:15	3	dépouillé	_	dépouiller	verb			n51002015001	ἀπεκδυσάμενος	ἀπεκδύομαι	G554	translation	
+COL 2:15	4	les	_	le	definite_article			n51002015002	τὰς	ὁ	G3588	translation	
+COL 2:15	5	dominations	_	domination	noun			n51002015003	ἀρχὰς	ἀρχή	G746	translation	
+COL 2:15	6	et	_	et	coordinating_conjunction			n51002015004	καὶ	καί	G2532	translation	
+COL 2:15	7	les	_	le	definite_article			n51002015005	τὰς	ὁ	G3588	translation	
+COL 2:15	8	autorités	,_	autorité	noun			n51002015006	ἐξουσίας	ἐξουσία	G1849	translation	
+COL 2:15	9	et	_	et	coordinating_conjunction								
+COL 2:15	10	les	_	le	personal_pronoun								
+COL 2:15	11	a	_	avoir	auxiliary			n51002015007	ἐδειγμάτισεν	δειγματίζω	G1165	auxiliary	
+COL 2:15	12	livrées	_	livrer	verb			n51002015007	ἐδειγμάτισεν	δειγματίζω	G1165	translation	
+COL 2:15	13	publiquement	_	publiquement	adverb			n51002015009	παρρησίᾳ	παρρησία	G3954	translation	
+COL 2:15	14	en	_	en	preposition	14	en spectacle	n51002015007	ἐδειγμάτισεν	δειγματίζω	G1165	translation	
+COL 2:15	15	spectacle	,_	spectacle	noun	14	en spectacle	n51002015007	ἐδειγμάτισεν	δειγματίζω	G1165	translation	
+COL 2:15	16	en	_	en	preposition								
+COL 2:15	17	triomphant	_	triompher	verb			n51002015010	θριαμβεύσας	θριαμβεύω	G2358	translation	
+COL 2:15	18	d	’	de	preposition								
+COL 2:15	19	elles	_	elles	personal_pronoun			n51002015011	αὐτοὺς	ἑαυτοῦ	G846	translation	
+COL 2:15	20	par	_	par	preposition			n51002015012	ἐν	ἐν	G1722	translation	
+COL 2:15	21	la	_	le	definite_article								
+COL 2:15	22	croix	.	croix	noun			n51002015013	αὐτῷ	αὐτός	G846	translation	object:Z:3.21.3
+COL 2:16	1	Que	_	que	subordinating_conjunction								
+COL 2:16	2	personne	_	personne	noun			n51002016003	τις	τις	G5100	translation	
+COL 2:16	3	donc	_	donc	coordinating_conjunction			n51002016002	οὖν	οὖν	G3767	translation	
+COL 2:16	4	ne	_	ne	negation			n51002016001	Μὴ	μή	G3361	translation	
+COL 2:16	5	vous	_	vous	personal_pronoun			n51002016004	ὑμᾶς	σύ	G4771	translation	group:G08?
+COL 2:16	6	juge	_	juger	verb			n51002016005	κρινέτω	κρίνω	G2919	translation	
+COL 2:16	7	au	_	au	contracted_article			n51002016006	ἐν	ἐν	G1722	translation	
+COL 2:16	8	sujet	_	sujet	noun			n51002016006	ἐν	ἐν	G1722	translation	
+COL 2:16	9	du	_	du	contracted_article			n51002016006	ἐν	ἐν	G1722	translation	
+COL 2:16	10	manger	_	manger	verb			n51002016007	βρώσει	βρῶσις	G1035	translation	
+COL 2:16	11	ou	_	ou	coordinating_conjunction			n51002016008	ἢ	ἤ	G2228	translation	
+COL 2:16	12	du	_	du	contracted_article			n51002016009	ἐν	ἐν	G1722	translation	
+COL 2:16	13	boire	,_	boire	verb			n51002016010	πόσει	πόσις	G4213	translation	
+COL 2:16	14	ou	_	ou	coordinating_conjunction			n51002016011	ἢ	ἤ	G2228	translation	
+COL 2:16	15	au	_	au	contracted_article	15	au sujet de	n51002016012	ἐν	ἐν	G1722	translation	
+COL 2:16	16	sujet	_	sujet	noun	15	au sujet de	n51002016013	μέρει	μέρος	G3313	translation	
+COL 2:16	17	d	’	de	preposition	15	au sujet de	n51002016012	ἐν	ἐν	G1722	translation	
+COL 2:16	18	une	_	un	indefinite_article								
+COL 2:16	19	fête	,_	fête	noun			n51002016014	ἑορτῆς	ἑορτή	G1859	translation	object:O:1.7.3
+COL 2:16	20	d	’	de	preposition								
+COL 2:16	21	une	_	un	indefinite_article								
+COL 2:16	22	nouvelle	_	nouveau	adjective	22	nouvelle lune	n51002016016	νουμηνίας	νουμηνία	G3561	translation	
+COL 2:16	23	lune	,_	lune	noun	22	nouvelle lune	n51002016016	νουμηνίας	νουμηνία	G3561	translation	object:O:1.7.2
+COL 2:16	24	ou	_	ou	coordinating_conjunction			n51002016017	ἢ	ἤ	G2228	translation	
+COL 2:16	25	des	_	des	contracted_article								
+COL 2:16	26	sabbats	_:	sabbat	noun			n51002016018	σαββάτων	σάββατον	G4521	translation	object:O:1.7.1
+COL 2:17	1	c’		ce	demonstrative_pronoun			n51002017001	ἅ	ὅς	G3739	translation	
+COL 2:17	2	était	_	être	verb			n51002017002	ἐστιν	εἰμί	G1510	translation	
+COL 2:17	3	l	’	le	definite_article								
+COL 2:17	4	ombre	_	ombre	noun			n51002017003	σκιὰ	σκιά	G4639	translation	
+COL 2:17	5	des	_	des	contracted_article			n51002017004	τῶν	ὁ	G3588	translation	
+COL 2:17	6	choses	_	chose	noun	6	chose à venir	n51002017005	μελλόντων	μέλλω	G3195	translation	
+COL 2:17	7	à	_	à	preposition	6	chose à venir	n51002017005	μελλόντων	μέλλω	G3195	translation	
+COL 2:17	8	venir	,_	venir	verb	6	chose à venir	n51002017005	μελλόντων	μέλλω	G3195	translation	
+COL 2:17	9	mais	_	mais	coordinating_conjunction			n51002017007	δὲ	δέ	G1161	translation	
+COL 2:17	10	le	_	le	definite_article			n51002017006	τὸ	ὁ	G3588	translation	
+COL 2:17	11	corps	_	corps	noun			n51002017008	σῶμα	σῶμα	G4983	translation	
+COL 2:17	12	est	_	être	verb								
+COL 2:17	13	en	_	en	preposition								
+COL 2:17	14	Christ	.	christ	noun			n51002017010	Χριστοῦ	Χριστός	G5547	translation	person:BD0002
+COL 2:18	1	Qu	’	que	subordinating_conjunction								
+COL 2:18	2	aucun	_	aucun	indefinite_determiner			n51002018001	μηδεὶς	μηδείς	G3367	translation	
+COL 2:18	3	homme	,_	homme	noun			n51002018001	μηδεὶς	μηδείς	G3367	translation	
+COL 2:18	4	sous	_	sous	preposition			n51002018005	ἐν	ἐν	G1722	translation	
+COL 2:18	5	une	_	un	indefinite_article								
+COL 2:18	6	apparence	_	apparence	noun								
+COL 2:18	7	d	’	de	preposition								
+COL 2:18	8	humilité	_	humilité	noun			n51002018006	ταπεινοφροσύνῃ	ταπεινοφροσύνη	G5012	translation	
+COL 2:18	9	et	_	et	coordinating_conjunction			n51002018007	καὶ	καί	G2532	translation	
+COL 2:18	10	par	_	par	preposition								
+COL 2:18	11	un	_	un	indefinite_article								
+COL 2:18	12	culte	_	culte	noun			n51002018008	θρησκείᾳ	θρησκεία	G2356	translation	
+COL 2:18	13	des	_	des	contracted_article								
+COL 2:18	14	anges	,_	ange	noun			n51002018010	ἀγγέλων	ἄγγελος	G32	translation	
+COL 2:18	15	ne	_	ne	negation			n51002018001	μηδεὶς	μηδείς	G3367	translation	
+COL 2:18	16	vous	_	vous	personal_pronoun			n51002018002	ὑμᾶς	σύ	G4771	translation	group:G08?
+COL 2:18	17	ravisse	_	ravir	verb			n51002018003	καταβραβευέτω	καταβραβεύω	G2603	translation	
+COL 2:18	18	à	_	à	preposition								
+COL 2:18	19	son	_	son	possessive_determiner								
+COL 2:18	20	gré	_	gré	noun			n51002018004	θέλων	θέλω	G2309	translation	
+COL 2:18	21	le	_	le	definite_article								
+COL 2:18	22	prix	_	prix	noun	22	prix de la course	n51002018003	καταβραβευέτω	καταβραβεύω	G2603	translation	
+COL 2:18	23	de	_	de	preposition	22	prix de la course	n51002018003	καταβραβευέτω	καταβραβεύω	G2603	translation	
+COL 2:18	24	la	_	le	definite_article	22	prix de la course	n51002018003	καταβραβευέτω	καταβραβεύω	G2603	translation	
+COL 2:18	25	course	,_	course	noun	22	prix de la course	n51002018003	καταβραβευέτω	καταβραβεύω	G2603	translation	
+COL 2:18	26	tandis	_	tandis	adverb								
+COL 2:18	27	qu	’	que	subordinating_conjunction								
+COL 2:18	28	il	_	il	personal_pronoun			n51002018013	ἐμβατεύων	ἐμβατεύω	G1687	subject	
+COL 2:18	29	s	’	se	reflexive_pronoun								
+COL 2:18	30	abandonne	_	abandonner	verb			n51002018013	ἐμβατεύων	ἐμβατεύω	G1687	translation	
+COL 2:18	31	à	_	à	preposition								
+COL 2:18	32	ses	_	son	possessive_determiner								
+COL 2:18	33	visions	_	vision	noun			n51002018012	ἑόρακεν	ὁράω	G3708	translation	
+COL 2:18	34	et	_	et	coordinating_conjunction								
+COL 2:18	35	qu	’	que	subordinating_conjunction								
+COL 2:18	36	il	_	il	personal_pronoun			n51002018015	φυσιούμενος	φυσιόω	G5448	subject	
+COL 2:18	37	est	_	être	auxiliary			n51002018015	φυσιούμενος	φυσιόω	G5448	auxiliary	
+COL 2:18	38	enflé	_	enfler	verb			n51002018015	φυσιούμενος	φυσιόω	G5448	translation	
+COL 2:18	39	d	’	de	preposition								
+COL 2:18	40	un	_	un	indefinite_article								
+COL 2:18	41	vain	_	vain	adjective			n51002018014	εἰκῇ	εἰκῇ	G1500	translation	
+COL 2:18	42	orgueil	_	orgueil	noun			n51002018015	φυσιούμενος	φυσιόω	G5448	translation	
+COL 2:18	43	par	_	par	preposition			n51002018016	ὑπὸ	ὑπό	G5259	translation	
+COL 2:18	44	ses	_	son	possessive_determiner			n51002018021	αὐτοῦ	αὐτός	G846	translation	
+COL 2:18	45	pensées	_	pensée	noun			n51002018018	νοὸς	νοῦς	G3563	translation	
+COL 2:18	46	charnelles	,	charnel	adjective			n51002018020	σαρκὸς	σάρξ	G4561	translation	
+COL 2:19	1	sans	_	sans	preposition			n51002019002	οὐ	οὐ	G3756	translation	
+COL 2:19	2	s	’	se	reflexive_pronoun								
+COL 2:19	3	attacher	_	attacher	verb			n51002019003	κρατῶν	κρατέω	G2902	translation	
+COL 2:19	4	au	_	au	contracted_article								
+COL 2:19	5	chef	,_	chef	noun			n51002019005	κεφαλήν	κεφαλή	G2776	translation	person:BD0002
+COL 2:19	6	dont	_	dont	relative_pronoun			n51002019006	ἐξ	ἐκ	G1537	translation	person:BD0002
+COL 2:19	7	tout	_	tout	indefinite_determiner			n51002019008	πᾶν	πᾶς	G3956	translation	
+COL 2:19	8	le	_	le	definite_article			n51002019009	τὸ	ὁ	G3588	translation	
+COL 2:19	9	corps	,_	corps	noun			n51002019010	σῶμα	σῶμα	G4983	translation	
+COL 2:19	10	assisté	_	assister	verb			n51002019016	ἐπιχορηγούμενον	ἐπιχορηγέω	G2023	translation	
+COL 2:19	11	et	_	et	coordinating_conjunction			n51002019017	καὶ	καί	G2532	translation	
+COL 2:19	12	solidement	_	solidement	adverb								
+COL 2:19	13	assemblé	_	assembler	verb			n51002019018	συμβιβαζόμενον	συμβιβάζω	G4822	translation	
+COL 2:19	14	par	_	par	preposition			n51002019011	διὰ	διά	G1223	translation	
+COL 2:19	15	des	_	des	indefinite_article								
+COL 2:19	16	jointures	_	jointure	noun			n51002019013	ἁφῶν	ἁφή	G860	translation	
+COL 2:19	17	et	_	et	coordinating_conjunction			n51002019014	καὶ	καί	G2532	translation	
+COL 2:19	18	des	_	des	indefinite_article								
+COL 2:19	19	liens	,_	lien	noun			n51002019015	συνδέσμων	σύνδεσμος	G4886	translation	
+COL 2:19	20	tire	_	tirer	verb			n51002019019	αὔξει	αὔξω	G837	translation	
+COL 2:19	21	l	’	le	definite_article			n51002019020	τὴν	ὁ	G3588	translation	
+COL 2:19	22	accroissement	_	accroissement	noun			n51002019021	αὔξησιν	αὔξησις	G838	translation	
+COL 2:19	23	que	_	que	relative_pronoun								
+COL 2:19	24	Dieu	_	Dieu	proper_noun			n51002019023	θεοῦ	θεός	G2316	translation	person:BD0001
+COL 2:19	25	donne	.	donner	verb								
+COL 2:20	1	Si	_	si	subordinating_conjunction			n51002020001	Εἰ	εἰ	G1487	translation	
+COL 2:20	2	vous	_	vous	personal_pronoun			n51002020002	ἀπεθάνετε	ἀποθνῄσκω	G599	subject	group:G08?
+COL 2:20	3	êtes	_	être	auxiliary			n51002020002	ἀπεθάνετε	ἀποθνῄσκω	G599	auxiliary	
+COL 2:20	4	morts	_	mourir	verb			n51002020002	ἀπεθάνετε	ἀποθνῄσκω	G599	translation	
+COL 2:20	5	avec	_	avec	preposition			n51002020003	σὺν	σύν	G4862	translation	
+COL 2:20	6	Christ	_	christ	noun			n51002020004	Χριστῷ	Χριστός	G5547	translation	person:BD0002
+COL 2:20	7	aux	_	au	contracted_article			n51002020005	ἀπὸ	ἀπό	G575	translation	
+COL 2:20	8	rudiments	_	rudiment	noun			n51002020007	στοιχείων	στοιχεῖον	G4747	translation	
+COL 2:20	9	du	_	du	contracted_article								
+COL 2:20	10	monde	,_	monde	noun			n51002020009	κόσμου	κόσμος	G2889	translation	
+COL 2:20	11	pourquoi	,_	pourquoi	adverb			n51002020010	τί	τίς	G5101	translation	
+COL 2:20	12	comme	_	comme	subordinating_conjunction			n51002020011	ὡς	ὡς	G5613	translation	
+COL 2:20	13	si	_	si	subordinating_conjunction			n51002020011	ὡς	ὡς	G5613	translation	
+COL 2:20	14	vous	_	vous	personal_pronoun			n51002020012	ζῶντες	ζάω	G2198	subject	group:G08?
+COL 2:20	15	viviez	_	vivre	verb			n51002020012	ζῶντες	ζάω	G2198	translation	
+COL 2:20	16	dans	_	dans	preposition			n51002020013	ἐν	ἐν	G1722	translation	
+COL 2:20	17	le	_	le	definite_article								
+COL 2:20	18	monde	,_	monde	noun			n51002020014	κόσμῳ	κόσμος	G2889	translation	
+COL 2:20	19	vous	_	vous	personal_pronoun								group:G08?
+COL 2:20	20	impose	-	imposer	verb			n51002020015	δογματίζεσθε	δογματίζομαι	G1379	translation	
+COL 2:20	21	t	-		personal_pronoun								
+COL 2:20	22	on	_	on	personal_pronoun								
+COL 2:20	23	ces	_	ces	demonstrative_determiner								
+COL 2:20	24	préceptes	_:	précepte	noun			n51002020015	δογματίζεσθε	δογματίζομαι	G1379	translation	
+COL 2:21	1	Ne	_	ne	negation			n51002021001	Μὴ	μή	G3361	translation	
+COL 2:21	2	prends	_	prendre	verb			n51002021002	ἅψῃ	ἅπτω	G680	translation	
+COL 2:21	3	pas	_!_	pas	negation			n51002021001	Μὴ	μή	G3361	translation	
+COL 2:21	4	ne	_	ne	negation			n51002021003	μηδὲ	μηδέ	G3366	translation	
+COL 2:21	5	goûte	_	goûter	verb			n51002021004	γεύσῃ	γεύομαι	G1089	translation	
+COL 2:21	6	pas	_!_	pas	negation			n51002021003	μηδὲ	μηδέ	G3366	translation	
+COL 2:21	7	ne	_	ne	negation			n51002021005	μηδὲ	μηδέ	G3366	translation	
+COL 2:21	8	touche	_	toucher	verb			n51002021006	θίγῃς	θιγγάνω	G2345	translation	
+COL 2:21	9	pas	_!	pas	negation			n51002021005	μηδὲ	μηδέ	G3366	translation	
+COL 2:22	1	préceptes	_	précepte	noun								
+COL 2:22	2	qui	_	qui	relative_pronoun			n51002022001	ἅ	ὅς	G3739	translation	
+COL 2:22	3	tous	_	tout	indefinite_pronoun			n51002022003	πάντα	πᾶς	G3956	translation	
+COL 2:22	4	deviennent	_	devenir	verb			n51002022002	ἐστιν	εἰμί	G1510	translation	
+COL 2:22	5	pernicieux	_	pernicieux	adjective			n51002022005	φθορὰν	φθορά	G5356	translation	
+COL 2:22	6	par	_	par	preposition								
+COL 2:22	7	l	’	le	definite_article			n51002022006	τῇ	ὁ	G3588	translation	
+COL 2:22	8	abus	,_	abus	noun			n51002022007	ἀποχρήσει	ἀπόχρησις	G671	translation	
+COL 2:22	9	et	_	et	coordinating_conjunction								
+COL 2:22	10	qui	_	qui	relative_pronoun								
+COL 2:22	11	ne	_	ne	negation								
+COL 2:22	12	sont	_	être	auxiliary								
+COL 2:22	13	fondés	_	fonder	verb								
+COL 2:22	14	que	_	que	subordinating_conjunction								
+COL 2:22	15	sur	_	sur	preposition			n51002022008	κατὰ	κατά	G2596	translation	
+COL 2:22	16	les	_	le	definite_article			n51002022009	τὰ	ὁ	G3588	translation	
+COL 2:22	17	ordonnances	_	ordonnance	noun			n51002022010	ἐντάλματα	ἔνταλμα	G1778	translation	
+COL 2:22	18	et	_	et	coordinating_conjunction			n51002022011	καὶ	καί	G2532	translation	
+COL 2:22	19	les	_	le	definite_article								
+COL 2:22	20	doctrines	_	doctrine	noun			n51002022012	διδασκαλίας	διδασκαλία	G1319	translation	
+COL 2:22	21	des	_	des	contracted_article								
+COL 2:22	22	hommes	_?	homme	noun			n51002022014	ἀνθρώπων	ἄνθρωπος	G444	translation	
+COL 2:23	1	Ils	_	ils	personal_pronoun			n51002023001	ἅτινά	ὅστις	G3748	translation	
+COL 2:23	2	ont	,_	avoir	verb			n51002023005	ἔχοντα	ἔχω	G2192	translation	
+COL 2:23	3	à	_	à	preposition	3	à la vérité	n51002023004	μὲν	μέν	G3303	translation	
+COL 2:23	4	la	_	le	definite_article	3	à la vérité	n51002023004	μὲν	μέν	G3303	translation	
+COL 2:23	5	vérité	,_	vérité	noun	3	à la vérité	n51002023004	μὲν	μέν	G3303	translation	
+COL 2:23	6	une	_	un	indefinite_article								
+COL 2:23	7	apparence	_	apparence	noun			n51002023003	λόγον	λόγος	G3056	translation	
+COL 2:23	8	de	_	de	preposition								
+COL 2:23	9	sagesse	,_	sagesse	noun			n51002023006	σοφίας	σοφία	G4678	translation	
+COL 2:23	10	en	_	en	preposition			n51002023007	ἐν	ἐν	G1722	translation	
+COL 2:23	11	ce	_	ce	demonstrative_pronoun								
+COL 2:23	12	qu	’	que	relative_pronoun								
+COL 2:23	13	ils	_	ils	personal_pronoun								
+COL 2:23	14	indiquent	_	indiquer	verb								
+COL 2:23	15	un	_	un	indefinite_article								
+COL 2:23	16	culte	_	culte	noun	16	culte volontaire	n51002023008	ἐθελοθρησκίᾳ	ἐθελοθρησκία	G1479	translation	
+COL 2:23	17	volontaire	,_	volontaire	adjective	16	culte volontaire	n51002023008	ἐθελοθρησκίᾳ	ἐθελοθρησκία	G1479	translation	
+COL 2:23	18	de	_	de	preposition								
+COL 2:23	19	l	’	le	definite_article								
+COL 2:23	20	humilité	,_	humilité	noun			n51002023010	ταπεινοφροσύνῃ	ταπεινοφροσύνη	G5012	translation	
+COL 2:23	21	et	_	et	coordinating_conjunction			n51002023011	καὶ	καί	G2532	translation	
+COL 2:23	22	le	_	le	definite_article								
+COL 2:23	23	mépris	_	mépris	noun			n51002023012	ἀφειδίᾳ	ἀφειδία	G857	translation	
+COL 2:23	24	du	_	du	contracted_article								
+COL 2:23	25	corps	,_	corps	noun			n51002023013	σώματος	σῶμα	G4983	translation	
+COL 2:23	26	mais	_	mais	coordinating_conjunction								
+COL 2:23	27	ils	_	ils	personal_pronoun								
+COL 2:23	28	sont	_	être	verb								
+COL 2:23	29	sans	_	sans	preposition			n51002023014	οὐκ	οὐ	G3756	translation	
+COL 2:23	30	aucun	_	aucun	indefinite_determiner			n51002023017	τινι	τις	G5100	translation	
+COL 2:23	31	mérite	_	mérite	noun			n51002023016	τιμῇ	τιμή	G5092	translation	
+COL 2:23	32	et	_	et	coordinating_conjunction								
+COL 2:23	33	contribuent	_	contribuer	verb								
+COL 2:23	34	à	_	à	preposition			n51002023018	πρὸς	πρός	G4314	translation	
+COL 2:23	35	la	_	le	definite_article								
+COL 2:23	36	satisfaction	_	satisfaction	noun			n51002023019	πλησμονὴν	πλησμονή	G4140	translation	
+COL 2:23	37	de	_	de	preposition								
+COL 2:23	38	la	_	le	definite_article			n51002023020	τῆς	ὁ	G3588	translation	
+COL 2:23	39	chair	.	chair	noun			n51002023021	σαρκός	σάρξ	G4561	translation	
+COL 3:1	1	Si	_	si	subordinating_conjunction			n51003001001	Εἰ	εἰ	G1487	translation	
+COL 3:1	2	donc	_	donc	coordinating_conjunction			n51003001002	οὖν	οὖν	G3767	translation	
+COL 3:1	3	vous	_	vous	personal_pronoun			n51003001003	συνηγέρθητε	συνεγείρω	G4891	subject	group:G08?
+COL 3:1	4	êtes	_	être	auxiliary			n51003001003	συνηγέρθητε	συνεγείρω	G4891	auxiliary	
+COL 3:1	5	ressuscités	_	ressusciter	verb			n51003001003	συνηγέρθητε	συνεγείρω	G4891	translation	
+COL 3:1	6	avec	_	avec	preposition								
+COL 3:1	7	Christ	,_	christ	noun			n51003001005	Χριστῷ	Χριστός	G5547	translation	person:BD0002
+COL 3:1	8	cherchez	_	chercher	verb			n51003001008	ζητεῖτε	ζητέω	G2212	translation	
+COL 3:1	9	les	_	le	definite_article			n51003001006	τὰ	ὁ	G3588	translation	
+COL 3:1	10	choses	_	chose	noun								
+COL 3:1	11	d	’	de	preposition	11	d’en haut	n51003001007	ἄνω	ἄνω	G507	translation	
+COL 3:1	12	en	_	en	preposition	11	d’en haut	n51003001007	ἄνω	ἄνω	G507	translation	
+COL 3:1	13	haut	,_	haut	adjective	11	d’en haut	n51003001007	ἄνω	ἄνω	G507	translation	
+COL 3:1	14	où	_	où	relative_pronoun			n51003001009	οὗ	οὗ	G3757	translation	
+COL 3:1	15	Christ	_	christ	noun			n51003001011	Χριστός	Χριστός	G5547	translation	person:BD0002
+COL 3:1	16	est	_	être	auxiliary			n51003001012	ἐστιν	εἰμί	G1510	translation	
+COL 3:1	17	assis	_	asseoir	verb			n51003001017	καθήμενος	κάθημαι	G2521	translation	
+COL 3:1	18	à	_	à	preposition			n51003001013	ἐν	ἐν	G1722	translation	
+COL 3:1	19	la	_	le	definite_article								
+COL 3:1	20	droite	_	droite	noun			n51003001014	δεξιᾷ	δεξιός	G1188	translation	
+COL 3:1	21	de	_	de	preposition								
+COL 3:1	22	Dieu	.	Dieu	proper_noun			n51003001016	θεοῦ	θεός	G2316	translation	person:BD0001
+COL 3:2	1	Affectionnez	-	affectionner	verb			n51003002003	φρονεῖτε	φρονέω	G5426	translation	
+COL 3:2	2	vous	_	vous	reflexive_pronoun								group:G08?
+COL 3:2	3	aux	_	au	contracted_article			n51003002001	τὰ	ὁ	G3588	translation	
+COL 3:2	4	choses	_	chose	noun								
+COL 3:2	5	d	’	de	preposition	5	d’en haut	n51003002002	ἄνω	ἄνω	G507	translation	
+COL 3:2	6	en	_	en	preposition	5	d’en haut	n51003002002	ἄνω	ἄνω	G507	translation	
+COL 3:2	7	haut	,_	haut	adjective	5	d’en haut	n51003002002	ἄνω	ἄνω	G507	translation	
+COL 3:2	8	et	_	et	coordinating_conjunction								
+COL 3:2	9	non	_	non	negation			n51003002004	μὴ	μή	G3361	translation	
+COL 3:2	10	à	_	à	preposition								
+COL 3:2	11	celles	_	celle	demonstrative_pronoun			n51003002005	τὰ	ὁ	G3588	translation	
+COL 3:2	12	qui	_	qui	relative_pronoun								
+COL 3:2	13	sont	_	être	verb								
+COL 3:2	14	sur	_	sur	preposition			n51003002006	ἐπὶ	ἐπί	G1909	translation	
+COL 3:2	15	la	_	le	definite_article			n51003002007	τῆς	ὁ	G3588	translation	
+COL 3:2	16	terre	.	terre	noun			n51003002008	γῆς	γῆ	G1093	translation	
+COL 3:3	1	Car	_	car	coordinating_conjunction			n51003003002	γάρ	γάρ	G1063	translation	
+COL 3:3	2	vous	_	vous	personal_pronoun			n51003003001	ἀπεθάνετε	ἀποθνῄσκω	G599	subject	group:G08?
+COL 3:3	3	êtes	_	être	auxiliary			n51003003001	ἀπεθάνετε	ἀποθνῄσκω	G599	auxiliary	
+COL 3:3	4	morts	,_	mourir	verb			n51003003001	ἀπεθάνετε	ἀποθνῄσκω	G599	translation	
+COL 3:3	5	et	_	et	coordinating_conjunction			n51003003003	καὶ	καί	G2532	translation	
+COL 3:3	6	votre	_	votre	possessive_determiner			n51003003006	ὑμῶν	σύ	G4771	translation	group:G08?
+COL 3:3	7	vie	_	vie	noun			n51003003005	ζωὴ	ζωή	G2222	translation	
+COL 3:3	8	est	_	être	auxiliary			n51003003007	κέκρυπται	κρύπτω	G2928	auxiliary	
+COL 3:3	9	cachée	_	cacher	verb			n51003003007	κέκρυπται	κρύπτω	G2928	translation	
+COL 3:3	10	avec	_	avec	preposition			n51003003008	σὺν	σύν	G4862	translation	
+COL 3:3	11	Christ	_	christ	noun			n51003003010	Χριστῷ	Χριστός	G5547	translation	person:BD0002
+COL 3:3	12	en	_	en	preposition			n51003003011	ἐν	ἐν	G1722	translation	
+COL 3:3	13	Dieu	.	Dieu	proper_noun			n51003003013	θεῷ	θεός	G2316	translation	person:BD0001
+COL 3:4	1	Quand	_	quand	subordinating_conjunction			n51003004001	ὅταν	ὅταν	G3752	translation	
+COL 3:4	2	Christ	,_	christ	noun			n51003004003	Χριστὸς	Χριστός	G5547	translation	person:BD0002
+COL 3:4	3	votre	_	votre	possessive_determiner			n51003004007	ὑμῶν	σύ	G5210	translation	group:G08?
+COL 3:4	4	vie	,_	vie	noun			n51003004006	ζωὴ	ζωή	G2222	translation	
+COL 3:4	5	paraîtra	,_	paraître	verb			n51003004004	φανερωθῇ	φανερόω	G5319	translation	
+COL 3:4	6	alors	_	alors	adverb			n51003004008	τότε	τότε	G5119	translation	
+COL 3:4	7	vous	_	vous	personal_pronoun			n51003004010	ὑμεῖς	σύ	G4771	translation	group:G08?
+COL 3:4	8	paraîtrez	_	paraître	verb			n51003004013	φανερωθήσεσθε	φανερόω	G5319	translation	
+COL 3:4	9	aussi	_	aussi	adverb			n51003004009	καὶ	καί	G2532	translation	
+COL 3:4	10	avec	_	avec	preposition			n51003004011	σὺν	σύν	G4862	translation	
+COL 3:4	11	lui	_	lui	personal_pronoun			n51003004012	αὐτῷ	αὐτός	G846	translation	person:BD0002
+COL 3:4	12	dans	_	dans	preposition			n51003004014	ἐν	ἐν	G1722	translation	
+COL 3:4	13	la	_	le	definite_article								
+COL 3:4	14	gloire	.	gloire	noun			n51003004015	δόξῃ	δόξα	G1391	translation	
+COL 3:5	1	Faites	_	faire	verb			n51003005001	Νεκρώσατε	νεκρόω	G3499	translation	
+COL 3:5	2	donc	_	donc	coordinating_conjunction			n51003005002	οὖν	οὖν	G3767	translation	
+COL 3:5	3	mourir	_	mourir	verb			n51003005001	Νεκρώσατε	νεκρόω	G3499	translation	
+COL 3:5	4	les	_	le	definite_article			n51003005003	τὰ	ὁ	G3588	translation	
+COL 3:5	5	membres	_	membre	noun			n51003005004	μέλη	μέλος	G3196	translation	
+COL 3:5	6	qui	_	qui	relative_pronoun			n51003005005	τὰ	ὁ	G3588	translation	
+COL 3:5	7	sont	_	être	verb								
+COL 3:5	8	sur	_	sur	preposition			n51003005006	ἐπὶ	ἐπί	G1909	translation	
+COL 3:5	9	la	_	le	definite_article			n51003005007	τῆς	ὁ	G3588	translation	
+COL 3:5	10	terre	,_	terre	noun			n51003005008	γῆς	γῆ	G1093	translation	
+COL 3:5	11	l	’	le	definite_article								
+COL 3:5	12	impudicité	,_	impudicité	noun			n51003005009	πορνείαν	πορνεία	G4202	translation	
+COL 3:5	13	l	’	le	definite_article								
+COL 3:5	14	impureté	,_	impureté	noun			n51003005010	ἀκαθαρσίαν	ἀκαθαρσία	G167	translation	
+COL 3:5	15	les	_	le	definite_article								
+COL 3:5	16	passions	,_	passion	noun			n51003005011	πάθος	πάθος	G3806	translation	
+COL 3:5	17	les	_	le	definite_article								
+COL 3:5	18	mauvais	_	mauvais	adjective			n51003005013	κακήν	κακός	G2556	translation	
+COL 3:5	19	désirs	,_	désir	noun			n51003005012	ἐπιθυμίαν	ἐπιθυμία	G1939	translation	
+COL 3:5	20	et	_	et	coordinating_conjunction			n51003005014	καὶ	καί	G2532	translation	
+COL 3:5	21	la	_	le	definite_article			n51003005015	τὴν	ὁ	G3588	translation	
+COL 3:5	22	cupidité	,_	cupidité	noun			n51003005016	πλεονεξίαν	πλεονεξία	G4124	translation	
+COL 3:5	23	qui	_	qui	relative_pronoun			n51003005017	ἥτις	ὅστις	G3748	translation	
+COL 3:5	24	est	_	être	verb			n51003005018	ἐστὶν	εἰμί	G1510	translation	
+COL 3:5	25	une	_	un	indefinite_article								
+COL 3:5	26	idolâtrie	.	idolâtrie	noun			n51003005019	εἰδωλολατρία	εἰδωλολατρία	G1495	translation	
+COL 3:6	1	C	’	ce	demonstrative_pronoun								
+COL 3:6	2	est	_	être	verb								
+COL 3:6	3	à	_	à	preposition			n51003006001	δι’	διά	G1223	translation	
+COL 3:6	4	cause	_	cause	noun			n51003006001	δι’	διά	G1223	translation	
+COL 3:6	5	de	_	de	preposition			n51003006001	δι’	διά	G1223	translation	
+COL 3:6	6	ces	_	ces	demonstrative_determiner			n51003006002	ἃ	ὅς	G3739	translation	
+COL 3:6	7	choses	_	chose	noun			n51003006002	ἃ	ὅς	G3739	translation	
+COL 3:6	8	que	_	que	subordinating_conjunction								
+COL 3:6	9	la	_	le	definite_article			n51003006004	ἡ	ὁ	G3588	translation	
+COL 3:6	10	colère	_	colère	noun			n51003006005	ὀργὴ	ὀργή	G3709	translation	
+COL 3:6	11	de	_	de	preposition								
+COL 3:6	12	Dieu	_	Dieu	proper_noun			n51003006007	θεοῦ	θεός	G2316	translation	person:BD0001
+COL 3:6	13	vient	_	venir	verb			n51003006003	ἔρχεται	ἔρχομαι	G2064	translation	
+COL 3:6	14	sur	_	sur	preposition			n51003006008	ἐπὶ	ἐπί	G1909	translation	
+COL 3:6	15	les	_	le	definite_article			n51003006009	τοὺς	ὁ	G3588	translation	
+COL 3:6	16	fils	_	fils	noun			n51003006010	υἱοὺς	υἱός	G5207	translation	
+COL 3:6	17	de	_	de	preposition								
+COL 3:6	18	la	_	le	definite_article			n51003006011	τῆς	ὁ	G3588	translation	
+COL 3:6	19	rébellion	,	rébellion	noun			n51003006012	ἀπειθείας	ἀπείθεια	G543	translation	
+COL 3:7	1	parmi	_	parmi	preposition			n51003007001	ἐν	ἐν	G1722	translation	
+COL 3:7	2	lesquels	_	lesquels	relative_pronoun			n51003007002	οἷς	ὅς	G3739	translation	
+COL 3:7	3	vous	_	vous	personal_pronoun			n51003007004	ὑμεῖς	σύ	G4771	translation	group:G08?
+COL 3:7	4	marchiez	_	marcher	verb			n51003007005	περιεπατήσατέ	περιπατέω	G4043	translation	
+COL 3:7	5	autrefois	,_	autrefois	adverb			n51003007006	ποτε	ποτέ	G4218	translation	
+COL 3:7	6	lorsque	_	lorsque	subordinating_conjunction			n51003007007	ὅτε	ὅτε	G3753	translation	
+COL 3:7	7	vous	_	vous	personal_pronoun			n51003007008	ἐζῆτε	ζάω	G2198	subject	group:G08?
+COL 3:7	8	viviez	_	vivre	verb			n51003007008	ἐζῆτε	ζάω	G2198	translation	
+COL 3:7	9	dans	_	dans	preposition			n51003007009	ἐν	ἐν	G1722	translation	
+COL 3:7	10	ces	_	ces	demonstrative_determiner			n51003007010	τούτοις	οὗτος	G3778	translation	
+COL 3:7	11	péchés	.	péché	noun			n51003007010	τούτοις	οὗτος	G3778	translation	
+COL 3:8	1	Mais	_	mais	coordinating_conjunction			n51003008002	δὲ	δέ	G1161	translation	
+COL 3:8	2	maintenant	,_	maintenant	adverb			n51003008001	νυνὶ	νυνί	G3570	translation	
+COL 3:8	3	renoncez	_	renoncer	verb			n51003008003	ἀπόθεσθε	ἀποτίθημι	G659	translation	
+COL 3:8	4	à	_	à	preposition								
+COL 3:8	5	toutes	_	tout	indefinite_determiner			n51003008007	πάντα	πᾶς	G3956	translation	
+COL 3:8	6	ces	_	ces	demonstrative_determiner								
+COL 3:8	7	choses	,_	chose	noun			n51003008007	πάντα	πᾶς	G3956	translation	
+COL 3:8	8	à	_	à	preposition								
+COL 3:8	9	la	_	le	definite_article								
+COL 3:8	10	colère	,_	colère	noun			n51003008008	ὀργήν	ὀργή	G3709	translation	
+COL 3:8	11	à	_	à	preposition								
+COL 3:8	12	l	’	le	definite_article								
+COL 3:8	13	animosité	,_	animosité	noun			n51003008009	θυμόν	θυμός	G2372	translation	
+COL 3:8	14	à	_	à	preposition								
+COL 3:8	15	la	_	le	definite_article								
+COL 3:8	16	méchanceté	,_	méchanceté	noun			n51003008010	κακίαν	κακία	G2549	translation	
+COL 3:8	17	à	_	à	preposition								
+COL 3:8	18	la	_	le	definite_article								
+COL 3:8	19	calomnie	,_	calomnie	noun			n51003008011	βλασφημίαν	βλασφημία	G988	translation	
+COL 3:8	20	aux	_	au	contracted_article								
+COL 3:8	21	paroles	_	parole	noun	21	parole déshonnête	n51003008012	αἰσχρολογίαν	αἰσχρολογία	G148	translation	
+COL 3:8	22	déshonnêtes	_	déshonnête	adjective	21	parole déshonnête	n51003008012	αἰσχρολογίαν	αἰσχρολογία	G148	translation	
+COL 3:8	23	qui	_	qui	relative_pronoun								
+COL 3:8	24	pourraient	_	pouvoir	verb								
+COL 3:8	25	sortir	_	sortir	verb								
+COL 3:8	26	de	_	de	preposition			n51003008013	ἐκ	ἐκ	G1537	translation	
+COL 3:8	27	votre	_	votre	possessive_determiner			n51003008016	ὑμῶν	σύ	G4771	translation	group:G08?
+COL 3:8	28	bouche	.	bouche	noun			n51003008015	στόματος	στόμα	G4750	translation	
+COL 3:9	1	Ne	_	ne	negation			n51003009001	μὴ	μή	G3361	translation	
+COL 3:9	2	mentez	_	mentir	verb			n51003009002	ψεύδεσθε	ψεύδομαι	G5574	translation	
+COL 3:9	3	pas	_	pas	negation			n51003009001	μὴ	μή	G3361	translation	
+COL 3:9	4	les	_	le	definite_article	4	les uns aux autres	n51003009004	ἀλλήλους	ἀλλήλων	G240	translation	
+COL 3:9	5	uns	_	un	noun	4	les uns aux autres	n51003009004	ἀλλήλους	ἀλλήλων	G240	translation	
+COL 3:9	6	aux	_	au	contracted_article	4	les uns aux autres	n51003009004	ἀλλήλους	ἀλλήλων	G240	translation	
+COL 3:9	7	autres	,_	autre	indefinite_pronoun	4	les uns aux autres	n51003009004	ἀλλήλους	ἀλλήλων	G240	translation	
+COL 3:9	8	vous	_	vous	reflexive_pronoun								group:G08?
+COL 3:9	9	étant	_	être	auxiliary			n51003009005	ἀπεκδυσάμενοι	ἀπεκδύομαι	G554	auxiliary	
+COL 3:9	10	dépouillés	_	dépouiller	verb			n51003009005	ἀπεκδυσάμενοι	ἀπεκδύομαι	G554	translation	
+COL 3:9	11	du	_	du	contracted_article								
+COL 3:9	12	vieil	_	vieux	adjective			n51003009007	παλαιὸν	παλαιός	G3820	translation	
+COL 3:9	13	homme	_	homme	noun			n51003009008	ἄνθρωπον	ἄνθρωπος	G444	translation	
+COL 3:9	14	et	_	et	coordinating_conjunction			n51003009009	σὺν	σύν	G4862	translation	
+COL 3:9	15	de	_	de	preposition								
+COL 3:9	16	ses	_	son	possessive_determiner			n51003009012	αὐτοῦ	αὐτός	G846	translation	
+COL 3:9	17	œuvres	,	œuvre	noun			n51003009011	πράξεσιν	πρᾶξις	G4234	translation	
+COL 3:10	1	et	_	et	coordinating_conjunction			n51003010001	καὶ	καί	G2532	translation	
+COL 3:10	2	ayant	_	avoir	auxiliary			n51003010002	ἐνδυσάμενοι	ἐνδύω	G1746	auxiliary	
+COL 3:10	3	revêtu	_	revêtir	verb			n51003010002	ἐνδυσάμενοι	ἐνδύω	G1746	translation	
+COL 3:10	4	l	’	le	definite_article			n51003010003	τὸν	ὁ	G3588	translation	
+COL 3:10	5	homme	_	homme	noun								
+COL 3:10	6	nouveau	,_	nouveau	adjective			n51003010004	νέον	νέος	G3501	translation	
+COL 3:10	7	qui	_	qui	relative_pronoun			n51003010005	τὸν	ὁ	G3588	translation	
+COL 3:10	8	se	_	se	reflexive_pronoun								
+COL 3:10	9	renouvelle	,_	renouveler	verb			n51003010006	ἀνακαινούμενον	ἀνακαινόω	G341	translation	
+COL 3:10	10	dans	_	dans	preposition			n51003010007	εἰς	εἰς	G1519	translation	
+COL 3:10	11	la	_	le	definite_article								
+COL 3:10	12	connaissance	,_	connaissance	noun			n51003010008	ἐπίγνωσιν	ἐπίγνωσις	G1922	translation	
+COL 3:10	13	selon	_	selon	preposition			n51003010009	κατ’	κατά	G2596	translation	
+COL 3:10	14	l	’	le	definite_article								
+COL 3:10	15	image	_	image	noun			n51003010010	εἰκόνα	εἰκών	G1504	translation	
+COL 3:10	16	de	_	de	preposition								
+COL 3:10	17	celui	_	celui	demonstrative_pronoun			n51003010011	τοῦ	ὁ	G3588	translation	person:BD0001
+COL 3:10	18	qui	_	qui	relative_pronoun			n51003010012	κτίσαντος	κτίζω	G2936	relative	person:BD0001
+COL 3:10	19	l’		le	personal_pronoun			n51003010013	αὐτόν	αὐτός	G846	translation	
+COL 3:10	20	a	_	avoir	auxiliary			n51003010012	κτίσαντος	κτίζω	G2936	auxiliary	
+COL 3:10	21	créé	.	créer	verb			n51003010012	κτίσαντος	κτίζω	G2936	translation	
+COL 3:11	1	Il	_	il	personal_pronoun								
+COL 3:11	2	n	’	ne	negation								
+COL 3:11	3	y	_	y	personal_pronoun								
+COL 3:11	4	a	_	avoir	verb			n51003011003	ἔνι	ἔνι	G1762	translation	
+COL 3:11	5	ici	_	ici	adverb			n51003011001	ὅπου	ὅπου	G3699	translation	
+COL 3:11	6	ni	_	ni	coordinating_conjunction			n51003011002	οὐκ	οὐ	G3756	translation	
+COL 3:11	7	Grec	_	grec	noun			n51003011004	Ἕλλην	Ἕλλην	G1672	translation	
+COL 3:11	8	ni	_	ni	coordinating_conjunction			n51003011005	καὶ	καί	G2532	translation	
+COL 3:11	9	Juif	,_	juif	noun			n51003011006	Ἰουδαῖος	Ἰουδαῖος	G2453	translation	
+COL 3:11	10	ni	_	ni	coordinating_conjunction								
+COL 3:11	11	circoncis	_	circoncis	noun			n51003011007	περιτομὴ	περιτομή	G4061	translation	object:O:1.4.9
+COL 3:11	12	ni	_	ni	coordinating_conjunction			n51003011008	καὶ	καί	G2532	translation	
+COL 3:11	13	incirconcis	,_	incirconcis	noun			n51003011009	ἀκροβυστία	ἀκροβυστία	G203	translation	
+COL 3:11	14	ni	_	ni	coordinating_conjunction								
+COL 3:11	15	barbare	_	barbare	noun			n51003011010	βάρβαρος	βάρβαρος	G915	translation	
+COL 3:11	16	ni	_	ni	coordinating_conjunction								
+COL 3:11	17	Scythe	,_	scythe	noun			n51003011011	Σκύθης	Σκύθης	G4658	translation	
+COL 3:11	18	ni	_	ni	coordinating_conjunction								
+COL 3:11	19	esclave	_	esclave	noun			n51003011012	δοῦλος	δοῦλος	G1401	translation	
+COL 3:11	20	ni	_	ni	coordinating_conjunction								
+COL 3:11	21	libre	_;_	libre	adjective			n51003011013	ἐλεύθερος	ἐλεύθερος	G1658	translation	
+COL 3:11	22	mais	_	mais	coordinating_conjunction			n51003011014	ἀλλὰ	ἀλλά	G235	translation	
+COL 3:11	23	Christ	_	christ	noun			n51003011020	Χριστός	Χριστός	G5547	translation	person:BD0002
+COL 3:11	24	est	_	être	verb								
+COL 3:11	25	tout	_	tout	indefinite_pronoun			n51003011016	πάντα	πᾶς	G3956	translation	
+COL 3:11	26	et	_	et	coordinating_conjunction			n51003011017	καὶ	καί	G2532	translation	
+COL 3:11	27	en	_	en	preposition			n51003011018	ἐν	ἐν	G1722	translation	
+COL 3:11	28	tous	.	tout	indefinite_pronoun			n51003011019	πᾶσιν	πᾶς	G3956	translation	
+COL 3:12	1	Ainsi	_	ainsi	adverb								
+COL 3:12	2	donc	,_	donc	coordinating_conjunction			n51003012002	οὖν	οὖν	G3767	translation	
+COL 3:12	3	comme	_	comme	subordinating_conjunction			n51003012003	ὡς	ὡς	G5613	translation	
+COL 3:12	4	des	_	des	indefinite_article								
+COL 3:12	5	élus	_	élu	noun			n51003012004	ἐκλεκτοὶ	ἐκλεκτός	G1588	translation	group:G08
+COL 3:12	6	de	_	de	preposition								
+COL 3:12	7	Dieu	,_	Dieu	proper_noun			n51003012006	θεοῦ	θεός	G2316	translation	person:BD0001
+COL 3:12	8	saints	_	saint	adjective			n51003012007	ἅγιοι	ἅγιος	G40	translation	
+COL 3:12	9	et	_	et	coordinating_conjunction			n51003012008	καὶ	καί	G2532	translation	
+COL 3:12	10	bien-aimés	,_	bien-aimé	noun			n51003012009	ἠγαπημένοι	ἀγαπάω	G25	translation	group:G08?
+COL 3:12	11	revêtez	-	revêtir	verb			n51003012001	Ἐνδύσασθε	ἐνδύω	G1746	translation	
+COL 3:12	12	vous	_	vous	reflexive_pronoun								group:G08?
+COL 3:12	13	d	’	de	partitive_article								
+COL 3:12	14	entrailles	_	entrailles	noun			n51003012010	σπλάγχνα	σπλάγχνον	G4698	translation	
+COL 3:12	15	de	_	de	preposition								
+COL 3:12	16	miséricorde	,_	miséricorde	noun			n51003012011	οἰκτιρμοῦ	οἰκτιρμός	G3628	translation	
+COL 3:12	17	de	_	de	preposition								
+COL 3:12	18	bonté	,_	bonté	noun			n51003012012	χρηστότητα	χρηστότης	G5544	translation	
+COL 3:12	19	d	’	de	preposition								
+COL 3:12	20	humilité	,_	humilité	noun			n51003012013	ταπεινοφροσύνην	ταπεινοφροσύνη	G5012	translation	
+COL 3:12	21	de	_	de	preposition								
+COL 3:12	22	douceur	,_	douceur	noun			n51003012014	πραΰτητα	πραΰτης	G4240	translation	
+COL 3:12	23	de	_	de	preposition								
+COL 3:12	24	patience	.	patience	noun			n51003012015	μακροθυμίαν	μακροθυμία	G3115	translation	
+COL 3:13	1	Supportez	-	supporter	verb			n51003013001	ἀνεχόμενοι	ἀνέχομαι	G430	translation	
+COL 3:13	2	vous	_	vous	reflexive_pronoun								group:G08?
+COL 3:13	3	les	_	le	definite_article	3	les uns les autres	n51003013002	ἀλλήλων	ἀλλήλων	G240	translation	
+COL 3:13	4	uns	_	un	noun	3	les uns les autres	n51003013002	ἀλλήλων	ἀλλήλων	G240	translation	
+COL 3:13	5	les	_	le	definite_article	3	les uns les autres	n51003013002	ἀλλήλων	ἀλλήλων	G240	translation	
+COL 3:13	6	autres	,_	autre	adjective	3	les uns les autres	n51003013002	ἀλλήλων	ἀλλήλων	G240	translation	
+COL 3:13	7	et	,_	et	coordinating_conjunction			n51003013003	καὶ	καί	G2532	translation	
+COL 3:13	8	si	_	si	subordinating_conjunction			n51003013006	ἐάν	ἐάν	G1437	translation	
+COL 3:13	9	l	’	le	definite_article			n51003013007	τις	τις	G5100	translation	
+COL 3:13	10	un	_	un	indefinite_pronoun			n51003013007	τις	τις	G5100	translation	
+COL 3:13	11	a	_	avoir	auxiliary			n51003013010	ἔχῃ	ἔχω	G2192	translation	
+COL 3:13	12	sujet	_	sujet	noun	12	sujet de se plaindre	n51003013011	μομφήν	μομφή	G3437	translation	
+COL 3:13	13	de	_	de	preposition	12	sujet de se plaindre	n51003013011	μομφήν	μομφή	G3437	translation	
+COL 3:13	14	se	_	se	reflexive_pronoun	12	sujet de se plaindre	n51003013011	μομφήν	μομφή	G3437	translation	
+COL 3:13	15	plaindre	_	plaindre	verb	12	sujet de se plaindre	n51003013011	μομφήν	μομφή	G3437	translation	
+COL 3:13	16	de	_	de	preposition			n51003013008	πρός	πρός	G4314	translation	
+COL 3:13	17	l	’	le	definite_article			n51003013009	τινα	τις	G5100	translation	
+COL 3:13	18	autre	,_	autre	indefinite_pronoun			n51003013009	τινα	τις	G5100	translation	
+COL 3:13	19	pardonnez	-	pardonner	verb			n51003013004	χαριζόμενοι	χαρίζομαι	G5483	translation	
+COL 3:13	20	vous	_	vous	reflexive_pronoun								group:G08?
+COL 3:13	21	réciproquement	._	réciproquement	adverb			n51003013005	ἑαυτοῖς	ἑαυτοῦ	G1438	translation	
+COL 3:13	22	De	_	de	preposition	22	de même que	n51003013012	καθὼς	καθώς	G2531	translation	
+COL 3:13	23	même	_	même	adverb	22	de même que	n51003013012	καθὼς	καθώς	G2531	translation	
+COL 3:13	24	que	_	que	subordinating_conjunction	22	de même que	n51003013012	καθὼς	καθώς	G2531	translation	
+COL 3:13	25	Christ	_	christ	noun								person:BD0002
+COL 3:13	26	vous	_	vous	personal_pronoun			n51003013017	ὑμῖν	σύ	G4771	translation	group:G08?
+COL 3:13	27	a	_	avoir	auxiliary			n51003013016	ἐχαρίσατο	χαρίζομαι	G5483	auxiliary	
+COL 3:13	28	pardonné	,_	pardonner	verb			n51003013016	ἐχαρίσατο	χαρίζομαι	G5483	translation	
+COL 3:13	29	pardonnez	-	pardonner	verb								
+COL 3:13	30	vous	_	vous	reflexive_pronoun								group:G08?
+COL 3:13	31	aussi	.	aussi	adverb			n51003013019	καὶ	καί	G2532	translation	
+COL 3:14	1	Mais	_	mais	coordinating_conjunction			n51003014003	δὲ	δέ	G1161	translation	
+COL 3:14	2	par-dessus	_	par-dessus	preposition			n51003014001	ἐπὶ	ἐπί	G1909	translation	
+COL 3:14	3	toutes	_	tout	indefinite_determiner			n51003014002	πᾶσιν	πᾶς	G3956	translation	
+COL 3:14	4	ces	_	ces	demonstrative_determiner			n51003014004	τούτοις	οὗτος	G3778	translation	
+COL 3:14	5	choses	_	chose	noun			n51003014004	τούτοις	οὗτος	G3778	translation	
+COL 3:14	6	revêtez	-	revêtir	verb								
+COL 3:14	7	vous	_	vous	reflexive_pronoun								group:G08?
+COL 3:14	8	de	_	de	preposition								
+COL 3:14	9	la	_	le	definite_article			n51003014005	τὴν	ὁ	G3588	translation	
+COL 3:14	10	charité	,_	charité	noun			n51003014006	ἀγάπην	ἀγάπη	G26	translation	
+COL 3:14	11	qui	_	qui	relative_pronoun			n51003014007	ὅ	ὅς	G3739	translation	
+COL 3:14	12	est	_	être	verb			n51003014008	ἐστιν	εἰμί	G1510	translation	
+COL 3:14	13	le	_	le	definite_article								
+COL 3:14	14	lien	_	lien	noun			n51003014009	σύνδεσμος	σύνδεσμος	G4886	translation	
+COL 3:14	15	de	_	de	preposition								
+COL 3:14	16	la	_	le	definite_article			n51003014010	τῆς	ὁ	G3588	translation	
+COL 3:14	17	perfection	.	perfection	noun			n51003014011	τελειότητος	τελειότης	G5047	translation	
+COL 3:15	1	Et	_	et	coordinating_conjunction			n51003015001	καὶ	καί	G2532	translation	
+COL 3:15	2	que	_	que	subordinating_conjunction								
+COL 3:15	3	la	_	le	definite_article			n51003015002	ἡ	ὁ	G3588	translation	
+COL 3:15	4	paix	_	paix	noun			n51003015003	εἰρήνη	εἰρήνη	G1515	translation	
+COL 3:15	5	de	_	de	preposition								
+COL 3:15	6	Christ	,_	christ	noun			n51003015005	Χριστοῦ	Χριστός	G5547	translation	person:BD0002
+COL 3:15	7	à	_	à	preposition			n51003015011	εἰς	εἰς	G1519	translation	
+COL 3:15	8	laquelle	_	laquelle	relative_pronoun			n51003015012	ἣν	ὅς	G3739	translation	
+COL 3:15	9	vous	_	vous	personal_pronoun			n51003015014	ἐκλήθητε	καλέω	G2564	subject	group:G08?
+COL 3:15	10	avez	_	avoir	auxiliary			n51003015014	ἐκλήθητε	καλέω	G2564	auxiliary	
+COL 3:15	11	été	_	être	auxiliary			n51003015014	ἐκλήθητε	καλέω	G2564	auxiliary	
+COL 3:15	12	appelés	_	appeler	verb			n51003015014	ἐκλήθητε	καλέω	G2564	translation	
+COL 3:15	13	pour	_	pour	preposition								
+COL 3:15	14	former	_	former	verb								
+COL 3:15	15	un	_	un	indefinite_article	15	un seul	n51003015016	ἑνὶ	εἷς	G1520	translation	
+COL 3:15	16	seul	_	seul	adjective	15	un seul	n51003015016	ἑνὶ	εἷς	G1520	translation	
+COL 3:15	17	corps	,_	corps	noun			n51003015017	σώματι	σῶμα	G4983	translation	
+COL 3:15	18	règne	_	régner	verb			n51003015006	βραβευέτω	βραβεύω	G1018	translation	
+COL 3:15	19	dans	_	dans	preposition			n51003015007	ἐν	ἐν	G1722	translation	
+COL 3:15	20	vos	_	votre	possessive_determiner			n51003015010	ὑμῶν	σύ	G4771	translation	group:G08?
+COL 3:15	21	cœurs	._	cœur	noun			n51003015009	καρδίαις	καρδία	G2588	translation	
+COL 3:15	22	Et	_	et	coordinating_conjunction			n51003015018	καὶ	καί	G2532	translation	
+COL 3:15	23	soyez	_	être	auxiliary			n51003015020	γίνεσθε	γίνομαι	G1096	translation	
+COL 3:15	24	reconnaissants	.	reconnaissant	adjective			n51003015019	εὐχάριστοι	εὐχάριστος	G2170	translation	
+COL 3:16	1	Que	_	que	subordinating_conjunction								
+COL 3:16	2	la	_	le	definite_article			n51003016001	ὁ	ὁ	G3588	translation	
+COL 3:16	3	parole	_	parole	noun			n51003016002	λόγος	λόγος	G3056	translation	
+COL 3:16	4	de	_	de	preposition								
+COL 3:16	5	Christ	_	christ	noun			n51003016004	Χριστοῦ	Χριστός	G5547	translation	person:BD0002
+COL 3:16	6	habite	_	habiter	verb			n51003016005	ἐνοικείτω	ἐνοικέω	G1774	translation	
+COL 3:16	7	parmi	_	parmi	preposition			n51003016006	ἐν	ἐν	G1722	translation	
+COL 3:16	8	vous	_	vous	personal_pronoun			n51003016007	ὑμῖν	σύ	G4771	translation	group:G08?
+COL 3:16	9	abondamment	_;_	abondamment	adverb			n51003016008	πλουσίως	πλουσίως	G4146	translation	
+COL 3:16	10	instruisez	-	instruire	verb			n51003016012	διδάσκοντες	διδάσκω	G1321	translation	
+COL 3:16	11	vous	_	vous	reflexive_pronoun								group:G08?
+COL 3:16	12	et	_	et	coordinating_conjunction			n51003016013	καὶ	καί	G2532	translation	
+COL 3:16	13	exhortez		exhorter	verb			n51003016014	νουθετοῦντες	νουθετέω	G3560	translation	
+COL 3:16	14	-											
+COL 3:16	15	vous	_	vous	reflexive_pronoun								group:G08?
+COL 3:16	16	les	_	le	definite_article	16	les uns les autres	n51003016015	ἑαυτοὺς	ἑαυτοῦ	G1438	translation	
+COL 3:16	17	uns	_	un	noun	16	les uns les autres	n51003016015	ἑαυτοὺς	ἑαυτοῦ	G1438	translation	
+COL 3:16	18	les	_	le	definite_article	16	les uns les autres	n51003016015	ἑαυτοὺς	ἑαυτοῦ	G1438	translation	
+COL 3:16	19	autres	_	autre	adjective	16	les uns les autres	n51003016015	ἑαυτοὺς	ἑαυτοῦ	G1438	translation	
+COL 3:16	20	en	_	en	preposition			n51003016009	ἐν	ἐν	G1722	translation	
+COL 3:16	21	toute	_	tout	indefinite_determiner			n51003016010	πάσῃ	πᾶς	G3956	translation	
+COL 3:16	22	sagesse	,_	sagesse	noun			n51003016011	σοφίᾳ	σοφία	G4678	translation	
+COL 3:16	23	par	_	par	preposition								
+COL 3:16	24	des	_	des	indefinite_article								
+COL 3:16	25	psaumes	,_	psaume	noun			n51003016016	ψαλμοῖς	ψαλμός	G5568	translation	
+COL 3:16	26	par	_	par	preposition								
+COL 3:16	27	des	_	des	indefinite_article								
+COL 3:16	28	hymnes	,_	hymne	noun			n51003016017	ὕμνοις	ὕμνος	G5215	translation	
+COL 3:16	29	par	_	par	preposition								
+COL 3:16	30	des	_	des	indefinite_article								
+COL 3:16	31	cantiques	_	cantique	noun			n51003016018	ᾠδαῖς	ᾠδή	G5603	translation	object:O:1.5.40
+COL 3:16	32	spirituels	,_	spirituel	adjective			n51003016019	πνευματικαῖς	πνευματικός	G4152	translation	
+COL 3:16	33	chantant	_	chanter	verb			n51003016022	ᾄδοντες	ᾄδω	G103	translation	
+COL 3:16	34	à	_	à	preposition								
+COL 3:16	35	Dieu	_	Dieu	proper_noun			n51003016028	θεῷ	θεός	G2316	translation	person:BD0001
+COL 3:16	36	dans	_	dans	preposition			n51003016023	ἐν	ἐν	G1722	translation	
+COL 3:16	37	vos	_	votre	possessive_determiner			n51003016026	ὑμῶν	σύ	G4771	translation	group:G08?
+COL 3:16	38	cœurs	_	cœur	noun			n51003016025	καρδίαις	καρδία	G2588	translation	
+COL 3:16	39	sous	_	sous	preposition			n51003016020	ἐν	ἐν	G1722	translation	
+COL 3:16	40	l	’	le	definite_article								
+COL 3:16	41	inspiration	_	inspiration	noun								
+COL 3:16	42	de	_	de	preposition								
+COL 3:16	43	la	_	le	definite_article								
+COL 3:16	44	grâce	.	grâce	noun			n51003016021	χάριτι	χάρις	G5485	translation	
+COL 3:17	1	Et	_	et	coordinating_conjunction			n51003017001	καὶ	καί	G2532	translation	
+COL 3:17	2	quoi	_	quoi	relative_pronoun			n51003017003	ὅ	ὅς	G3739	translation	
+COL 3:17	3	que	_	que	subordinating_conjunction			n51003017004	τι	τις	G5100	translation	
+COL 3:17	4	vous	_	vous	personal_pronoun			n51003017006	ποιῆτε	ποιέω	G4160	subject	group:G08?
+COL 3:17	5	fassiez	,_	faire	verb			n51003017006	ποιῆτε	ποιέω	G4160	translation	
+COL 3:17	6	en	_	en	preposition			n51003017007	ἐν	ἐν	G1722	translation	
+COL 3:17	7	parole	_	parole	noun			n51003017008	λόγῳ	λόγος	G3056	translation	
+COL 3:17	8	ou	_	ou	coordinating_conjunction			n51003017009	ἢ	ἤ	G2228	translation	
+COL 3:17	9	en	_	en	preposition			n51003017010	ἐν	ἐν	G1722	translation	
+COL 3:17	10	œuvre	,_	œuvre	noun			n51003017011	ἔργῳ	ἔργον	G2041	translation	
+COL 3:17	11	faites	_	faire	verb								
+COL 3:17	12	tout	_	tout	indefinite_pronoun			n51003017012	πάντα	πᾶς	G3956	translation	
+COL 3:17	13	au	_	au	contracted_article			n51003017013	ἐν	ἐν	G1722	translation	
+COL 3:17	14	nom	_	nom	noun			n51003017014	ὀνόματι	ὄνομα	G3686	translation	
+COL 3:17	15	du	_	du	contracted_article								
+COL 3:17	16	Seigneur	_	seigneur	noun			n51003017015	κυρίου	κύριος	G2962	translation	person:BD0002
+COL 3:17	17	Jésus	,_	Jésus	proper_noun			n51003017016	Ἰησοῦ	Ἰησοῦς	G2424	translation	person:BD0002
+COL 3:17	18	en	_	en	preposition								
+COL 3:17	19	rendant	_	rendre	verb			n51003017017	εὐχαριστοῦντες	εὐχαριστέω	G2168	translation	
+COL 3:17	20	par	_	par	preposition			n51003017021	δι’	διά	G1223	translation	
+COL 3:17	21	lui	_	lui	personal_pronoun			n51003017022	αὐτοῦ	αὐτός	G846	translation	person:BD0002
+COL 3:17	22	des	_	des	contracted_article								
+COL 3:17	23	actions	_	action	noun	23	action de grâces	n51003017017	εὐχαριστοῦντες	εὐχαριστέω	G2168	translation	object:O:1.5.4
+COL 3:17	24	de	_	de	preposition	23	action de grâces	n51003017017	εὐχαριστοῦντες	εὐχαριστέω	G2168	translation	
+COL 3:17	25	grâces	_	grâce	noun	23	action de grâces	n51003017017	εὐχαριστοῦντες	εὐχαριστέω	G2168	translation	
+COL 3:17	26	à	_	à	preposition								
+COL 3:17	27	Dieu	_	Dieu	proper_noun			n51003017019	θεῷ	θεός	G2316	translation	person:BD0001
+COL 3:17	28	le	_	le	definite_article			n51003017018	τῷ	ὁ	G3588	translation	
+COL 3:17	29	Père	.	père	noun			n51003017020	πατρὶ	πατήρ	G3962	translation	person:BD0001
+COL 3:18	1	Femmes	,_	femme	noun			n51003018002	γυναῖκες	γυνή	G1135	translation	
+COL 3:18	2	soyez	_	être	auxiliary			n51003018003	ὑποτάσσεσθε	ὑποτάσσω	G5293	auxiliary	
+COL 3:18	3	soumises	_	soumettre	verb			n51003018003	ὑποτάσσεσθε	ὑποτάσσω	G5293	translation	
+COL 3:18	4	à	_	à	preposition								
+COL 3:18	5	vos	_	votre	possessive_determiner								group:G08?
+COL 3:18	6	maris	,_	mari	noun			n51003018005	ἀνδράσιν	ἀνήρ	G435	translation	
+COL 3:18	7	comme	_	comme	subordinating_conjunction			n51003018006	ὡς	ὡς	G5613	translation	
+COL 3:18	8	il	_	il	personal_pronoun								
+COL 3:18	9	convient	_	convenir	verb			n51003018007	ἀνῆκεν	ἀνήκω	G433	translation	
+COL 3:18	10	dans	_	dans	preposition			n51003018008	ἐν	ἐν	G1722	translation	
+COL 3:18	11	le	_	le	definite_article								
+COL 3:18	12	Seigneur	.	seigneur	noun			n51003018009	κυρίῳ	κύριος	G2962	translation	person:BD0002
+COL 3:19	1	Maris	,_	mari	noun			n51003019002	ἄνδρες	ἀνήρ	G435	translation	
+COL 3:19	2	aimez	_	aimer	verb			n51003019003	ἀγαπᾶτε	ἀγαπάω	G25	translation	
+COL 3:19	3	vos	_	votre	possessive_determiner								group:G08?
+COL 3:19	4	femmes	,_	femme	noun			n51003019005	γυναῖκας	γυνή	G1135	translation	
+COL 3:19	5	et	_	et	coordinating_conjunction			n51003019006	καὶ	καί	G2532	translation	
+COL 3:19	6	ne	_	ne	negation			n51003019007	μὴ	μή	G3361	translation	
+COL 3:19	7	vous	_	vous	reflexive_pronoun								group:G08?
+COL 3:19	8	aigrissez	_	aigrir	verb			n51003019008	πικραίνεσθε	πικραίνω	G4087	translation	
+COL 3:19	9	pas	_	pas	negation			n51003019007	μὴ	μή	G3361	translation	
+COL 3:19	10	contre	_	contre	preposition			n51003019009	πρὸς	πρός	G4314	translation	
+COL 3:19	11	elles	.	elles	personal_pronoun			n51003019010	αὐτάς	ἑαυτοῦ	G846	translation	
+COL 3:20	1	Enfants	,_	enfant	noun			n51003020002	τέκνα	τέκνον	G5043	translation	
+COL 3:20	2	obéissez	_	obéir	verb			n51003020003	ὑπακούετε	ὑπακούω	G5219	translation	
+COL 3:20	3	en	_	en	preposition			n51003020006	κατὰ	κατά	G2596	translation	
+COL 3:20	4	toutes	_	tout	indefinite_determiner			n51003020007	πάντα	πᾶς	G3956	translation	
+COL 3:20	5	choses	_	chose	noun			n51003020007	πάντα	πᾶς	G3956	translation	
+COL 3:20	6	à	_	à	preposition								
+COL 3:20	7	vos	_	votre	possessive_determiner								group:G08?
+COL 3:20	8	parents	,_	parent	noun			n51003020005	γονεῦσιν	γονεύς	G1118	translation	
+COL 3:20	9	car	_	car	coordinating_conjunction			n51003020009	γὰρ	γάρ	G1063	translation	
+COL 3:20	10	cela	_	cela	demonstrative_pronoun			n51003020008	τοῦτο	οὗτος	G3778	translation	
+COL 3:20	11	est	_	être	verb			n51003020011	ἐστιν	εἰμί	G1510	translation	
+COL 3:20	12	agréable	_	agréable	adjective			n51003020010	εὐάρεστόν	εὐάρεστος	G2101	translation	
+COL 3:20	13	dans	_	dans	preposition			n51003020012	ἐν	ἐν	G1722	translation	
+COL 3:20	14	le	_	le	definite_article								
+COL 3:20	15	Seigneur	.	seigneur	noun			n51003020013	κυρίῳ	κύριος	G2962	translation	person:BD0002
+COL 3:21	1	Pères	,_	père	noun			n51003021002	πατέρες	πατήρ	G3962	translation	
+COL 3:21	2	n	’	ne	negation			n51003021003	μὴ	μή	G3361	translation	
+COL 3:21	3	irritez	_	irriter	verb			n51003021004	ἐρεθίζετε	ἐρεθίζω	G2042	translation	
+COL 3:21	4	pas	_	pas	negation			n51003021003	μὴ	μή	G3361	translation	
+COL 3:21	5	vos	_	votre	possessive_determiner			n51003021007	ὑμῶν	σύ	G4771	translation	group:G08?
+COL 3:21	6	enfants	,_	enfant	noun			n51003021006	τέκνα	τέκνον	G5043	translation	
+COL 3:21	7	de	_	de	preposition	7	de peur que	n51003021008	ἵνα	ἵνα	G2443	translation	
+COL 3:21	8	peur	_	peur	noun	7	de peur que	n51003021008	ἵνα	ἵνα	G2443	translation	
+COL 3:21	9	qu’		que	relative_pronoun	7	de peur que	n51003021008	ἵνα	ἵνα	G2443	translation	
+COL 3:21	10	ils	_	ils	personal_pronoun			n51003021010	ἀθυμῶσιν	ἀθυμέω	G120	subject	
+COL 3:21	11	ne	_	ne	negation			n51003021009	μὴ	μή	G3361	translation	
+COL 3:21	12	se	_	se	reflexive_pronoun								
+COL 3:21	13	découragent	.	décourager	verb			n51003021010	ἀθυμῶσιν	ἀθυμέω	G120	translation	
+COL 3:22	1	Serviteurs	,_	serviteur	noun			n51003022002	δοῦλοι	δοῦλος	G1401	translation	
+COL 3:22	2	obéissez	_	obéir	verb			n51003022003	ὑπακούετε	ὑπακούω	G5219	translation	
+COL 3:22	3	en	_	en	preposition			n51003022004	κατὰ	κατά	G2596	translation	
+COL 3:22	4	toutes	_	tout	indefinite_determiner			n51003022005	πάντα	πᾶς	G3956	translation	
+COL 3:22	5	choses	_	chose	noun			n51003022005	πάντα	πᾶς	G3956	translation	
+COL 3:22	6	à	_	à	preposition								
+COL 3:22	7	vos	_	votre	possessive_determiner								group:G08?
+COL 3:22	8	maîtres	_	maître	noun			n51003022009	κυρίοις	κύριος	G2962	translation	
+COL 3:22	9	selon	_	selon	preposition			n51003022007	κατὰ	κατά	G2596	translation	
+COL 3:22	10	la	_	le	definite_article								
+COL 3:22	11	chair	,_	chair	noun			n51003022008	σάρκα	σάρξ	G4561	translation	
+COL 3:22	12	non	_	non	negation	12	non pas	n51003022010	μὴ	μή	G3361	translation	
+COL 3:22	13	pas	_	pas	negation	12	non pas	n51003022010	μὴ	μή	G3361	translation	
+COL 3:22	14	seulement	_	seulement	adverb								
+COL 3:22	15	sous	_	sous	preposition			n51003022011	ἐν	ἐν	G1722	translation	
+COL 3:22	16	leurs	_	leur	possessive_determiner								
+COL 3:22	17	yeux	,_	œil	noun			n51003022012	ὀφθαλμοδουλίαις	ὀφθαλμοδουλία	G3787	translation	
+COL 3:22	18	comme	_	comme	subordinating_conjunction			n51003022013	ὡς	ὡς	G5613	translation	
+COL 3:22	19	pour	_	pour	preposition								
+COL 3:22	20	plaire	_	plaire	verb	20	plaire aux hommes	n51003022014	ἀνθρωπάρεσκοι	ἀνθρωπάρεσκος	G441	translation	
+COL 3:22	21	aux	_	au	contracted_article	20	plaire aux hommes	n51003022014	ἀνθρωπάρεσκοι	ἀνθρωπάρεσκος	G441	translation	
+COL 3:22	22	hommes	,_	homme	noun	20	plaire aux hommes	n51003022014	ἀνθρωπάρεσκοι	ἀνθρωπάρεσκος	G441	translation	
+COL 3:22	23	mais	_	mais	coordinating_conjunction			n51003022015	ἀλλ’	ἀλλά	G235	translation	
+COL 3:22	24	avec	_	avec	preposition			n51003022016	ἐν	ἐν	G1722	translation	
+COL 3:22	25	simplicité	_	simplicité	noun			n51003022017	ἁπλότητι	ἁπλότης	G572	translation	
+COL 3:22	26	de	_	de	preposition								
+COL 3:22	27	cœur	,_	cœur	noun			n51003022018	καρδίας	καρδία	G2588	translation	
+COL 3:22	28	dans	_	dans	preposition								
+COL 3:22	29	la	_	le	definite_article								
+COL 3:22	30	crainte	_	crainte	noun			n51003022019	φοβούμενοι	φοβέομαι	G5399	translation	
+COL 3:22	31	du	_	du	contracted_article								
+COL 3:22	32	Seigneur	.	seigneur	noun			n51003022021	κύριον	κύριος	G2962	translation	person:BD0002
+COL 3:23	1	Tout	_	tout	indefinite_pronoun								
+COL 3:23	2	ce	_	ce	demonstrative_pronoun			n51003023001	ὃ	ὅς	G3739	translation	
+COL 3:23	3	que	_	que	relative_pronoun			n51003023001	ὃ	ὅς	G3739	translation	
+COL 3:23	4	vous	_	vous	personal_pronoun			n51003023003	ποιῆτε	ποιέω	G4160	subject	group:G08?
+COL 3:23	5	faites	,_	faire	verb			n51003023003	ποιῆτε	ποιέω	G4160	translation	
+COL 3:23	6	faites	-	faire	verb			n51003023006	ἐργάζεσθε	ἐργάζομαι	G2038	translation	
+COL 3:23	7	le	_	le	definite_article								
+COL 3:23	8	de	_	de	preposition			n51003023004	ἐκ	ἐκ	G1537	translation	
+COL 3:23	9	bon	_	bon	adjective	9	bon cœur	n51003023005	ψυχῆς	ψυχή	G5590	translation	
+COL 3:23	10	cœur	,_	cœur	noun	9	bon cœur	n51003023005	ψυχῆς	ψυχή	G5590	translation	
+COL 3:23	11	comme	_	comme	subordinating_conjunction			n51003023007	ὡς	ὡς	G5613	translation	
+COL 3:23	12	pour	_	pour	preposition								
+COL 3:23	13	le	_	le	definite_article			n51003023008	τῷ	ὁ	G3588	translation	
+COL 3:23	14	Seigneur	_	seigneur	noun			n51003023009	κυρίῳ	κύριος	G2962	translation	person:BD0002
+COL 3:23	15	et	_	et	coordinating_conjunction			n51003023010	καὶ	καί	G2532	translation	
+COL 3:23	16	non	_	non	negation			n51003023011	οὐκ	οὐ	G3756	translation	
+COL 3:23	17	pour	_	pour	preposition								
+COL 3:23	18	des	_	des	indefinite_article								
+COL 3:23	19	hommes	,	homme	noun			n51003023012	ἀνθρώποις	ἄνθρωπος	G444	translation	
+COL 3:24	1	sachant	_	savoir	verb			n51003024001	εἰδότες	οἶδα	G1492	translation	
+COL 3:24	2	que	_	que	subordinating_conjunction			n51003024002	ὅτι	ὅτι	G3754	translation	
+COL 3:24	3	vous	_	vous	personal_pronoun			n51003024005	ἀπολήμψεσθε	ἀπολαμβάνω	G618	subject	group:G08?
+COL 3:24	4	recevrez	_	recevoir	verb			n51003024005	ἀπολήμψεσθε	ἀπολαμβάνω	G618	translation	
+COL 3:24	5	du	_	du	contracted_article			n51003024003	ἀπὸ	ἀπό	G575	translation	
+COL 3:24	6	Seigneur	_	seigneur	noun			n51003024004	κυρίου	κύριος	G2962	translation	person:BD0002
+COL 3:24	7	l	’	le	definite_article			n51003024008	τῆς	ὁ	G3588	translation	
+COL 3:24	8	héritage	_	héritage	noun			n51003024009	κληρονομίας	κληρονομία	G2817	translation	
+COL 3:24	9	pour	_	pour	preposition								
+COL 3:24	10	récompense	._	récompense	noun			n51003024007	ἀνταπόδοσιν	ἀνταπόδοσις	G469	translation	
+COL 3:24	11	Servez	_	servir	verb			n51003024013	δουλεύετε	δουλεύω	G1398	translation	
+COL 3:24	12	Christ	,_	christ	noun			n51003024012	Χριστῷ	Χριστός	G5547	translation	person:BD0002
+COL 3:24	13	le	_	le	definite_article			n51003024010	τῷ	ὁ	G3588	translation	
+COL 3:24	14	Seigneur	.	seigneur	noun			n51003024011	κυρίῳ	κύριος	G2962	translation	person:BD0002
+COL 3:25	1	Car	_	car	coordinating_conjunction			n51003025002	γὰρ	γάρ	G1063	translation	
+COL 3:25	2	celui	_	celui	demonstrative_pronoun			n51003025001	ὁ	ὁ	G3588	translation	
+COL 3:25	3	qui	_	qui	relative_pronoun			n51003025003	ἀδικῶν	ἀδικέω	G91	relative	
+COL 3:25	4	agit	_	agir	verb	4	agir injustement	n51003025003	ἀδικῶν	ἀδικέω	G91	translation	
+COL 3:25	5	injustement	_	injustement	adverb	4	agir injustement	n51003025003	ἀδικῶν	ἀδικέω	G91	translation	
+COL 3:25	6	recevra	_	recevoir	verb			n51003025004	κομίσεται	κομίζω	G2865	translation	
+COL 3:25	7	selon	_	selon	preposition								
+COL 3:25	8	son	_	son	possessive_determiner			n51003025005	ὃ	ὅς	G3739	translation	
+COL 3:25	9	injustice	,_	injustice	noun			n51003025006	ἠδίκησεν	ἀδικέω	G91	translation	
+COL 3:25	10	et	_	et	coordinating_conjunction			n51003025007	καὶ	καί	G2532	translation	
+COL 3:25	11	il	_	il	personal_pronoun								
+COL 3:25	12	n	’	ne	negation			n51003025008	οὐκ	οὐ	G3756	translation	
+COL 3:25	13	y	_	y	personal_pronoun								
+COL 3:25	14	a	_	avoir	verb			n51003025009	ἔστιν	εἰμί	G1510	translation	
+COL 3:25	15	point	_	point	negation			n51003025008	οὐκ	οὐ	G3756	translation	
+COL 3:25	16	d	’	de	preposition								
+COL 3:25	17	acception	_	acception	noun	17	acception de personnes	n51003025010	προσωπολημψία	προσωπολημψία	G4382	translation	
+COL 3:25	18	de	_	de	preposition	17	acception de personnes	n51003025010	προσωπολημψία	προσωπολημψία	G4382	translation	
+COL 3:25	19	personnes	.	personne	noun	17	acception de personnes	n51003025010	προσωπολημψία	προσωπολημψία	G4382	translation	
+COL 4:1	1	Maîtres	,_	maître	noun			n51004001002	κύριοι	κύριος	G2962	translation	
+COL 4:1	2	accordez	_	accorder	verb			n51004001010	παρέχεσθε	παρέχω	G3930	translation	
+COL 4:1	3	à	_	à	preposition								
+COL 4:1	4	vos	_	votre	possessive_determiner								group:G08?
+COL 4:1	5	serviteurs	_	serviteur	noun			n51004001009	δούλοις	δοῦλος	G1401	translation	
+COL 4:1	6	ce	_	ce	demonstrative_pronoun			n51004001003	τὸ	ὁ	G3588	translation	
+COL 4:1	7	qui	_	qui	relative_pronoun								
+COL 4:1	8	est	_	être	verb								
+COL 4:1	9	juste	_	juste	adjective			n51004001004	δίκαιον	δίκαιος	G1342	translation	
+COL 4:1	10	et	_	et	coordinating_conjunction			n51004001005	καὶ	καί	G2532	translation	
+COL 4:1	11	équitable	,_	équitable	adjective			n51004001007	ἰσότητα	ἰσότης	G2471	translation	
+COL 4:1	12	sachant	_	savoir	verb			n51004001011	εἰδότες	οἶδα	G1492	translation	
+COL 4:1	13	que	_	que	subordinating_conjunction			n51004001012	ὅτι	ὅτι	G3754	translation	
+COL 4:1	14	vous	_	vous	personal_pronoun			n51004001014	ὑμεῖς	σύ	G4771	translation	group:G08?
+COL 4:1	15	aussi	_	aussi	adverb			n51004001013	καὶ	καί	G2532	translation	
+COL 4:1	16	vous	_	vous	personal_pronoun			n51004001015	ἔχετε	ἔχω	G2192	subject	group:G08?
+COL 4:1	17	avez	_	avoir	verb			n51004001015	ἔχετε	ἔχω	G2192	translation	
+COL 4:1	18	un	_	un	indefinite_article								
+COL 4:1	19	maître	_	maître	noun			n51004001016	κύριον	κύριος	G2962	translation	person:BD0002
+COL 4:1	20	dans	_	dans	preposition			n51004001017	ἐν	ἐν	G1722	translation	
+COL 4:1	21	le	_	le	definite_article								
+COL 4:1	22	ciel	.	ciel	noun			n51004001018	οὐρανῷ	οὐρανός	G3772	translation	
+COL 4:2	1	Persévérez	_	persévérer	verb			n51004002003	προσκαρτερεῖτε	προσκαρτερέω	G4342	translation	
+COL 4:2	2	dans	_	dans	preposition								
+COL 4:2	3	la	_	le	definite_article			n51004002001	Τῇ	ὁ	G3588	translation	
+COL 4:2	4	prière	,_	prière	noun			n51004002002	προσευχῇ	προσευχή	G4335	translation	
+COL 4:2	5	veillez		veiller	verb			n51004002004	γρηγοροῦντες	γρηγορέω	G1127	translation	
+COL 4:2	6	-											
+COL 4:2	7	y	_	y	personal_pronoun			n51004002006	αὐτῇ	αὐτός	G846	translation	
+COL 4:2	8	avec	_	avec	preposition			n51004002007	ἐν	ἐν	G1722	translation	
+COL 4:2	9	actions	_	action	noun	9	action de grâces	n51004002008	εὐχαριστίᾳ	εὐχαριστία	G2169	translation	object:O:1.5.4
+COL 4:2	10	de	_	de	preposition	9	action de grâces	n51004002008	εὐχαριστίᾳ	εὐχαριστία	G2169	translation	
+COL 4:2	11	grâces	.	grâce	noun	9	action de grâces	n51004002008	εὐχαριστίᾳ	εὐχαριστία	G2169	translation	
+COL 4:3	1	Priez	_	prier	verb			n51004003001	προσευχόμενοι	προσεύχομαι	G4336	translation	
+COL 4:3	2	en	_	en	preposition	2	en même temps	n51004003002	ἅμα	ἅμα	G260	translation	
+COL 4:3	3	même	_	même	adjective	2	en même temps	n51004003002	ἅμα	ἅμα	G260	translation	
+COL 4:3	4	temps	_	temps	noun	2	en même temps	n51004003002	ἅμα	ἅμα	G260	translation	
+COL 4:3	5	pour	_	pour	preposition			n51004003004	περὶ	περί	G4012	translation	
+COL 4:3	6	nous	,_	nous	personal_pronoun			n51004003005	ἡμῶν	ἐγώ	G1473	translation	
+COL 4:3	7	afin	_	afin	subordinating_conjunction			n51004003006	ἵνα	ἵνα	G2443	translation	
+COL 4:3	8	que	_	que	subordinating_conjunction			n51004003006	ἵνα	ἵνα	G2443	translation	
+COL 4:3	9	Dieu	_	Dieu	proper_noun			n51004003008	θεὸς	θεός	G2316	translation	person:BD0001
+COL 4:3	10	nous	_	nous	personal_pronoun			n51004003010	ἡμῖν	ἐγώ	G1473	translation	
+COL 4:3	11	ouvre	_	ouvrir	verb			n51004003009	ἀνοίξῃ	ἀνοίγω	G455	translation	
+COL 4:3	12	une	_	un	indefinite_article								
+COL 4:3	13	porte	_	porte	noun			n51004003011	θύραν	θύρα	G2374	translation	object:O:9.4.34
+COL 4:3	14	pour	_	pour	preposition								
+COL 4:3	15	la	_	le	definite_article			n51004003012	τοῦ	ὁ	G3588	translation	
+COL 4:3	16	parole	,_	parole	noun			n51004003013	λόγου	λόγος	G3056	translation	
+COL 4:3	17	en	_	en	preposition								
+COL 4:3	18	sorte	_	sorte	noun								
+COL 4:3	19	que	_	que	subordinating_conjunction								
+COL 4:3	20	je	_	je	personal_pronoun								person:BP2474
+COL 4:3	21	puisse	_	pouvoir	verb			n51004003014	λαλῆσαι	λαλέω	G2980	translation	
+COL 4:3	22	annoncer	_	annoncer	verb			n51004003014	λαλῆσαι	λαλέω	G2980	translation	
+COL 4:3	23	le	_	le	definite_article			n51004003015	τὸ	ὁ	G3588	translation	
+COL 4:3	24	mystère	_	mystère	noun			n51004003016	μυστήριον	μυστήριον	G3466	translation	
+COL 4:3	25	de	_	de	preposition								
+COL 4:3	26	Christ	,_	christ	noun			n51004003018	Χριστοῦ	Χριστός	G5547	translation	person:BD0002
+COL 4:3	27	pour	_	pour	preposition			n51004003019	δι’	διά	G1223	translation	
+COL 4:3	28	lequel	_	lequel	relative_pronoun			n51004003020	ὃ	ὅς	G3739	translation	
+COL 4:3	29	je	_	je	personal_pronoun			n51004003022	δέδεμαι	δέω	G1210	subject	person:BP2474
+COL 4:3	30	suis	_	être	verb	30	être dans les chaînes	n51004003022	δέδεμαι	δέω	G1210	translation	
+COL 4:3	31	dans	_	dans	preposition	30	être dans les chaînes	n51004003022	δέδεμαι	δέω	G1210	translation	
+COL 4:3	32	les	_	le	definite_article	30	être dans les chaînes	n51004003022	δέδεμαι	δέω	G1210	translation	
+COL 4:3	33	chaînes	,	chaîne	noun	30	être dans les chaînes	n51004003022	δέδεμαι	δέω	G1210	translation	object:O:2.4.19
+COL 4:4	1	et	_	et	coordinating_conjunction			n51004004001	ἵνα	ἵνα	G2443	translation	
+COL 4:4	2	le	_	le	personal_pronoun			n51004004003	αὐτὸ	αὐτός	G846	translation	
+COL 4:4	3	faire	_	faire	verb	3	faire connaître	n51004004002	φανερώσω	φανερόω	G5319	translation	
+COL 4:4	4	connaître	_	connaître	verb	3	faire connaître	n51004004002	φανερώσω	φανερόω	G5319	translation	
+COL 4:4	5	comme	_	comme	subordinating_conjunction			n51004004004	ὡς	ὡς	G5613	translation	
+COL 4:4	6	je	_	je	personal_pronoun			n51004004006	με	ἐγώ	G1473	translation	person:BP2474
+COL 4:4	7	dois	_	devoir	verb			n51004004005	δεῖ	δέω	G1163	translation	
+COL 4:4	8	en	_	en	personal_pronoun								
+COL 4:4	9	parler	.	parler	verb			n51004004007	λαλῆσαι	λαλέω	G2980	translation	
+COL 4:5	1	Conduisez	-	conduire	verb			n51004005003	περιπατεῖτε	περιπατέω	G4043	translation	
+COL 4:5	2	vous	_	vous	reflexive_pronoun								group:G08?
+COL 4:5	3	avec	_	avec	preposition			n51004005001	Ἐν	ἐν	G1722	translation	
+COL 4:5	4	sagesse	_	sagesse	noun			n51004005002	σοφίᾳ	σοφία	G4678	translation	
+COL 4:5	5	envers	_	envers	preposition			n51004005004	πρὸς	πρός	G4314	translation	
+COL 4:5	6	ceux	_	ceux	demonstrative_pronoun			n51004005005	τοὺς	ὁ	G3588	translation	
+COL 4:5	7	du	_	du	contracted_article								
+COL 4:5	8	dehors	,_	dehors	adverb			n51004005006	ἔξω	ἔξω	G1854	translation	
+COL 4:5	9	et	_	et	coordinating_conjunction								
+COL 4:5	10	rachetez	_	racheter	verb			n51004005009	ἐξαγοραζόμενοι	ἐξαγοράζω	G1805	translation	
+COL 4:5	11	le	_	le	definite_article			n51004005007	τὸν	ὁ	G3588	translation	
+COL 4:5	12	temps	.	temps	noun			n51004005008	καιρὸν	καιρός	G2540	translation	object:O:6.5.11
+COL 4:6	1	Que	_	que	subordinating_conjunction								
+COL 4:6	2	votre	_	votre	possessive_determiner			n51004006003	ὑμῶν	σύ	G4771	translation	group:G08?
+COL 4:6	3	parole	_	parole	noun			n51004006002	λόγος	λόγος	G3056	translation	
+COL 4:6	4	soit	_	être	auxiliary								
+COL 4:6	5	toujours	_	toujours	adverb			n51004006004	πάντοτε	πάντοτε	G3842	translation	
+COL 4:6	6	accompagnée	_	accompagner	verb								
+COL 4:6	7	de	_	de	preposition			n51004006005	ἐν	ἐν	G1722	translation	
+COL 4:6	8	grâce	,_	grâce	noun			n51004006006	χάριτι	χάρις	G5485	translation	
+COL 4:6	9	assaisonnée	_	assaisonner	verb			n51004006008	ἠρτυμένος	ἀρτύω	G741	translation	
+COL 4:6	10	de	_	de	preposition								
+COL 4:6	11	sel	,_	sel	noun			n51004006007	ἅλατι	ἅλας	G217	translation	object:O:4.2.41
+COL 4:6	12	afin	_	afin	subordinating_conjunction								
+COL 4:6	13	que	_	que	subordinating_conjunction								
+COL 4:6	14	vous	_	vous	personal_pronoun								group:G08?
+COL 4:6	15	sachiez	_	savoir	verb			n51004006009	εἰδέναι	οἶδα	G1492	translation	
+COL 4:6	16	comment	_	comment	adverb			n51004006010	πῶς	πῶς	G4459	translation	
+COL 4:6	17	il	_	il	personal_pronoun								
+COL 4:6	18	faut	_	falloir	verb			n51004006011	δεῖ	δέω	G1163	translation	
+COL 4:6	19	répondre	_	répondre	verb			n51004006015	ἀποκρίνεσθαι	ἀποκρίνομαι	G611	translation	
+COL 4:6	20	à	_	à	preposition								
+COL 4:6	21	chacun	.	chacun	indefinite_pronoun			n51004006014	ἑκάστῳ	ἕκαστος	G1538	translation	
+COL 4:7	1	Tychique	,_	Tychique	proper_noun			n51004007007	Τυχικὸς	Τυχικός	G5190	translation	person:BP2854
+COL 4:7	2	le	_	le	definite_article			n51004007008	ὁ	ὁ	G3588	translation	
+COL 4:7	3	bien-aimé	_	bien-aimé	noun			n51004007009	ἀγαπητὸς	ἀγαπητός	G27	translation	person:BP2854
+COL 4:7	4	frère	_	frère	noun			n51004007010	ἀδελφὸς	ἀδελφός	G80	translation	person:BP2854
+COL 4:7	5	et	_	et	coordinating_conjunction			n51004007011	καὶ	καί	G2532	translation	
+COL 4:7	6	le	_	le	definite_article								
+COL 4:7	7	fidèle	_	fidèle	noun			n51004007012	πιστὸς	πιστός	G4103	translation	
+COL 4:7	8	ministre	,_	ministre	noun			n51004007013	διάκονος	διάκονος	G1249	translation	person:BP2854
+COL 4:7	9	mon	_	mon	possessive_determiner								person:BP2474
+COL 4:7	10	compagnon	_	compagnon	noun	10	compagnon de service	n51004007015	σύνδουλος	σύνδουλος	G4889	translation	person:BP2854
+COL 4:7	11	de	_	de	preposition	10	compagnon de service	n51004007015	σύνδουλος	σύνδουλος	G4889	translation	
+COL 4:7	12	service	_	service	noun	10	compagnon de service	n51004007015	σύνδουλος	σύνδουλος	G4889	translation	
+COL 4:7	13	dans	_	dans	preposition			n51004007016	ἐν	ἐν	G1722	translation	
+COL 4:7	14	le	_	le	definite_article								
+COL 4:7	15	Seigneur	,_	seigneur	noun			n51004007017	κυρίῳ	κύριος	G2962	translation	person:BD0002
+COL 4:7	16	vous	_	vous	personal_pronoun			n51004007006	ὑμῖν	σύ	G4771	translation	group:G08?
+COL 4:7	17	communiquera	_	communiquer	verb			n51004007005	γνωρίσει	γνωρίζω	G1107	translation	
+COL 4:7	18	tout	_	tout	indefinite_pronoun			n51004007004	πάντα	πᾶς	G3956	translation	
+COL 4:7	19	ce	_	ce	demonstrative_pronoun			n51004007001	Τὰ	ὁ	G3588	translation	
+COL 4:7	20	qui	_	qui	relative_pronoun								
+COL 4:7	21	me	_	me	personal_pronoun			n51004007003	ἐμὲ	ἐγώ	G1473	translation	person:BP2474
+COL 4:7	22	concerne	.	concerner	verb			n51004007002	κατ’	κατά	G2596	translation	
+COL 4:8	1	Je	_	je	personal_pronoun			n51004008002	ἔπεμψα	πέμπω	G3992	subject	person:BP2474
+COL 4:8	2	l’		le	personal_pronoun			n51004008001	ὃν	ὅς	G3739	translation	person:BP2854
+COL 4:8	3	envoie	_	envoyer	verb			n51004008002	ἔπεμψα	πέμπω	G3992	translation	
+COL 4:8	4	exprès	_	exprès	adverb			n51004008006	αὐτὸ	αὐτός	G846	translation	
+COL 4:8	5	vers	_	vers	preposition			n51004008003	πρὸς	πρός	G4314	translation	
+COL 4:8	6	vous	,_	vous	personal_pronoun			n51004008004	ὑμᾶς	σύ	G4771	translation	group:G08?
+COL 4:8	7	pour	_	pour	preposition			n51004008005	εἰς	εἰς	G1519	translation	
+COL 4:8	8	que	_	que	subordinating_conjunction			n51004008008	ἵνα	ἵνα	G2443	translation	
+COL 4:8	9	vous	_	vous	personal_pronoun			n51004008009	γνῶτε	γινώσκω	G1097	subject	group:G08?
+COL 4:8	10	connaissiez	_	connaître	verb			n51004008009	γνῶτε	γινώσκω	G1097	translation	
+COL 4:8	11	notre	_	notre	possessive_determiner			n51004008012	ἡμῶν	ἐγώ	G2249	translation	
+COL 4:8	12	situation	,_	situation	noun			n51004008011	περὶ	περί	G4012	translation	
+COL 4:8	13	et	_	et	coordinating_conjunction			n51004008013	καὶ	καί	G2532	translation	
+COL 4:8	14	pour	_	pour	preposition								
+COL 4:8	15	qu	’	que	subordinating_conjunction								
+COL 4:8	16	il	_	il	personal_pronoun			n51004008014	παρακαλέσῃ	παρακαλέω	G3870	subject	person:BP2854
+COL 4:8	17	console	_	consoler	verb			n51004008014	παρακαλέσῃ	παρακαλέω	G3870	translation	
+COL 4:8	18	vos	_	votre	possessive_determiner			n51004008017	ὑμῶν	σύ	G4771	translation	group:G08?
+COL 4:8	19	cœurs	.	cœur	noun			n51004008016	καρδίας	καρδία	G2588	translation	
+COL 4:9	1	Je	_	je	personal_pronoun								person:BP2474
+COL 4:9	2	l	’	le	personal_pronoun								person:BP2854
+COL 4:9	3	envoie	_	envoyer	verb								
+COL 4:9	4	avec	_	avec	preposition			n51004009001	σὺν	σύν	G4862	translation	
+COL 4:9	5	Onésime	,_	Onésime	proper_noun			n51004009002	Ὀνησίμῳ	Ὀνήσιμος	G3682	translation	person:BP2246
+COL 4:9	6	le	_	le	definite_article			n51004009003	τῷ	ὁ	G3588	translation	
+COL 4:9	7	fidèle	_	fidèle	noun			n51004009004	πιστῷ	πιστός	G4103	translation	
+COL 4:9	8	et	_	et	coordinating_conjunction			n51004009005	καὶ	καί	G2532	translation	
+COL 4:9	9	bien-aimé	_	bien-aimé	noun			n51004009006	ἀγαπητῷ	ἀγαπητός	G27	translation	person:BP2246
+COL 4:9	10	frère	,_	frère	noun			n51004009007	ἀδελφῷ	ἀδελφός	G80	translation	person:BP2246
+COL 4:9	11	qui	_	qui	relative_pronoun			n51004009008	ὅς	ὅς	G3739	translation	person:BP2246
+COL 4:9	12	est	_	être	verb			n51004009009	ἐστιν	εἰμί	G1510	translation	
+COL 4:9	13	des	_	des	contracted_article			n51004009010	ἐξ	ἐκ	G1537	translation	
+COL 4:9	14	vôtres	._	vôtre	adjective			n51004009011	ὑμῶν	σύ	G4771	translation	
+COL 4:9	15	Ils	_	ils	personal_pronoun			n51004009014	γνωρίσουσιν	γνωρίζω	G1107	subject	
+COL 4:9	16	vous	_	vous	personal_pronoun			n51004009013	ὑμῖν	σύ	G4771	translation	group:G08?
+COL 4:9	17	informeront	_	informer	verb			n51004009014	γνωρίσουσιν	γνωρίζω	G1107	translation	
+COL 4:9	18	de	_	de	preposition								
+COL 4:9	19	tout	_	tout	indefinite_pronoun			n51004009012	πάντα	πᾶς	G3956	translation	
+COL 4:9	20	ce	_	ce	demonstrative_pronoun			n51004009015	τὰ	ὁ	G3588	translation	
+COL 4:9	21	qui	_	qui	relative_pronoun								
+COL 4:9	22	se	_	se	reflexive_pronoun								
+COL 4:9	23	passe	_	passer	verb								
+COL 4:9	24	ici	.	ici	adverb			n51004009016	ὧδε	ὧδε	G5602	translation	
+COL 4:10	1	Aristarque	,_	Aristarque	proper_noun			n51004010003	Ἀρίσταρχος	Ἀρίσταρχος	G708	translation	person:BP0306
+COL 4:10	2	mon	_	mon	possessive_determiner			n51004010006	μου	ἐγώ	G1473	translation	person:BP2474
+COL 4:10	3	compagnon	_	compagnon	noun	3	compagnon de captivité	n51004010005	συναιχμάλωτός	συναιχμάλωτος	G4869	translation	person:BP0306
+COL 4:10	4	de	_	de	preposition	3	compagnon de captivité	n51004010005	συναιχμάλωτός	συναιχμάλωτος	G4869	translation	
+COL 4:10	5	captivité	,_	captivité	noun	3	compagnon de captivité	n51004010005	συναιχμάλωτός	συναιχμάλωτος	G4869	translation	person:BP0306
+COL 4:10	6	vous	_	vous	personal_pronoun			n51004010002	ὑμᾶς	σύ	G4771	translation	group:G08?
+COL 4:10	7	salue	,_	saluer	verb			n51004010001	Ἀσπάζεται	ἀσπάζομαι	G782	translation	
+COL 4:10	8	ainsi	_	ainsi	adverb	8	ainsi que	n51004010007	καὶ	καί	G2532	translation	
+COL 4:10	9	que	_	que	subordinating_conjunction	8	ainsi que	n51004010007	καὶ	καί	G2532	translation	
+COL 4:10	10	Marc	,_	Marc	proper_noun			n51004010008	Μᾶρκος	Μᾶρκος	G3138	translation	person:BP1676
+COL 4:10	11	le	_	le	definite_article			n51004010009	ὁ	ὁ	G3588	translation	
+COL 4:10	12	cousin	_	cousin	noun			n51004010010	ἀνεψιὸς	ἀνεψιός	G431	translation	person:BP1676
+COL 4:10	13	de	_	de	preposition								
+COL 4:10	14	Barnabas	,_	Barnabas	proper_noun			n51004010011	Βαρναβᾶ	Βαρναβᾶς	G921	translation	person:BP1719
+COL 4:10	15	au	_	au	contracted_article	15	au sujet de	n51004010012	περὶ	περί	G4012	translation	
+COL 4:10	16	sujet	_	sujet	noun	15	au sujet de	n51004010012	περὶ	περί	G4012	translation	
+COL 4:10	17	duquel	_	duquel	relative_pronoun			n51004010013	οὗ	ὅς	G3739	translation	person:BP1676
+COL 4:10	18	vous	_	vous	personal_pronoun			n51004010014	ἐλάβετε	λαμβάνω	G2983	subject	group:G08?
+COL 4:10	19	avez	_	avoir	auxiliary			n51004010014	ἐλάβετε	λαμβάνω	G2983	auxiliary	
+COL 4:10	20	reçu	_	recevoir	verb			n51004010014	ἐλάβετε	λαμβάνω	G2983	translation	
+COL 4:10	21	des	_	des	indefinite_article								
+COL 4:10	22	ordres	_(	ordre	noun			n51004010015	ἐντολάς	ἐντολή	G1785	translation	
+COL 4:10	23	s’		si	subordinating_conjunction			n51004010016	ἐὰν	ἐάν	G1437	translation	
+COL 4:10	24	il	_	il	personal_pronoun			n51004010017	ἔλθῃ	ἔρχομαι	G2064	subject	person:BP1676
+COL 4:10	25	va	_	aller	verb			n51004010017	ἔλθῃ	ἔρχομαι	G2064	translation	
+COL 4:10	26	chez	_	chez	preposition			n51004010018	πρὸς	πρός	G4314	translation	
+COL 4:10	27	vous	,_	vous	personal_pronoun			n51004010019	ὑμᾶς	σύ	G4771	translation	group:G08?
+COL 4:10	28	accueillez	-	accueillir	verb			n51004010020	δέξασθε	δέχομαι	G1209	translation	
+COL 4:10	29	le	)_;	le	definite_article			n51004010021	αὐτόν	αὐτός	G846	translation	person:BP1676
+COL 4:11	1	Jésus	,_	Jésus	proper_noun			n51004011002	Ἰησοῦς	Ἰησοῦς	G2424	translation	person:BP0904
+COL 4:11	2	appelé	_	appeler	verb			n51004011004	λεγόμενος	λέγω	G3004	translation	
+COL 4:11	3	Justus	,_	Justus	proper_noun			n51004011005	Ἰοῦστος	Ἰοῦστος	G2459	translation	person:BP0904
+COL 4:11	4	vous	_	vous	personal_pronoun								group:G08?
+COL 4:11	5	salue	_	saluer	verb								
+COL 4:11	6	aussi	._	aussi	adverb			n51004011001	καὶ	καί	G2532	translation	
+COL 4:11	7	Ils	_	ils	personal_pronoun			n51004011006	οἱ	ὁ	G3588	subject	
+COL 4:11	8	sont	_	être	verb			n51004011007	ὄντες	εἰμί	G1510	translation	
+COL 4:11	9	du	_	du	contracted_article								
+COL 4:11	10	nombre	_	nombre	noun								
+COL 4:11	11	des	_	des	contracted_article			n51004011008	ἐκ	ἐκ	G1537	translation	
+COL 4:11	12	circoncis	,_	circoncis	noun			n51004011009	περιτομῆς	περιτομή	G4061	translation	
+COL 4:11	13	et	_	et	coordinating_conjunction								
+COL 4:11	14	les	_	le	definite_article			n51004011010	οὗτοι	οὗτος	G3778	translation	
+COL 4:11	15	seuls	_	seul	adjective			n51004011011	μόνοι	μόνος	G3441	translation	
+COL 4:11	16	qui	_	qui	relative_pronoun								
+COL 4:11	17	aient	_	avoir	auxiliary								
+COL 4:11	18	travaillé	_	travailler	verb			n51004011012	συνεργοὶ	συνεργός	G4904	translation	
+COL 4:11	19	avec	_	avec	preposition								
+COL 4:11	20	moi	_	moi	personal_pronoun								person:BP2474
+COL 4:11	21	pour	_	pour	preposition			n51004011013	εἰς	εἰς	G1519	translation	
+COL 4:11	22	le	_	le	definite_article			n51004011014	τὴν	ὁ	G3588	translation	
+COL 4:11	23	royaume	_	royaume	noun			n51004011015	βασιλείαν	βασιλεία	G932	translation	object:O:12.5.6
+COL 4:11	24	de	_	de	preposition								
+COL 4:11	25	Dieu	,_	Dieu	proper_noun			n51004011017	θεοῦ	θεός	G2316	translation	person:BD0001
+COL 4:11	26	et	_	et	coordinating_conjunction								
+COL 4:11	27	qui	_	qui	relative_pronoun			n51004011018	οἵτινες	ὅστις	G3748	translation	
+COL 4:11	28	aient	_	avoir	auxiliary			n51004011019	ἐγενήθησάν	γίνομαι	G1096	auxiliary	
+COL 4:11	29	été	_	être	verb			n51004011019	ἐγενήθησάν	γίνομαι	G1096	translation	
+COL 4:11	30	pour	_	pour	preposition								
+COL 4:11	31	moi	_	moi	personal_pronoun			n51004011020	μοι	ἐγώ	G1473	translation	person:BP2474
+COL 4:11	32	une	_	un	indefinite_article								
+COL 4:11	33	consolation	.	consolation	noun			n51004011021	παρηγορία	παρηγορία	G3931	translation	
+COL 4:12	1	Épaphras	,_	Épaphras	proper_noun			n51004012003	Ἐπαφρᾶς	Ἐπαφρᾶς	G1889	translation	person:BP1194
+COL 4:12	2	qui	_	qui	relative_pronoun			n51004012004	ὁ	ὁ	G3588	translation	person:BP1194
+COL 4:12	3	est	_	être	verb								
+COL 4:12	4	des	_	des	indefinite_article			n51004012005	ἐξ	ἐκ	G1537	translation	
+COL 4:12	5	vôtres	,_	vôtre	adjective			n51004012006	ὑμῶν	σύ	G4771	translation	
+COL 4:12	6	vous	_	vous	personal_pronoun			n51004012002	ὑμᾶς	σύ	G4771	translation	group:G08?
+COL 4:12	7	salue	_:_	saluer	verb			n51004012001	ἀσπάζεται	ἀσπάζομαι	G782	translation	
+COL 4:12	8	serviteur	_	serviteur	noun			n51004012007	δοῦλος	δοῦλος	G1401	translation	person:BP1194
+COL 4:12	9	de	_	de	preposition								
+COL 4:12	10	Jésus	-	Jésus	proper_noun								person:BD0002
+COL 4:12	11	Christ	,_	christ	noun			n51004012008	Χριστοῦ	Χριστός	G5547	translation	person:BD0002
+COL 4:12	12	il	_	il	personal_pronoun			n51004012010	ἀγωνιζόμενος	ἀγωνίζομαι	G75	subject	person:BP1194
+COL 4:12	13	ne	_	ne	negation								
+COL 4:12	14	cesse	_	cesser	verb			n51004012009	πάντοτε	πάντοτε	G3842	translation	
+COL 4:12	15	de	_	de	preposition								
+COL 4:12	16	combattre	_	combattre	verb			n51004012010	ἀγωνιζόμενος	ἀγωνίζομαι	G75	translation	
+COL 4:12	17	pour	_	pour	preposition			n51004012011	ὑπὲρ	ὑπέρ	G5228	translation	
+COL 4:12	18	vous	_	vous	personal_pronoun			n51004012012	ὑμῶν	σύ	G4771	translation	group:G08?
+COL 4:12	19	dans	_	dans	preposition			n51004012013	ἐν	ἐν	G1722	translation	
+COL 4:12	20	ses	_	son	possessive_determiner								person:BP1194
+COL 4:12	21	prières	,_	prière	noun			n51004012015	προσευχαῖς	προσευχή	G4335	translation	
+COL 4:12	22	afin	_	afin	subordinating_conjunction			n51004012016	ἵνα	ἵνα	G2443	translation	
+COL 4:12	23	que	,_	que	subordinating_conjunction			n51004012016	ἵνα	ἵνα	G2443	translation	
+COL 4:12	24	parfaits	_	parfait	noun			n51004012018	τέλειοι	τέλειος	G5046	translation	
+COL 4:12	25	et	_	et	coordinating_conjunction			n51004012019	καὶ	καί	G2532	translation	
+COL 4:12	26	pleinement	_	pleinement	adverb	26	pleinement persuadé	n51004012020	πεπληροφορημένοι	πληροφορέω	G4135	translation	
+COL 4:12	27	persuadés	,_	persuader	verb	26	pleinement persuadé	n51004012020	πεπληροφορημένοι	πληροφορέω	G4135	translation	
+COL 4:12	28	vous	_	vous	personal_pronoun			n51004012017	σταθῆτε	ἵστημι	G2476	subject	group:G08?
+COL 4:12	29	persistiez	_	persister	verb			n51004012017	σταθῆτε	ἵστημι	G2476	translation	
+COL 4:12	30	dans	_	dans	preposition			n51004012021	ἐν	ἐν	G1722	translation	
+COL 4:12	31	une	_	un	indefinite_article								
+COL 4:12	32	entière	_	entier	adjective			n51004012022	παντὶ	πᾶς	G3956	translation	
+COL 4:12	33	soumission	_	soumission	noun								
+COL 4:12	34	à	_	à	preposition								
+COL 4:12	35	la	_	le	definite_article								
+COL 4:12	36	volonté	_	volonté	noun			n51004012023	θελήματι	θέλημα	G2307	translation	
+COL 4:12	37	de	_	de	preposition								
+COL 4:12	38	Dieu	.	Dieu	proper_noun			n51004012025	θεοῦ	θεός	G2316	translation	person:BD0001
+COL 4:13	1	Car	_	car	coordinating_conjunction			n51004013002	γὰρ	γάρ	G1063	translation	
+COL 4:13	2	je	_	je	personal_pronoun			n51004013001	μαρτυρῶ	μαρτυρέω	G3140	subject	person:BP2474
+COL 4:13	3	lui	_	lui	personal_pronoun			n51004013003	αὐτῷ	αὐτός	G846	translation	person:BP1194
+COL 4:13	4	rends	_	rendre	verb	4	rendre témoignage	n51004013001	μαρτυρῶ	μαρτυρέω	G3140	translation	
+COL 4:13	5	le	_	le	definite_article	4	rendre témoignage	n51004013001	μαρτυρῶ	μαρτυρέω	G3140	translation	
+COL 4:13	6	témoignage	_	témoignage	noun	4	rendre témoignage	n51004013001	μαρτυρῶ	μαρτυρέω	G3140	translation	
+COL 4:13	7	qu’		que	relative_pronoun			n51004013004	ὅτι	ὅτι	G3754	translation	
+COL 4:13	8	il	_	il	personal_pronoun			n51004013005	ἔχει	ἔχω	G2192	subject	person:BP1194
+COL 4:13	9	a	_	avoir	verb			n51004013005	ἔχει	ἔχω	G2192	translation	
+COL 4:13	10	une	_	un	indefinite_article								
+COL 4:13	11	grande	_	grand	adjective			n51004013006	πολὺν	πολύς	G4183	translation	
+COL 4:13	12	sollicitude	_	sollicitude	noun			n51004013007	πόνον	πόνος	G4192	translation	
+COL 4:13	13	pour	_	pour	preposition			n51004013008	ὑπὲρ	ὑπέρ	G5228	translation	
+COL 4:13	14	vous	,_	vous	personal_pronoun			n51004013009	ὑμῶν	σύ	G4771	translation	group:G08?
+COL 4:13	15	pour	_	pour	preposition								
+COL 4:13	16	ceux	_	ceux	demonstrative_pronoun			n51004013011	τῶν	ὁ	G3588	translation	
+COL 4:13	17	de	_	de	preposition			n51004013012	ἐν	ἐν	G1722	translation	
+COL 4:13	18	Laodicée	,_	Laodicée	proper_noun			n51004013013	Λαοδικείᾳ	Λαοδίκεια	G2993	translation	place:Laodicea
+COL 4:13	19	et	_	et	coordinating_conjunction			n51004013014	καὶ	καί	G2532	translation	
+COL 4:13	20	pour	_	pour	preposition								
+COL 4:13	21	ceux	_	ceux	demonstrative_pronoun			n51004013015	τῶν	ὁ	G3588	translation	
+COL 4:13	22	d’		de	preposition			n51004013016	ἐν	ἐν	G1722	translation	
+COL 4:13	23	Hiérapolis	.	Hiérapolis	proper_noun			n51004013017	Ἱεραπόλει	Ἱεράπολις	G2404	translation	place:Hierapolis
+COL 4:14	1	Luc	,_	Luc	proper_noun			n51004014003	Λουκᾶς	Λουκᾶς	G3065	translation	person:BP1833
+COL 4:14	2	le	_	le	definite_article			n51004014004	ὁ	ὁ	G3588	translation	
+COL 4:14	3	médecin	_	médecin	noun			n51004014005	ἰατρὸς	ἰατρός	G2395	translation	person:BP1833|object:O:13.4.4
+COL 4:14	4	bien-aimé	,_	bien-aimé	adjective			n51004014007	ἀγαπητὸς	ἀγαπητός	G27	translation	
+COL 4:14	5	vous	_	vous	personal_pronoun			n51004014002	ὑμᾶς	σύ	G4771	translation	group:G08?
+COL 4:14	6	salue	,_	saluer	verb			n51004014001	ἀσπάζεται	ἀσπάζομαι	G782	translation	
+COL 4:14	7	ainsi	_	ainsi	adverb	7	ainsi que	n51004014008	καὶ	καί	G2532	translation	
+COL 4:14	8	que	_	que	subordinating_conjunction	7	ainsi que	n51004014008	καὶ	καί	G2532	translation	
+COL 4:14	9	Démas	.	Démas	proper_noun			n51004014009	Δημᾶς	Δημᾶς	G1214	translation	person:BP1005
+COL 4:15	1	Saluez	_	saluer	verb			n51004015001	ἀσπάσασθε	ἀσπάζομαι	G782	translation	
+COL 4:15	2	les	_	le	definite_article			n51004015002	τοὺς	ὁ	G3588	translation	
+COL 4:15	3	frères	_	frère	noun			n51004015005	ἀδελφοὺς	ἀδελφός	G80	translation	group:G08?
+COL 4:15	4	qui	_	qui	relative_pronoun			n51004015002	τοὺς	ὁ	G3588	translation	
+COL 4:15	5	sont	_	être	verb								
+COL 4:15	6	à	_	à	preposition			n51004015003	ἐν	ἐν	G1722	translation	
+COL 4:15	7	Laodicée	,_	Laodicée	proper_noun			n51004015004	Λαοδικείᾳ	Λαοδίκεια	G2993	translation	place:Laodicea
+COL 4:15	8	et	_	et	coordinating_conjunction			n51004015006	καὶ	καί	G2532	translation	
+COL 4:15	9	Nymphas	,_	Nymphas	proper_noun			n51004015007	Νύμφαν	Νύμφας	G3564	translation	person:BP3088
+COL 4:15	10	et	_	et	coordinating_conjunction			n51004015008	καὶ	καί	G2532	translation	
+COL 4:15	11	l	’	le	definite_article			n51004015009	τὴν	ὁ	G3588	translation	
+COL 4:15	12	Église	_	église	noun			n51004015013	ἐκκλησίαν	ἐκκλησία	G1577	translation	group:G30?|object:O:2.2.10
+COL 4:15	13	qui	_	qui	relative_pronoun			n51004015009	τὴν	ὁ	G3588	translation	
+COL 4:15	14	est	_	être	verb								
+COL 4:15	15	dans	_	dans	preposition			n51004015010	κατ’	κατά	G2596	translation	
+COL 4:15	16	sa	_	son	possessive_determiner			n51004015012	αὐτῆς	αὐτός	G846	translation	person:BP3088
+COL 4:15	17	maison	.	maison	noun			n51004015011	οἶκον	οἶκος	G3624	translation	object:Z:3.1
+COL 4:16	1	Lorsque	_	lorsque	subordinating_conjunction			n51004016002	ὅταν	ὅταν	G3752	translation	
+COL 4:16	2	cette	_	cette	demonstrative_determiner								
+COL 4:16	3	lettre	_	lettre	noun			n51004016007	ἐπιστολή	ἐπιστολή	G1992	translation	object:O:23.6.7
+COL 4:16	4	aura	_	avoir	auxiliary			n51004016003	ἀναγνωσθῇ	ἀναγινώσκω	G314	auxiliary	
+COL 4:16	5	été	_	être	auxiliary			n51004016003	ἀναγνωσθῇ	ἀναγινώσκω	G314	auxiliary	
+COL 4:16	6	lue	_	lire	verb			n51004016003	ἀναγνωσθῇ	ἀναγινώσκω	G314	translation	
+COL 4:16	7	chez	_	chez	preposition			n51004016004	παρ’	παρά	G3844	translation	
+COL 4:16	8	vous	,_	vous	personal_pronoun			n51004016005	ὑμῖν	σύ	G4771	translation	group:G08?
+COL 4:16	9	faites	_	faire	verb			n51004016008	ποιήσατε	ποιέω	G4160	translation	
+COL 4:16	10	en	_	en	preposition								
+COL 4:16	11	sorte	_	sorte	noun								
+COL 4:16	12	qu’		que	subordinating_conjunction			n51004016009	ἵνα	ἵνα	G2443	translation	
+COL 4:16	13	elle	_	elle	personal_pronoun			n51004016015	ἀναγνωσθῇ	ἀναγινώσκω	G314	subject	
+COL 4:16	14	soit	_	être	auxiliary			n51004016015	ἀναγνωσθῇ	ἀναγινώσκω	G314	auxiliary	
+COL 4:16	15	aussi	_	aussi	adverb			n51004016010	καὶ	καί	G2532	translation	
+COL 4:16	16	lue	_	lire	verb			n51004016015	ἀναγνωσθῇ	ἀναγινώσκω	G314	translation	
+COL 4:16	17	dans	_	dans	preposition			n51004016011	ἐν	ἐν	G1722	translation	
+COL 4:16	18	l	’	le	definite_article			n51004016012	τῇ	ὁ	G3588	translation	
+COL 4:16	19	Église	_	église	noun			n51004016014	ἐκκλησίᾳ	ἐκκλησία	G1577	translation	group:G30?|object:O:2.2.10
+COL 4:16	20	des	_	des	contracted_article								
+COL 4:16	21	Laodicéens	,_	Laodicéens	proper_noun			n51004016013	Λαοδικέων	Λαοδικεύς	G2994	translation	group:G10
+COL 4:16	22	et	_	et	coordinating_conjunction			n51004016016	καὶ	καί	G2532	translation	
+COL 4:16	23	que	_	que	subordinating_conjunction			n51004016020	ἵνα	ἵνα	G2443	translation	
+COL 4:16	24	vous	_	vous	personal_pronoun			n51004016022	ὑμεῖς	σύ	G4771	translation	group:G08?
+COL 4:16	25	lisiez	_	lire	verb			n51004016023	ἀναγνῶτε	ἀναγινώσκω	G314	translation	
+COL 4:16	26	à	_	à	preposition	26	à son tour	n51004016021	καὶ	καί	G2532	translation	
+COL 4:16	27	votre	_	votre	possessive_determiner	26	à son tour	n51004016021	καὶ	καί	G2532	translation	group:G08?
+COL 4:16	28	tour	_	tour	noun	26	à son tour	n51004016021	καὶ	καί	G2532	translation	
+COL 4:16	29	celle	_	celle	demonstrative_pronoun			n51004016017	τὴν	ὁ	G3588	translation	
+COL 4:16	30	qui	_	qui	relative_pronoun								
+COL 4:16	31	vous	_	vous	personal_pronoun								group:G08?
+COL 4:16	32	arrivera	_	arriver	verb								
+COL 4:16	33	de	_	de	preposition			n51004016018	ἐκ	ἐκ	G1537	translation	
+COL 4:16	34	Laodicée	.	Laodicée	proper_noun			n51004016019	Λαοδικείας	Λαοδίκεια	G2993	translation	place:Laodicea
+COL 4:17	1	Et	_	et	coordinating_conjunction			n51004017001	καὶ	καί	G2532	translation	
+COL 4:17	2	dites	_	dire	verb			n51004017002	εἴπατε	λέγω	G3004	translation	
+COL 4:17	3	à	_	à	preposition								
+COL 4:17	4	Archippe	_:_	Archippe	proper_noun			n51004017003	Ἀρχίππῳ	Ἄρχιππος	G751	translation	person:BP0292
+COL 4:17	5	Prends	_	prendre	verb			n51004017004	Βλέπε	βλέπω	G991	translation	
+COL 4:17	6	garde	_	garde	noun			n51004017004	Βλέπε	βλέπω	G991	translation	
+COL 4:17	7	au	_	au	contracted_article								
+COL 4:17	8	ministère	_	ministère	noun			n51004017006	διακονίαν	διακονία	G1248	translation	
+COL 4:17	9	que	_	que	subordinating_conjunction			n51004017007	ἣν	ὅς	G3739	translation	
+COL 4:17	10	tu	_	tu	personal_pronoun			n51004017008	παρέλαβες	παραλαμβάνω	G3880	subject	person:BP0292
+COL 4:17	11	as	_	avoir	auxiliary			n51004017008	παρέλαβες	παραλαμβάνω	G3880	auxiliary	
+COL 4:17	12	reçu	_	recevoir	verb			n51004017008	παρέλαβες	παραλαμβάνω	G3880	translation	
+COL 4:17	13	dans	_	dans	preposition			n51004017009	ἐν	ἐν	G1722	translation	
+COL 4:17	14	le	_	le	definite_article								
+COL 4:17	15	Seigneur	,_	seigneur	noun			n51004017010	κυρίῳ	κύριος	G2962	translation	person:BD0002
+COL 4:17	16	afin	_	afin	subordinating_conjunction			n51004017011	ἵνα	ἵνα	G2443	translation	
+COL 4:17	17	de	_	de	preposition			n51004017011	ἵνα	ἵνα	G2443	translation	
+COL 4:17	18	le	_	le	definite_article			n51004017012	αὐτὴν	ἑαυτοῦ	G846	translation	
+COL 4:17	19	bien	_	bien	adverb	19	bien remplir	n51004017013	πληροῖς	πληρόω	G4137	translation	
+COL 4:17	20	remplir	.	remplir	verb	19	bien remplir	n51004017013	πληροῖς	πληρόω	G4137	translation	
+COL 4:18	1	Je	_	je	personal_pronoun								person:BP2474
+COL 4:18	2	vous	_	vous	personal_pronoun								group:G08?
+COL 4:18	3	salue	,_	saluer	verb			n51004018002	ἀσπασμὸς	ἀσπασμός	G783	translation	
+COL 4:18	4	moi	_	moi	personal_pronoun								person:BP2474
+COL 4:18	5	Paul	,_	Paul	proper_noun			n51004018006	Παύλου	Παῦλος	G3972	translation	person:BP2474
+COL 4:18	6	de	_	de	preposition								
+COL 4:18	7	ma	_	mon	possessive_determiner			n51004018004	ἐμῇ	ἐμός	G1699	translation	person:BP2474
+COL 4:18	8	propre	_	propre	adjective			n51004018004	ἐμῇ	ἐμός	G1699	translation	
+COL 4:18	9	main	._	main	noun			n51004018005	χειρὶ	χείρ	G5495	translation	
+COL 4:18	10	Souvenez	-	souvenir	verb	10	se souvenir	n51004018007	μνημονεύετέ	μνημονεύω	G3421	translation	
+COL 4:18	11	vous	_	vous	reflexive_pronoun	10	se souvenir						group:G08?
+COL 4:18	12	de	_	de	preposition								
+COL 4:18	13	mes	_	mon	possessive_determiner			n51004018008	μου	ἐγώ	G1473	translation	person:BP2474
+COL 4:18	14	liens	._	lien	noun			n51004018010	δεσμῶν	δεσμός	G1199	translation	object:O:2.4.19
+COL 4:18	15	Que	_	que	subordinating_conjunction								
+COL 4:18	16	la	_	le	definite_article			n51004018011	ἡ	ὁ	G3588	translation	
+COL 4:18	17	grâce	_	grâce	noun			n51004018012	χάρις	χάρις	G5485	translation	
+COL 4:18	18	soit	_	être	coordinating_conjunction								
+COL 4:18	19	avec	_	avec	preposition			n51004018013	μεθ’	μετά	G3326	translation	
+COL 4:18	20	vous	_!	vous	personal_pronoun			n51004018014	ὑμῶν	σύ	G4771	translation	group:G08?

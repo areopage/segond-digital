@@ -1,0 +1,38 @@
+name: Signaler une erreur / Report an error
+description: Lemme, lien au grec, personne, lieu, scène… / Lemma, Greek link, person, place, scene…
+title: "[Marc 1,24] "
+body:
+  - type: input
+    id: verset
+    attributes:
+      label: Verset / Verse
+      placeholder: Marc 1,24
+    validations:
+      required: true
+  - type: input
+    id: mot
+    attributes:
+      label: Mot concerné / Word
+      placeholder: "« Tu », dans « Tu es venu »"
+    validations:
+      required: true
+  - type: dropdown
+    id: sorte
+    attributes:
+      label: Ce qui est faux / What is wrong
+      options:
+        - Lemme ou catégorie / Lemma or part of speech
+        - Lien au grec / Link to the Greek
+        - Personne, groupe, lieu, objet, animal, plante / Person, group, place, object, animal, plant
+        - Scène, parole ou péricope / Scene, speech or pericope
+        - Note ou description / Note or description
+        - Autre / Other
+    validations:
+      required: true
+  - type: textarea
+    id: proposition
+    attributes:
+      label: Votre proposition / Your suggestion
+      description: Dites, si possible, ce qui la justifie. / If possible, say what supports it.
+    validations:
+      required: true

@@ -1,0 +1,1483 @@
+id	type	name_fr	aliases_fr	name_en	tipnr	within	description_fr	mentions	probable_mentions	verses
+person:BD0001	person	Dieu	YHWH	God				3036	55	1807
+person:BD0002	person	Jésus-Christ	Jésus|Christ	Jesus Christ	Jesus@Isa.7.14-Rev			7545	626	3456
+person:BP0001	person	Aaron		Aaron	Aaron@Exo.4.14-Heb			5	0	5
+person:BP0002	person	Abaddon/Apollyon						4	0	1
+person:BP0013	person	Abel		Abel	Abel@Gen.4.2-Heb			11	0	5
+person:BP0020	person	Abiathar		Abiathar	Abiathar@1Sa.22.20-Mrk			3	0	1
+person:BP0036	person	Abia (classe sacerdotale)		Abijah	Abijah@1Ch.24.10-Luk			1	0	1
+person:BP0038	person	Abijam		Abijah	Abijah@1Ki.14.31-Mat			2	0	1
+person:BP0056	person	Abiud		Abiud	Abiud@Mat.1.13			2	0	1
+person:BP0058	person	Abraham		Abraham	Abraham@Gen.11.26-1Pe			186	0	92
+person:BP0060	person	Achaïcus		Achaicus	Achaicus@1Co.16.17-			1	0	1
+person:BP0065	person	Achim		Achim	Achim@Mat.1.14			2	0	1
+person:BP0078	person	Adam		Adam	Adam@Gen.2.19-Jud			23	0	14
+person:BP0081	person	Addi		Addi	Addi@Luk.3.28			2	0	1
+person:BP0106	person	Énée		Aeneas	Aeneas@Act.9.33-			8	0	3
+person:BP0107	person	Agabus		Agabus	Agabus@Act.11.28-			2	0	2
+person:BP0111	person	Agrippa (Hérode Agrippa II)		Agrippa	Agrippa@Act.25.13-			34	0	18
+person:BP0118	person	Achaz		Ahaz	Ahaz@2Ki.15.38-Mat			2	0	1
+person:BP0186	person	Alexandre (fils Simon Cyrène)		Alexander	Alexander@Mrk.15.21			1	0	1
+person:BP0187	person	Alexandre (parent Anne)		Alexander	Alexander@Act.4.6			1	0	1
+person:BP0188	person	Alexandre (Juif Éphèse)		Alexander	Alexander@Act.19.33			4	0	2
+person:BP0189	person	Alexandre (forgeron)		Alexander	Alexander@1Ti.1.20-2Ti			6	0	2
+person:BP0192	person	Alphée		Alphaeus	Alphaeus@Mat.10.3-Act			5	0	5
+person:BP0228	person	Amminadab		Amminadab	Amminadab@Exo.6.23-Luk			4	0	2
+person:BP0236	person	Amon (Juda)		Amon	Amon@2Ki.21.18-Mat			2	0	1
+person:BP0239	person	Amos (fils Naoum)		Amos	Amos@Luk.3.25			2	0	1
+person:BP0241	person	Amplias		Ampliatus	Ampliatus@Rom.16.8			2	0	1
+person:BP0258	person	Ananias (Actes 5)		Ananias	Ananias@Act.5.1-			21	0	9
+person:BP0259	person	Ananias (Damas)		Ananias	Ananias@Act.9.10-			22	0	9
+person:BP0260	person	Ananias (Grand Prêtre)		Ananias	Ananias@Act.23.2-			15	0	5
+person:BP0264	person	André		Andrew	Andrew@Mat.4.18-Act			46	24	28
+person:BP0265	person	Andronicus		Andronicus	Andronicus@Rom.16.7			1	0	1
+person:BP0268	person	Anne (prophétesse)		Anna	Anna@Luk.2.36			11	0	3
+person:BP0269	person	Anne		Annas	Annas@Luk.3.2-Act			8	0	5
+person:BP0270	person	Antipas		Antipas	Antipas@Rev.2.13			4	0	1
+person:BP0273	person	Apelles		Apelles	Apelles@Rom.16.10			2	0	1
+person:BP0276	person	Apollos		Apollos	Apollos@Act.18.24-Tit			28	0	14
+person:BP0278	person	Apphia		Apphia	Apphia@Phm.1.2			2	0	1
+person:BP0279	person	Aquilas		Aquila	Aquila@Act.18.2-2Ti			7	0	6
+person:BP0291	person	Archélaüs		Archelaus	Archelaus@Mat.2.22			2	0	1
+person:BP0292	person	Archippe		Archippus	Archippus@Col.4.17-Phm			4	0	2
+person:BP0297	person	Arétas		Aretas	Aretas@2Co.11.32			2	0	1
+person:BP0306	person	Aristarque		Aristarchus	Aristarchus@Act.19.29-Phm			8	0	5
+person:BP0307	person	Aristobule		Aristobulus	Aristobulus@Rom.16.10			1	0	1
+person:BP0312	person	Arpacschad		Arpachshad	Arpachshad@Gen.10.22-Luk			2	0	1
+person:BP0315	person	Artémas		Artemas	Artemas@Tit.3.12			1	0	1
+person:BP0318	person	Asa		Asa	Asa@1Ki.15.8-Mat			2	0	2
+person:BP0337	person	Aser		Asher	Asher@Gen.30.13-Rev			2	0	2
+person:BP0353	person	Asyncrite		Asyncritus	Asyncritus@Rom.16.14			1	0	1
+person:BP0366	person	Auguste (César)		Augustus	Augustus@Luk.2.1-Act			2	0	1
+person:BP0375	person	Azaria/Ozias (Juda)		Uzziah	Uzziah@2Ki.14.21-Mat			2	0	2
+person:BP0387	person	Balak		Balak	Balak@Num.22.2-Rev			1	0	1
+person:BP0399	person	Barabbas		Barabbas	Barabbas@Mat.27.16-Jhn			15	0	12
+person:BP0401	person	Barak		Barak	Barak@Jdg.4.6-Heb			1	0	1
+person:BP0403	person	Bar-Jésus/Élymas		Bar-jesus	Bar-jesus@Act.13.6-			13	0	5
+person:BP0405	person	Barthélémy		Bartholomew	Bartholomew@Mat.10.3-Act			4	0	4
+person:BP0406	person	Bartimée		Bartimaeus	Bartimaeus@Mrk.10.46			26	1	7
+person:BP0416	person	Bath-Schéba (Bethsabée)		Bathsheba	Bathsheba@2Sa.11.3-Psa			1	0	1
+person:BP0463	person	Benjamin		Benjamin	Benjamin@Gen.35.18-Rev			3	0	3
+person:BP0466	person	Béor		Beor	Beor@Num.22.5-2Pe			1	0	1
+person:BP0482	person	Bérénice		Bernice	Bernice@Act.25.13-			3	0	3
+person:BP0518	person	Blaste		Blastus	Blastus@Act.12.20			1	0	1
+person:BP0519	person	Boaz/Booz		Boaz	Boaz@Rut.2.1-Luk			4	0	2
+person:BP0532	person	Caïphe		Caiaphas	Caiaphas@Mat.26.3-Act			31	0	15
+person:BP0533	person	Caïn		Cain	Cain@Gen.4.1-Jud			9	0	3
+person:BP0534	person	Kénan/Caïnan		Kenan	Kenan@Gen.5.9-Luk			2	0	2
+person:BP0535	person	Caïnan (fils Arpacschad)		Cainan	Cainan@Luk.3.36			2	0	1
+person:BP0559	person	Azor		Azor	Azor@Mat.1.13-			2	0	2
+person:BP0573	person	Baal						1	0	1
+person:BP0593	person	Balaam		Balaam	Balaam@Num.22.5-Rev			9	0	4
+person:BP0616	person	Isaac		Isaac	Isaac@Gen.17.19-Jas			33	0	24
+person:BP0617	person	Ésaïe/Isaïe		Isaiah	Isaiah@2Ki.19.2-Rom			40	0	23
+person:BP0630	person	Ismaël (fils d'Abraham)		Ishmael	Ishmael@Gen.16.11-Psa			6	0	4
+person:BP0645	person	Issacar		Issachar	Issachar@Gen.30.18-Rev			1	0	1
+person:BP0682	person	Jacob/Israël		Israel	Israel@Gen.25.26-Rev			40	0	29
+person:BP0683	person	Jacob (père Joseph)		Jacob	Jacob@Mat.1.15-			2	0	2
+person:BP0711	person	Jaïrus		Jairus	Jairus@Mrk.5.22-Luk			25	1	15
+person:BP0716	person	Jambrès		Jambres	Jambres@2Ti.3.8			1	0	1
+person:BP0717	person	Jacques (fils de Zébédée)		James	James@Mat.4.21-Act			83	43	50
+person:BP0718	person	Jacques (fils d'Alphée)		James	James@Mat.10.3-Act			13	5	8
+person:BP0719	person	Jacques (frère de Jésus)		James	James@Mat.13.55-Jud			27	0	24
+person:BP0724	person	Jannaï		Jannai	Jannai@Luk.3.24			2	0	1
+person:BP0725	person	Jannès		Jannes	Jannes@2Ti.3.8			1	0	1
+person:BP0730	person	Jéred		Jared	Jared@Gen.5.15-Luk			2	0	1
+person:BP0742	person	Jason		Jason	Jason@Act.17.5-Rom			5	0	5
+person:BP0791	person	Jojakin/Jéchonias		Jehoiachin	Jehoiachin@2Ki.24.6-Mat			3	0	2
+person:BP0803	person	Joram/Jehoram (Juda)		Jehoram	Jehoram@1Ki.22.50-Mat			2	0	1
+person:BP0808	person	Josaphat (Juda)		Jehoshaphat	Jehoshaphat@1Ki.15.24-Mat			2	0	1
+person:BP0839	person	Jephthé		Jephthah	Jephthah@Jdg.11.1-Heb			1	0	1
+person:BP0853	person	Jérémie		Jeremiah	Jeremiah@2Ch.35.25-Mat			6	0	4
+person:BP0903	person	Jessé/Isaï		Jesse	Jesse@Rut.4.17-Rom			6	0	5
+person:BP0904	person	Jésus/Justus		Justus	Justus@Col.4.11			2	0	1
+person:BP0915	person	Candace						1	0	1
+person:BP0942	person	Chloé		Chloe	Chloe@1Co.1.11			1	0	1
+person:BP0944	person	Chuza		Chuza	Chuza@Luk.8.3			2	0	1
+person:BP0945	person	Claudia		Claudia	Claudia@2Ti.4.21			1	0	1
+person:BP0946	person	Claude		Claudius	Claudius@Act.11.28-			3	0	3
+person:BP0947	person	Claude Lysias		Lysias	Lysias@Act.23.26-			52	0	30
+person:BP0948	person	Clément		Clement	Clement@Php.4.3			1	0	1
+person:BP0949	person	Cléopas/Clopas		Alphaeus	Alphaeus@Mat.10.3-Act			7	3	3
+person:BP0955	person	Corneille		Cornelius	Cornelius@Act.10.1-			46	0	18
+person:BP0956	person	Cosam		Cosam	Cosam@Luk.3.28			2	0	1
+person:BP0959	person	Crescens		Crescens	Crescens@2Ti.4.10			1	0	1
+person:BP0960	person	Crispus		Crispus	Crispus@Act.18.8-1Co			4	0	2
+person:BP0966	person	Quirinius		Quirinius	Quirinius@Luk.2.2			2	0	1
+person:BP0971	person	Damaris		Damaris	Damaris@Act.17.34			1	0	1
+person:BP0974	person	Daniel/Beltetsatsar		Daniel	Daniel@Ezk.14.14-Mrk			2	0	1
+person:BP0982	person	Fille d'Hérodiade		Salome	Salome@Mat.14.6			25	0	11
+person:BP0987	person	Fille de Pharaon (sauve Moïse)		daughter of Pharaoh	daughter_of_Pharaoh@Exo.2.5			2	0	2
+person:BP0993	person	David		David	David@Rut.4.17-Rev			114	0	64
+person:BP1005	person	Démas		Demas	Demas@Col.4.14-Phm			4	0	3
+person:BP1006	person	Démétrius (orfèvre)		Demetrius	Demetrius@Act.19.24-3Jn			5	0	3
+person:BP1007	person	Diane/Artémis						7	0	6
+person:BP1012	person	Denys (l'Aréopagite)		Dionysius	Dionysius@Act.17.34			2	0	1
+person:BP1013	person	Diotrèphe		Diotrephes	Diotrephes@3Jn.1.9			5	0	2
+person:BP1023	person	Drusille		Drusilla	Drusilla@Act.24.24			2	0	1
+person:BP1029	person	Héber		Eber	Eber@Gen.10.21-Luk			2	0	1
+person:BP1068	person	Éléazar (ancêtre Jésus)		Eleazar	Eleazar@Mat.1.15			2	0	1
+person:BP1086	person	Éliakim (ancêtre Joseph)		Eliakim	Eliakim@Mat.1.13			2	0	1
+person:BP1087	person	Éliakim (ancêtre Marie)		Eliakim	Eliakim@Luk.3.30			2	0	2
+person:BP1122	person	Éliézer (ancêtre Jésus)		Eliezer	Eliezer@Luk.3.29			2	0	1
+person:BP1130	person	Élie		Elijah	Elijah@1Ki.17.1-Jas			38	0	32
+person:BP1151	person	Élisabeth		Elizabeth	Elizabeth@Luk.1.5-			42	0	18
+person:BP1152	person	Élisée		Elisha	Elisha@1Ki.19.16-Luk			2	0	1
+person:BP1163	person	Éliud		Eliud	Eliud@Mat.1.14-			2	0	2
+person:BP1174	person	Elmodam		Elmadam	Elmadam@Luk.3.28			2	0	1
+person:BP1191	person	Hénoc (fils Jéred)		Enoch	Enoch@Gen.5.18-Jud			9	0	3
+person:BP1192	person	Énosch		Enosh	Enosh@Gen.4.26-Luk			2	0	1
+person:BP1193	person	Épaïnète		Epaenetus	Epaenetus@Rom.16.5			3	0	1
+person:BP1194	person	Épaphras		Epaphras	Epaphras@Col.1.7-Phm			16	0	5
+person:BP1195	person	Épaphrodite		Epaphroditus	Epaphroditus@Php.2.25-			16	0	7
+person:BP1205	person	Éphraïm		Ephraim	Ephraim@Gen.41.52-Zec			1	0	1
+person:BP1210	person	Er (ancêtre Jésus)		Er	Er@Luk.3.28			2	0	2
+person:BP1212	person	Éraste		Erastus	Erastus@Act.19.22-2Ti			4	0	3
+person:BP1215	person	Ésaü/Édom		Esau	Esau@Gen.25.25-Heb			9	0	5
+person:BP1220	person	Esli		Esli	Esli@Luk.3.25			2	0	1
+person:BP1226	person	Eubulus		Eubulus	Eubulus@2Ti.4.21			1	0	1
+person:BP1227	person	Eunice		Eunice	Eunice@2Ti.1.5			2	0	1
+person:BP1228	person	Évodie		Euodia	Euodia@Php.4.2			1	0	1
+person:BP1229	person	Eutyche		Eutychus	Eutychus@Act.20.9			7	0	2
+person:BP1230	person	Ève		Eve	Eve@Gen.3.20-1Ti			3	0	3
+person:BP1256	person	Félix		Felix	Felix@Act.23.24-			45	0	21
+person:BP1257	person	Fortunatus		Fortunatus	Fortunatus@1Co.16.17-			1	0	1
+person:BP1260	person	Gabriel						22	0	13
+person:BP1261	person	Gad (fils Jacob)		Gad	Gad@Gen.30.11-Rev			1	0	1
+person:BP1268	person	Gaïus (Macédonien)		Gaius	Gaius@Act.19.29			1	0	1
+person:BP1269	person	Gaïus (Derbe)		Gaius	Gaius@Act.20.4			1	0	1
+person:BP1270	person	Gaïus (Corinthien)		Gaius	Gaius@Rom.16.23-1Co			4	0	2
+person:BP1271	person	Gaïus (destinataire 3 Jean)		Gaius	Gaius@3Jn.1.1			19	0	10
+person:BP1274	person	Gallion		Gallio	Gallio@Act.18.12-			6	0	5
+person:BP1276	person	Gamaliel (Pharisien)		Gamaliel	Gamaliel@Act.5.34-			7	0	5
+person:BP1313	person	Gédéon/Jerubbaal		Gideon	Gideon@Jdg.6.11-Heb			1	0	1
+person:BP1346	person	Agar		Hagar	Hagar@Gen.16.1-Gal			9	0	5
+person:BP1363	person	Hamor		Hamor	Hamor@Gen.33.19-Act			1	0	1
+person:BP1482	person	Héli		Heli	Heli@Luk.3.23			2	0	2
+person:BP1499	person	Hermas		Hermas	Hermas@Rom.16.14b			1	0	1
+person:BP1500	person	Hermès		Hermes	Hermes@Rom.16.14a			1	0	1
+person:BP1501	person	Hermogène		Hermogenes	Hermogenes@2Ti.1.15			1	0	1
+person:BP1502	person	Hérode (le Grand)		Herod	Herod@Mat.2.1-Act			26	0	14
+person:BP1503	person	Hérode (Antipas)		Herod	Herod@Mat.14.1-Act			91	0	36
+person:BP1504	person	Hérode (Agrippa Ier)		Herod	Herod@Act.12.1-			18	0	10
+person:BP1505	person	Hérodiade		Herodias	Herodias@Mat.14.3-Luk			21	0	12
+person:BP1506	person	Hérodion		Herodion	Herodion@Rom.16.11			2	0	1
+person:BP1510	person	Ézéchias		Hezekiah	Hezekiah@2Ki.16.20-Mat			2	0	2
+person:BP1518	person	Hetsron (fils Pérets)		Hezron	Hezron@Gen.46.12-Luk			4	0	2
+person:BP1553	person	Osée		Hosea	Hosea@Hos.1.1-Rom			2	0	2
+person:BP1580	person	Hyménée		Hymenaeus	Hymenaeus@1Ti.1.20-2Ti			2	0	2
+person:BP1625	person	Joanna (ancêtre Jésus)		Joanan	Joanan@Luk.3.27			2	0	1
+person:BP1626	person	Jeanne (femme Chuza)		Joanna	Joanna@Luk.8.3-			3	0	2
+person:BP1636	person	Job		Job	Job@Job.1.1-Jas			2	0	1
+person:BP1657	person	Joël (prophète)		Joel	Joel@Jol.1.1-Act			2	0	1
+person:BP1673	person	Jean (Baptiste)		John	John@Mat.3.1-Act			323	2	159
+person:BP1674	person	Jean (Apôtre)		John	John@Mat.4.21-Rev			303	79	197
+person:BP1675	person	Jean (parent Grand Prêtre)		John	John@Act.4.6			1	0	1
+person:BP1676	person	Marc/Jean Marc		Mark	Mark@Act.12.12-1Pe			21	0	11
+person:BP1684	person	Jonas (père Simon Pierre)		John	John@Mat.16.17-Jhn			5	0	5
+person:BP1686	person	Jonas (prophète)		Jonah	Jonah@2Ki.14.25-Luk			10	0	7
+person:BP1687	person	Jonan		Jonam	Jonam@Luk.3.30			2	0	1
+person:BP1704	person	Jorim		Jorim	Jorim@Luk.3.29			2	0	1
+person:BP1706	person	José (ancêtre Jésus)		Joshua	Joshua@Luk.3.29			2	0	1
+person:BP1707	person	Joseph (fils Jacob)		Joseph	Joseph@Gen.30.24-Rev			22	0	9
+person:BP1712	person	Joseph (père adoptif Jésus)		Joseph	Joseph@Mat.1.16-Jhn			50	2	29
+person:BP1713	person	Joseph (d'Arimathée)		Joseph	Joseph@Mat.27.57-Jhn			32	0	15
+person:BP1714	person	Joseph (ancêtre Jésus Luc 1)		Joseph	Joseph@Luk.3.24			2	0	1
+person:BP1715	person	Joseph (ancêtre Jésus Luc 2)		Josech	Josech@Luk.3.26			2	0	2
+person:BP1716	person	Joseph (ancêtre Jésus Luc 3)		Joseph	Joseph@Luk.3.30			2	0	1
+person:BP1717	person	Joseph/Barsabbas/Justus		Joseph	Joseph@Act.1.23			3	0	1
+person:BP1718	person	Joses (fils de Marie)		Joses	Joses@Mat.27.56-Mrk			3	0	3
+person:BP1719	person	Barnabas/Joses		Barnabas	Barnabas@Act.4.36-Col			46	1	36
+person:BP1724	person	Josué		Joshua	Joshua@Exo.17.9-Heb			2	0	2
+person:BP1727	person	Josias		Josiah	Josiah@1Ki.13.2-Mat			2	0	2
+person:BP1732	person	Jotham (roi Juda)		Jotham	Jotham@2Ki.15.5-Mat			2	0	1
+person:BP1746	person	Juda (ancêtre Jésus Luc 1)		Joda	Joda@Luk.3.26			2	0	1
+person:BP1747	person	Juda (ancêtre Jésus Luc 2)		Judah	Judah@Luk.3.30			2	0	2
+person:BP1748	person	Juda		Judah	Judah@Gen.29.35-Rev			8	0	7
+person:BP1753	person	Jude (frère de Jésus)		Jude	Jude@Mat.13.55-Jud			9	0	5
+person:BP1754	person	Judas (le Galiléen)		Judas	Judas@Act.5.37			6	0	1
+person:BP1755	person	Judas (de Damas)		Judas	Judas@Act.9.11			1	0	1
+person:BP1756	person	Judas (Barsabbas)		Judas	Judas@Act.15.22-			4	0	3
+person:BP1757	person	Judas (Iscariot)		Judas	Judas@Mat.10.4-Act			120	0	54
+person:BP1759	person	Julie		Julia	Julia@Rom.16.15			1	0	1
+person:BP1760	person	Julius		Julius	Julius@Act.27.1-			8	0	6
+person:BP1761	person	Junias/Junia		Junia	Junia@Rom.16.7			1	0	1
+person:BP1763	person	Justus (Titius)		Justus	Justus@Act.18.7			1	0	1
+person:BP1781	person	Kis/Kish		Kish	Kish@1Sa.9.1-Act			1	0	1
+person:BP1792	person	Korah/Coré (Lévite)		Korah	Korah@Exo.6.21-Jud			1	0	1
+person:BP1806	person	Lémec (père Noé)		Lamech	Lamech@Gen.5.25-Luk			2	0	2
+person:BP1808	person	Lazare (parabole)		Lazarus	Lazarus@Luk.16.20-			14	0	8
+person:BP1809	person	Lazare (de Béthanie)		Lazarus	Lazarus@Jhn.11.1-			36	0	25
+person:BP1812	person	Lebbée/Thaddée/Judas (fils Jacques)		Judas	Judas@Mat.10.3-Act			8	0	6
+person:BP1817	person	Lévi		Levi	Levi@Gen.29.34-Rev			6	0	4
+person:BP1818	person	Lévi (ancêtre Jésus 1)		Levi	Levi@Luk.3.24			2	0	2
+person:BP1819	person	Lévi (ancêtre Jésus 2)		Levi	Levi@Luk.3.29			2	0	1
+person:BP1823	person	Linus		Linus	Linus@2Ti.4.21			1	0	1
+person:BP1825	person	Loïs		Lois	Lois@2Ti.1.5			2	0	1
+person:BP1827	person	Lot		Lot	Lot@Gen.11.27-2Pe			8	0	5
+person:BP1830	person	Lucius (de Cyrène)		Lucius	Lucius@Act.13.1-Rom			2	0	2
+person:BP1833	person	Luc		Luke	Luke@2Co.13.13-Phm			6	0	4
+person:BP1834	person	Lydie		Lydia	Lydia@Act.16.14-			12	0	3
+person:BP1835	person	Lysanias		Lysanias	Lysanias@Luk.3.1			2	0	1
+person:BP1868	person	Maath		Maath	Maath@Luk.3.26			2	0	1
+person:BP1882	person	Mahalalel/Maléléel		Mahalalel	Mahalalel@Gen.5.12-Luk			2	0	1
+person:BP1913	person	Malchus		Malchus	Malchus@Jhn.18.10			5	0	2
+person:BP1923	person	Manaèn		Manaen	Manaen@Act.13.1			2	0	1
+person:BP1925	person	Manassé (fils Joseph)		Manasseh	Manasseh@Gen.41.51-Rev			2	0	2
+person:BP1927	person	Manassé (roi Juda)		Manasseh	Manasseh@2Ki.20.21-Mat			2	0	1
+person:BP1934	person	Marthe		Martha	Martha@Luk.10.38-Jhn			44	0	21
+person:BP1935	person	Marie (mère de Jésus)		Mary	Mary@Mat.1.16-Act			126	2	68
+person:BP1936	person	Marie (de Béthanie)		Mary	Mary@Luk.10.39-Jhn			40	0	17
+person:BP1937	person	Marie (mère Jacques le Mineur)		Mary	Mary@Mat.27.56-Jhn			16	1	9
+person:BP1938	person	Marie (mère de Marc)		Mary	Mary@Act.12.12			2	0	1
+person:BP1939	person	Marie (Romains)		Mary	Mary@Rom.16.6			2	0	1
+person:BP1940	person	Marie (de Magdala)		Mary Magdalene	Mary_Magdalene@Mat.27.56-Jhn			56	1	23
+person:BP1958	person	Mattatha		Mattatha	Mattatha@Luk.3.31			2	0	1
+person:BP1960	person	Mattathias (ancêtre Jésus Luc 1)		Mattathias	Mattathias@Luk.3.25			2	0	1
+person:BP1961	person	Mattathias (ancêtre Jésus Luc 2)		Mattathias	Mattathias@Luk.3.26			2	0	1
+person:BP1965	person	Matthan (ancêtre Joseph)		Matthan	Matthan@Mat.1.15			2	0	1
+person:BP1966	person	Matthat (ancêtre Jésus Luc 1)		Matthat	Matthat@Luk.3.24			2	0	1
+person:BP1967	person	Matthat (ancêtre Jésus Luc 2)		Matthat	Matthat@Luk.3.29			2	0	1
+person:BP1968	person	Matthieu/Lévi		Matthew	Matthew@Mat.9.9-Act			22	0	10
+person:BP1969	person	Matthias		Matthias	Matthias@Act.1.23-			3	0	2
+person:BP1984	person	Melchi (ancêtre Jésus 1)		Melchi	Melchi@Luk.3.24			2	0	1
+person:BP1985	person	Melchi (ancêtre Jésus 2)		Melchi	Melchi@Luk.3.28			2	0	1
+person:BP1988	person	Melchisédek		Melchizedek	Melchizedek@Gen.14.18-Heb			33	0	14
+person:BP1989	person	Méléa		Melea	Melea@Luk.3.31			2	0	1
+person:BP1994	person	Menna/Manan		Menna	Menna@Luk.3.31			2	0	1
+person:BP2039	person	Mathusalem/Methuselah		Methuselah	Methuselah@Gen.5.21-Luk			2	0	1
+person:BP2050	person	Michée (Prophète)		Micah	Micah@Jer.26.18-Mic			1	0	1
+person:BP2065	person	Michel/Michael		Michael	Michael@Dan.10.13-Rev			6	0	2
+person:BP2099	person	Mnason		Mnason	Mnason@Act.21.16			3	0	1
+person:BP2105	person	Moïse		Moses	Moses@Exo.2.10-Rev			156	0	98
+person:BP2108	person	Belle-mère de Simon Pierre		motherInLaw of Peter	motherInLaw_of_Peter@Mat.8.14-Luk			12	0	4
+person:BP2109	person	Mère des fils de Zébédée		Salome	Salome@Mat.20.20-Mrk			6	0	3
+person:BP2119	person	Naaman		Naaman	Naaman@2Ki.5.1-Luk			2	0	1
+person:BP2129	person	Naggaï		Naggai	Naggai@Luk.3.25			2	0	2
+person:BP2139	person	Nachor (père Térach)		Nahor	Nahor@Gen.11.22-Luk			2	0	2
+person:BP2141	person	Nachschon		Nahshon	Nahshon@Exo.6.23-Luk			4	0	3
+person:BP2146	person	Nephthali		Naphtali	Naphtali@Gen.30.8-Rev			3	0	3
+person:BP2148	person	Narcisse		Narcissus	Narcissus@Rom.16.11			1	0	1
+person:BP2149	person	Nathan (fils David)		Nathan	Nathan@2Sa.5.14-Luk			2	0	1
+person:BP2155	person	Nathanaël		Nathanael	Nathanael@Jhn.1.45-			21	0	8
+person:BP2157	person	Naoum		Nahum	Nahum@Luk.3.25			2	0	1
+person:BP2179	person	Nérée		Nereus	Nereus@Rom.16.15			2	0	1
+person:BP2181	person	Néri		Neri	Neri@Luk.3.27			2	0	2
+person:BP2198	person	Nicanor		Nicanor	Nicanor@Act.6.5			1	0	1
+person:BP2199	person	Nicodème		Nicodemus	Nicodemus@Jhn.3.1-			24	0	15
+person:BP2200	person	Nicolas		Nicolaus	Nicolaus@Act.6.5			2	0	1
+person:BP2205	person	Noé		Noah	Noah@Gen.5.29-2Pe			13	0	8
+person:BP2223	person	Obed		Obed	Obed@Rut.4.17-Luk			4	0	2
+person:BP2236	person	Olympas		Olympas	Olympas@Rom.16.15			1	0	1
+person:BP2246	person	Onésime		Onesimus	Onesimus@Col.4.9-Phm			18	0	8
+person:BP2247	person	Onésiphore		Onesiphorus	Onesiphorus@2Ti.1.16-			9	0	4
+person:BP2267	person	Parménas		Parmenas	Parmenas@Act.6.5			1	0	1
+person:BP2284	person	Patrobas		Patrobas	Patrobas@Rom.16.14			1	0	1
+person:BP2303	person	Péleg		Peleg	Peleg@Gen.10.25-Luk			2	0	1
+person:BP2312	person	Persis		Persis	Persis@Rom.16.12			3	0	1
+person:BP2322	person	Phanuel		Phanuel	Phanuel@Luk.2.36			1	0	1
+person:BP2324	person	Pharaon (temps Joseph)		Pharaoh	Pharaoh@Gen.37.36-Act			4	0	2
+person:BP2325	person	Pharaon (oppresseur)		Pharaoh	Pharaoh@Exo.1.11-Heb			4	0	4
+person:BP2333	person	Pérets/Pharès		Perez	Perez@Gen.38.29-Luk			4	0	2
+person:BP2335	person	Phœbé		Phoebe	Phoebe@Rom.16.1-			7	0	2
+person:BP2337	person	Philémon		Philemon	Philemon@Phm.1.1-			37	0	21
+person:BP2338	person	Philétus		Philetus	Philetus@2Ti.2.17			1	0	1
+person:BP2339	person	Philippe (Apôtre)		Philip	Philip@Mat.10.3-Act			25	0	17
+person:BP2340	person	Hérode Philippe	Philippe	Philip	Philip@Mat.14.3-Luk			5	5	3
+person:BP2341	person	Philippe (Tétrarque)		Philip	Philip@Luk.3.1			5	0	3
+person:BP2342	person	Philippe (Évangéliste)		Philip	Philip@Act.6.5-			30	0	18
+person:BP2343	person	Philologue		Philologus	Philologus@Rom.16.15			1	0	1
+person:BP2347	person	Phlégon		Phlegon	Phlegon@Rom.16.14			1	0	1
+person:BP2351	person	Phygelle		Phygelus	Phygelus@2Ti.1.15			1	0	1
+person:BP2360	person	Ponce Pilate		Pilate	Pilate@Mat.27.2-1Ti			156	0	85
+person:BP2362	person	Porcius Festus		Festus	Festus@Act.24.27-			46	0	28
+person:BP2365	person	Priscille/Prisca		Priscilla	Priscilla@Act.18.2-2Ti			7	0	6
+person:BP2366	person	Prochore		Prochorus	Prochorus@Act.6.5			1	0	1
+person:BP2369	person	Publius		Publius	Publius@Act.28.7-			2	0	2
+person:BP2370	person	Pudens		Pudens	Pudens@2Ti.4.21			1	0	1
+person:BP2373	person	Quartus		Quartus	Quartus@Rom.16.23			2	0	1
+person:BP2374	person	Reine (de Séba)		Queen of Sheba	Queen_of_Sheba@1Ki.10.1-Luk			5	0	2
+person:BP2380	person	Rahab		Rahab	Rahab@Jos.2.1-Jas			1	0	1
+person:BP2381	person	Rachel		Rachel	Rachel@Gen.29.6-Mat			2	0	1
+person:BP2383	person	Rahab		Rahab	Rahab@Jos.2.1-Jas			8	0	2
+person:BP2386	person	Ram		Ram	Ram@Rut.4.19-Luk			2	0	2
+person:BP2396	person	Rébecca		Rebekah	Rebekah@Gen.22.23-Rom			2	0	2
+person:BP2407	person	Roboam		Rehoboam	Rehoboam@1Ki.11.43-Mat			2	0	1
+person:BP2423	person	Rehu/Ragau		Reu	Reu@Gen.11.18-Luk			2	0	1
+person:BP2424	person	Ruben		Reuben	Reuben@Gen.29.32-Rev			1	0	1
+person:BP2433	person	Résa		Rhesa	Rhesa@Luk.3.27			2	0	1
+person:BP2434	person	Rhode		Rhoda	Rhoda@Act.12.13			7	0	3
+person:BP2443	person	Rufus		Rufus	Rufus@Mrk.15.21			1	0	1
+person:BP2444	person	Rufus		Rufus	Rufus@Rom.16.13			3	0	1
+person:BP2445	person	Ruth		Ruth	Ruth@Rut.1.4-Mat			1	0	1
+person:BP2449	person	Sadoc		Zadok	Zadok@Mat.1.14			2	0	1
+person:BP2450	person	Schélach/Sala		Shelah	Shelah@Gen.10.24-Luk			2	0	2
+person:BP2451	person	Schealthiel/Salathiel		Shealtiel	Shealtiel@1Ch.3.17-Mat			2	0	1
+person:BP2452	person	Salathiel		Shealtiel	Shealtiel@Luk.3.27			2	0	1
+person:BP2458	person	Salmon/Salma		Salmon	Salmon@Rut.4.20-Luk			4	0	3
+person:BP2459	person	Salomé		Salome	Salome@Mat.20.20-Mrk			2	0	2
+person:BP2463	person	Samson		Samson	Samson@Jdg.13.24-Heb			1	0	1
+person:BP2464	person	Samuel		Samuel	Samuel@1Sa.1.20-Heb			4	0	3
+person:BP2467	person	Saphira		Sapphira	Sapphira@Act.5.1			13	0	5
+person:BP2468	person	Sara / Saraï		Sarah	Sarah@Gen.11.29-1Pe			13	0	7
+person:BP2471	person	Satan/Diable						201	0	112
+person:BP2473	person	Saül		Saul	Saul@1Sa.9.2-Act			3	0	2
+person:BP2474	person	Saul/Paul		Paul	Paul@Act.7.58-2Pe			2002	80	919
+person:BP2475	person	Scéva		Sceva	Sceva@Act.19.14			2	0	1
+person:BP2477	person	Secondus		Secundus	Secundus@Act.20.4			1	0	1
+person:BP2483	person	Semeï		Semein	Semein@Luk.3.26			2	0	1
+person:BP2497	person	Sergius Paulus		Sergius Paulus	Sergius_Paulus@Act.13.7			5	0	2
+person:BP2498	person	Serug/Saruc		Serug	Serug@Gen.11.20-Luk			2	0	1
+person:BP2499	person	Seth		Seth	Seth@Gen.4.25-Luk			2	0	1
+person:BP2583	person	Sichem		Shechem	Shechem@Gen.33.19-			1	0	1
+person:BP2608	person	Sem/Shêm		Shem	Shem@Gen.5.32-Luk			2	0	1
+person:BP2735	person	Silas/Silvain		Silas	Silas@Act.15.22-1Pe			22	0	20
+person:BP2737	person	Siméon (vieillard)		Simeon	Simeon@Luk.2.25-			14	0	7
+person:BP2738	person	Siméon		Simeon	Simeon@Luk.3.30			2	0	1
+person:BP2739	person	Siméon surnommé Niger		Simeon	Simeon@Act.13.1			2	0	1
+person:BP2740	person	Simon/Pierre/Céphas		Peter	Peter@Mat.4.18-2Pe			654	45	290
+person:BP2741	person	Simon (le Zélote/Cananite)		Simon	Simon@Mat.10.4-Act			8	0	4
+person:BP2742	person	Simon		Simon	Simon@Mat.13.55-Mrk			2	0	2
+person:BP2744	person	Simon (de Cyrène)		Simon	Simon@Mat.27.32-Luk			9	0	3
+person:BP2745	person	Simon (le lépreux)		Simon	Simon@Mat.26.6-Luk			5	0	3
+person:BP2746	person	Simon Iscariote		Simon	Simon@Jhn.6.71-			4	0	4
+person:BP2747	person	Simon (le magicien)		Simon	Simon@Act.8.9-			28	0	11
+person:BP2748	person	Simon (le corroyeur)		Simon	Simon@Act.8.13-			7	0	4
+person:BP2757	person	Salomon		Solomon	Solomon@2Sa.5.14-Act			14	0	10
+person:BP2765	person	Sopater / Sosipater		Sopater	Sopater@Act.20.4-Rom			3	0	2
+person:BP2767	person	Sosthène		Sosthenes	Sosthenes@Act.18.17-1Co			4	0	2
+person:BP2769	person	Stachys		Stachys	Stachys@Rom.16.9			2	0	1
+person:BP2770	person	Stéphanas		Stephanas	Stephanas@1Co.1.16-			3	0	3
+person:BP2771	person	Étienne		Stephen	Stephen@Act.6.5-			34	4	21
+person:BP2773	person	Suzanne		Susanna	Susanna@Luk.8.3			1	0	1
+person:BP2775	person	Syntyche		Syntyche	Syntyche@Php.4.2			1	0	1
+person:BP2779	person	Tabitha/Dorcas		Tabitha	Tabitha@Act.9.36-			15	0	5
+person:BP2790	person	Tamar (belle-fille Juda)		Tamar	Tamar@Gen.38.6-Mat			1	0	1
+person:BP2810	person	Térach/Thara		Terah	Terah@Gen.11.24-Luk			3	0	2
+person:BP2812	person	Tertius		Tertius	Tertius@Rom.16.22			4	0	1
+person:BP2813	person	Tertullus		Tertullus	Tertullus@Act.24.1-			4	0	3
+person:BP2818	person	Théophile		Theophilus	Theophilus@Luk.1.3-Act			5	0	3
+person:BP2819	person	Theudas		Theudas	Theudas@Act.5.36			5	0	2
+person:BP2820	person	Thomas/Didyme		Thomas	Thomas@Mat.10.3-Act			30	0	14
+person:BP2821	person	Tibère		Tiberius	Tiberius@Mat.22.17-Jhn			18	0	12
+person:BP2827	person	Timée		Timaeus	Timaeus@Mrk.10.46			1	0	1
+person:BP2831	person	Timon		Timon	Timon@Act.6.5			1	0	1
+person:BP2832	person	Timothée		Timothy	Timothy@Act.16.1-Heb			127	0	68
+person:BP2838	person	Tite		Titus	Titus@2Co.2.13-Tit			47	0	24
+person:BP2849	person	Trophime		Trophimus	Trophimus@Act.20.4-2Ti			4	0	3
+person:BP2850	person	Tryphéna		Tryphaena	Tryphaena@Rom.16.12			1	0	1
+person:BP2851	person	Tryphosa		Tryphosa	Tryphosa@Rom.16.12			1	0	1
+person:BP2854	person	Tychique		Tychicus	Tychicus@Act.20.4-Tit			17	0	8
+person:BP2855	person	Tyrannus		Tyrannus	Tyrannus@Act.19.9			1	0	1
+person:BP2863	person	Urbain		Urbanus	Urbanus@Rom.16.9			2	0	1
+person:BP2867	person	Urie (le Hittite)		Uriah	Uriah@2Sa.11.3-Mat			1	0	1
+person:BP2930	person	Zachée		Zacchaeus	Zacchaeus@Luk.19.2-			24	0	8
+person:BP2940	person	Zacharie (père Jean Baptiste)		Zechariah	Zechariah@Luk.1.5-			53	0	21
+person:BP2953	person	Zérach/Zara		Zerah	Zerah@Gen.38.30-Mat			1	0	1
+person:BP2967	person	Zébédée		Zebedee	Zebedee@Mat.4.21-Jhn			15	0	12
+person:BP2971	person	Zabulon		Zebulun	Zebulun@Gen.30.20-Rev			3	0	3
+person:BP2980	person	Zacharie (fils Jehojada)		Zechariah	Zechariah@2Ch.24.20-Luk			2	2	2
+person:BP3007	person	Zénas		Zenas	Zenas@Tit.3.13			2	0	1
+person:BP3023	person	Zorobabel/Scheschbatsar		Zerubbabel	Zerubbabel@1Ch.3.19-Mat			2	0	2
+person:BP3075	person	Zorobabel		Zerubbabel	Zerubbabel@Luk.3.27			2	0	1
+person:BP3083	person	Démétrius (3 Jean)						2	0	1
+person:BP3084	person	L’Ancien (2 et 3 Jean)						20	0	12
+person:BP3085	person	Kyria (la dame élue)						9	0	4
+person:BP3086	person	Carpus		Carpus	Carpus@2Ti.4.13			1	0	1
+person:BP3087	person	Jacques (père de Jude)		James	James@Luk.6.16-Act			2	0	2
+person:BP3088	person	Nymphas/Nympha		Nympha	Nympha@Col.4.15			2	0	1
+person:BP3089	person	Simon (le pharisien)		Simon	Simon@Luk.7.40-			7	0	6
+person:BP3090	person	Néron (César)		Nero	Nero@Php.4.22-2Ti			12	0	10
+person:BP3091	person	Pyrrhus		Pyrrhus	Pyrrhus@Act.20.4			1	0	1
+person:BP3092	person	Joses (frère de Jésus)		Joses	Joses@Mat.13.55-Mrk			2	0	2
+person:BP3093	person	Samaritaine						34	0	15
+person:BP3094	person	Officier du roi de Capharnaüm						4	0	3
+person:BP3095	person	Fils de l'officier du roi						4	0	4
+person:BP3096	person	Homme possédé de la synagogue de Capharnaüm						2	0	2
+person:BP3097	person	Lépreux purifié						21	0	10
+person:BP3098	person	Paralytique de Capharnaüm						21	0	8
+person:BP3099	person	Homme à la main sèche						4	0	3
+person:BP3100	person	Boiteux de la Belle porte						3	0	2
+person:BP3101	person	Eunuque éthiopien						11	0	6
+person:BP3102	person	Boiteux de Lystre						2	0	1
+person:BP3103	person	Servante devineresse de Philippes						5	0	3
+person:BP3104	person	Geôlier de Philippes						16	0	8
+person:BP3105	person	Prêtre de Jupiter à Lystre						0	0	0
+person:BP3107	person	Homme possédé à Éphèse						2	0	1
+person:BP3108	person	Secrétaire de la ville d'Éphèse						1	0	1
+person:BP3109	person	Centenier de la forteresse de Jérusalem						0	0	0
+person:BP3110	person	Centenier qui mène le neveu de Paul						1	0	1
+person:BP3111	person	Neveu de Paul						3	0	3
+person:BP3112	person	Père de Publius						1	0	1
+person:BP3113	person	Ordonnateur du repas de Cana						0	0	0
+person:BP3114	person	Époux des noces de Cana						2	0	1
+person:BP3115	person	Malade de Béthesda						20	0	6
+person:BP3116	person	Femme adultère						1	0	1
+person:BP3117	person	Aveugle-né						62	0	24
+person:BP3118	person	Disciple que Jésus aimait						0	0	0
+person:BP3119	person	Autre disciple connu du souverain sacrificateur						2	0	2
+person:BP3120	person	Servante qui interpelle Pierre la première						5	0	5
+person:BP3121	person	Deuxième accusateur de Pierre (Luc)						1	0	1
+person:BP3122	person	Seconde servante du reniement (Matthieu)						0	0	0
+person:BP3123	person	Troisième accusateur de Pierre						1	0	1
+person:BP3124	person	Serviteur parent de Malchus						1	0	1
+person:BP3125	person	Huissier qui soufflette Jésus						1	0	1
+person:BP3126	person	Ange qui annonce la naissance aux bergers						1	0	1
+person:BP3127	person	Serviteur de la synagogue de Nazareth						0	0	0
+person:BP3128	person	Centenier de Capharnaüm						19	0	7
+person:BP3129	person	Serviteur du centenier de Capharnaüm						0	0	0
+person:BP3130	person	Veuve de Naïn						0	0	0
+person:BP3131	person	Fils de la veuve de Naïn						3	0	2
+person:BP3132	person	Pécheresse chez Simon le pharisien						2	0	2
+person:BP3133	person	Démoniaque du pays des Gadaréniens						11	0	5
+person:BP3134	person	Un des deux démoniaques (Matthieu)						0	0	0
+person:BP3135	person	Autre démoniaque (Matthieu)						0	0	0
+person:BP3136	person	Femme atteinte d'une perte de sang						10	0	5
+person:BP3137	person	Fille de Jaïrus						2	0	2
+person:BP3138	person	Mère de la fille de Jaïrus						0	0	0
+person:BP3139	person	Messager de la maison de Jaïrus						0	0	0
+person:BP3140	person	Père de l'enfant possédé						15	0	10
+person:BP3141	person	Enfant possédé						5	0	4
+person:BP3142	person	Petit enfant placé au milieu des disciples						0	0	0
+person:BP3144	person	Scribe qui veut suivre Jésus partout						5	0	4
+person:BP3145	person	Disciple qui veut d'abord ensevelir son père						5	0	3
+person:BP3146	person	Homme qui veut d'abord prendre congé des siens						4	0	1
+person:BP3147	person	Docteur de la loi qui demande qui est son prochain						10	0	6
+person:BP3148	person	Scribe qui demande le premier commandement						1	0	1
+person:BP3149	person	Disciple qui demande à Jésus d'apprendre à prier						0	0	0
+person:BP3150	person	Démoniaque aveugle et muet						0	0	0
+person:BP3151	person	Démoniaque muet						0	0	0
+person:BP3152	person	Femme qui bénit la mère de Jésus						0	0	0
+person:BP3153	person	Pharisien qui invite Jésus à dîner						0	0	0
+person:BP3154	person	Docteur de la loi qui se dit outragé						0	0	0
+person:BP3155	person	Homme qui demande à Jésus d'intervenir pour un héritage						2	0	1
+person:BP3156	person	Femme courbée						2	0	1
+person:BP3157	person	Chef de la synagogue qui proteste le jour du sabbat						1	0	1
+person:BP3158	person	Personne qui demande si peu seront sauvés						0	0	0
+person:BP3159	person	Chef des pharisiens qui invite Jésus un jour de sabbat						9	0	3
+person:BP3160	person	Hydropique						0	0	0
+person:BP3161	person	Convive qui parle du repas dans le royaume de Dieu						0	0	0
+person:BP3162	person	Lépreux samaritain						3	0	2
+person:BP3163	person	Jeune homme riche						41	0	17
+person:BP3164	person	Aveugle de Jéricho (Luc)						3	0	3
+person:BP3165	person	Un des deux aveugles de Jéricho (Matthieu)						2	2	1
+person:BP3166	person	Autre aveugle de Jéricho (Matthieu)						2	2	1
+person:BP3167	person	Pauvre veuve						0	0	0
+person:BP3168	person	Disciple qui frappe de l'épée						0	0	0
+person:BP3169	person	Brigand crucifié à la droite de Jésus						0	0	0
+person:BP3170	person	Brigand crucifié à la gauche de Jésus						0	0	0
+person:BP3171	person	Malfaiteur repentant (Luc)						4	0	2
+person:BP3172	person	Malfaiteur qui injurie Jésus (Luc)						2	0	1
+person:BP3173	person	Centenier de la croix						2	0	2
+person:BP3174	person	Compagnon de Cléopas						3	3	1
+person:BP3175	person	Un des deux disciples de la campagne (Marc)						0	0	0
+person:BP3176	person	Autre disciple de la campagne (Marc)						0	0	0
+person:BP3177	person	Garde envoyé par Hérode						0	0	0
+person:BP3178	person	Femme syro-phénicienne (la Cananéenne)						20	0	9
+person:BP3179	person	Fille de la femme syro-phénicienne						0	0	0
+person:BP3180	person	Sourd qui parle avec difficulté						0	0	0
+person:BP3181	person	Aveugle de Bethsaïda						2	0	1
+person:BP3182	person	Disciple qui montre les constructions du temple						1	0	1
+person:BP3183	person	Femme qui répand le parfum à Béthanie						0	0	0
+person:BP3184	person	Homme à la cruche d'eau						0	0	0
+person:BP3185	person	Maître de la maison où la Pâque est préparée						1	0	1
+person:BP3186	person	Jeune homme qui s'enfuit en laissant son drap						0	0	0
+person:BP3187	person	Homme qui tend une éponge de vinaigre						0	0	0
+person:BP3188	person	Jeune homme vêtu de blanc au sépulcre						0	0	0
+person:BP3189	person	Ange qui roule la pierre du sépulcre						2	0	2
+person:BP3190	person	Ange du premier songe de Joseph						0	0	0
+person:BP3191	person	Ange du songe de la fuite en Égypte						1	0	1
+person:BP3192	person	Ange du songe du retour d'Égypte						0	0	0
+person:BP3193	person	Un des deux aveugles qui suivent Jésus jusqu'à la maison						3	3	2
+person:BP3194	person	Autre aveugle qui suit Jésus jusqu'à la maison						3	3	2
+person:BP3195	person	Personne qui annonce à Jésus la venue de sa famille						0	0	0
+person:BP3196	person	Femme de Pilate						1	0	1
+person:BP3197	person	Alexandre (livré à Satan)						1	0	1
+person:BP3198	person	Jézabel (de Thyatire)						2	0	1
+group:G01	group	Église de Jérusalem					Communauté des disciples de Jésus à Jérusalem, première Église.	37	5	29
+group:G02	group	Église d’Antioche					Communauté chrétienne d’Antioche de Syrie, d’où partent Paul et Barnabas.	16	1	12
+group:G03	group	Église de Rome					Les chrétiens de Rome, destinataires de l’épître aux Romains.	153	5	80
+group:G04	group	Église de Corinthe					Communauté chrétienne de Corinthe, destinataire des deux épîtres aux Corinthiens.	554	529	285
+group:G05	group	Églises de Galatie					Communautés chrétiennes de la région de Galatie, destinataires de l’épître aux Galates.	115	109	61
+group:G06	group	Église d’Éphèse					Communauté chrétienne d’Éphèse, destinataire de l’épître aux Éphésiens et de la première lettre de l’Apocalypse.	125	118	74
+group:G07	group	Église de Philippes					Communauté chrétienne de Philippes, destinataire de l’épître aux Philippiens.	101	101	57
+group:G08	group	Église de Colosses					Communauté chrétienne de Colosses, destinataire de l’épître aux Colossiens.	110	109	63
+group:G09	group	Église de Thessalonique					Communauté chrétienne de Thessalonique, destinataire des deux épîtres aux Thessaloniciens.	233	223	102
+group:G10	group	Église de Laodicée					Communauté chrétienne de Laodicée, nommée par Paul et dans l’Apocalypse.	18	16	7
+group:G11	group	Église de Smyrne					Communauté chrétienne de Smyrne, destinataire d’une des sept lettres de l’Apocalypse.	9	5	3
+group:G12	group	Église de Pergame					Communauté chrétienne de Pergame, destinataire d’une des sept lettres de l’Apocalypse.	11	9	5
+group:G13	group	Église de Thyatire					Communauté chrétienne de Thyatire, destinataire d’une des sept lettres de l’Apocalypse.	9	5	5
+group:G14	group	Église de Sardes					Communauté chrétienne de Sardes, destinataire d’une des sept lettres de l’Apocalypse.	12	11	4
+group:G15	group	Église de Philadelphie					Communauté chrétienne de Philadelphie, destinataire d’une des sept lettres de l’Apocalypse.	12	11	5
+group:G16	group	Église de Cenchrées					Communauté chrétienne du port de Corinthe, dont Phoebé est la servante.	1	0	1
+group:G17	group	Églises de Judée					Communautés chrétiennes de Judée.	4	0	4
+group:G18	group	Églises de Macédoine					Communautés chrétiennes de Macédoine (Philippes, Thessalonique, Bérée).	20	4	13
+group:G19	group	Églises d’Asie					Communautés chrétiennes de la province d’Asie, dont les sept Églises de l’Apocalypse.	18	0	14
+group:G20	group	Église qui se réunit chez Philémon					Communauté qui se réunit dans la maison de Philémon, associée à l’adresse du billet.	4	4	3
+group:G21	group	Église qui se réunit chez Prisca et Aquilas					Communauté qui se réunit dans la maison de Prisca et Aquilas.	2	0	2
+group:G22	group	Église qui se réunit chez Nymphas					Communauté qui se réunit dans la maison de Nymphas.	0	0	0
+group:G23	group	Destinataires de l’épître aux Hébreux					Croyants auxquels s’adresse l’épître aux Hébreux, appelés « frères saints ».	88	88	50
+group:G24	group	Les douze tribus dispersées					Croyants dispersés hors de leur pays, destinataires de l’épître de Jacques.	124	124	55
+group:G25	group	Les étrangers dispersés					Croyants du Pont, de Galatie, de Cappadoce, d’Asie et de Bithynie, destinataires de la première épître de Pierre.	137	135	65
+group:G26	group	Destinataires de la deuxième épître de Pierre					Croyants qui ont reçu « une foi du même prix », destinataires de la deuxième épître de Pierre.	47	47	24
+group:G27	group	Destinataires de la première épître de Jean					Croyants que Jean appelle « petits enfants » et « bien-aimés ».	76	76	32
+group:G28	group	La dame élue et ses enfants					Destinataires de la deuxième épître de Jean.	14	12	7
+group:G29	group	Destinataires de l’épître de Jude					Croyants « appelés, aimés en Dieu le Père », destinataires de l’épître de Jude.	20	20	10
+group:G30	group	L’Église					L’ensemble des disciples de Jésus-Christ, au-delà d’une ville.	46	38	45
+group:G31	group	Les croyants					Les disciples de Jésus après sa résurrection, appelés aussi frères, saints ou chrétiens.	227	58	177
+group:G32	group	Les disciples de Jésus					Ceux qui suivent Jésus pendant son ministère.	1235	206	648
+group:G33	group	Les Douze					Les douze disciples choisis par Jésus ; « les onze » après la mort de Judas.	198	0	105
+group:G34	group	Les apôtres					Les envoyés de Jésus : les Douze, puis d’autres comme Paul et Barnabas.	167	1	111
+group:G35	group	Les soixante-dix					Les disciples envoyés deux à deux par Jésus en Luc 10.	28	0	15
+group:G36	group	Les disciples de Jean-Baptiste					Ceux qui suivent Jean-Baptiste.	38	0	23
+group:G37	group	Les Sept					Les sept hommes choisis pour le service des tables à Jérusalem.	2	0	1
+group:G38	group	La famille de Jésus					Sa mère et ses frères, venus le chercher ou nommés ensemble.	24	0	19
+group:G39	group	Les anciens de l’Église					Responsables d’une Église locale.	42	0	27
+group:G40	group	Les pharisiens					Courant du judaïsme attaché à la stricte observance de la Loi et de la tradition des anciens.	302	72	176
+group:G41	group	Les sadducéens					Courant du judaïsme lié aux familles sacerdotales, qui niait la résurrection.	37	6	26
+group:G42	group	Les scribes					Spécialistes de l’Écriture et de la Loi.	151	65	95
+group:G43	group	Les docteurs de la loi					Spécialistes de la Loi, proches des scribes.	28	1	11
+group:G44	group	Les hérodiens					Partisans de la dynastie d’Hérode.	4	1	4
+group:G45	group	Les principaux sacrificateurs					Le grand prêtre en charge, ses prédécesseurs et les chefs des familles sacerdotales.	97	10	83
+group:G46	group	Les anciens du peuple					Notables du peuple juif, membres du sanhédrin avec les sacrificateurs et les scribes.	30	7	27
+group:G47	group	Le sanhédrin					Le conseil suprême des Juifs à Jérusalem.	111	3	64
+group:G48	group	Les sacrificateurs					Les prêtres qui servent au temple.	15	0	15
+group:G49	group	Les Lévites					Les descendants de Lévi au service du temple.	5	1	5
+group:G50	group	Le peuple d’Israël					Le peuple d’Israël, issu des douze tribus.	224	3	135
+group:G51	group	Les Juifs					Le peuple juif.	484	29	305
+group:G52	group	Les Samaritains					Habitants de la Samarie.	29	0	16
+group:G53	group	Les païens					Les nations non juives.	147	1	108
+group:G54	group	Les Grecs					Les Grecs, ou plus largement les non-Juifs de langue grecque.	23	0	21
+group:G55	group	Les Romains					Les Romains, ou les citoyens romains.	7	0	7
+group:G56	group	Les Galiléens					Habitants de la Galilée.	9	0	6
+group:G57	group	Les Athéniens					Habitants d’Athènes.	8	0	5
+group:G58	group	Les Éphésiens					Habitants d’Éphèse.	7	0	6
+group:G59	group	Les Crétois					Habitants de la Crète.	2	0	2
+group:G60	group	Les publicains					Collecteurs de taxes pour le compte de Rome.	21	0	17
+group:G61	group	Les mages					Les savants venus d’Orient adorer l’enfant.	20	0	10
+group:G62	group	Les bergers de Bethléhem					Les bergers à qui la naissance est annoncée.	22	0	10
+group:G63	group	Les épicuriens et les stoïciens					Philosophes d’Athènes qui discutent avec Paul.	2	0	2
+group:G64	group	Les prosélytes					Non-Juifs convertis au judaïsme.	2	0	2
+group:G65	group	Les Nicolaïtes					Groupe dont les lettres à Éphèse et à Pergame condamnent les œuvres et la doctrine.	2	0	2
+group:G66	group	Les pères d’Israël					Ancêtres du peuple d’Israël : selon les passages, Abraham, Isaac et Jacob, les fils de Jacob, la génération du désert ou les ancêtres en général.	41	0	41
+group:G67	group	Les Parthes					Habitants de l’empire parthe, à l’est de la Mésopotamie.	1	0	1
+group:G68	group	Les Mèdes					Habitants de la Médie, au nord-ouest de l’Iran actuel.	1	0	1
+group:G69	group	Les Élamites					Habitants de l’Élam, au sud-ouest de l’Iran actuel.	1	0	1
+group:G70	group	Les Arabes					Habitants de l’Arabie.	1	0	1
+place:Abilene	place	Abilène		Abilene				1	0	1
+place:Achaia	place	Achaïe		Achaia				10	0	10
+place:Adriatic Sea	place	Mer Adriatique		Adriatic Sea				1	0	1
+place:Aenon	place	Énon	Aenon	Aenon				1	0	1
+place:Akeldama	place	Hakeldama		Akeldama				1	0	1
+place:Alexandria	place	Alexandrie		Alexandria				3	0	3
+place:Amphipolis	place	Amphipolis		Amphipolis				1	0	1
+place:Antioch 1	place	Antioche de Syrie	Antioche	Antioch 1		Syria		16	0	15
+place:Antioch 2	place	Antioche de Pisidie	Antioche	Antioch 2		Pisidia|Galatia		4	0	4
+place:Antipatris	place	Antipatris		Antipatris		Judea		1	0	1
+place:Apollonia	place	Apollonie		Apollonia				1	0	1
+place:Arabia	place	Arabie		Arabia				2	0	2
+place:Areopagus	place	Aréopage		Areopagus		Athens|Achaia		2	0	2
+place:Arimathea	place	Arimathée		Arimathea				4	0	4
+place:Armageddon	place	Armageddon (Har-Megiddo, Mont Megiddo)	Armageddon	Armageddon				1	0	1
+place:Asia	place	Asie	Province romaine d’Asie|Asie Mineure	Asia				21	0	20
+place:Assos	place	Assos		Assos				2	0	2
+place:Athens	place	Athènes		Athens		Achaia		5	0	5
+place:Attalia	place	Attalie		Attalia				1	0	1
+place:Azotus	place	Azot		Azotus		Judea		1	0	1
+place:Babylon	place	Babylone		Babylon		Mesopotamia		6	0	5
+place:Beautiful Gate	place	Porte Belle	Belle Porte	Beautiful Gate		Temple|Jerusalem|Judea		3	0	2
+place:Berea	place	Bérée		Berea		Macedonia		4	0	4
+place:Bethany 1	place	Béthanie		Bethany 1		Judea		12	0	12
+place:Bethany 2	place	Béthanie	Béthanie au delà du Jourdain	Bethany 2		Pérée (ajout)		1	0	1
+place:Bethesda	place	Béthesda	Bassin de Béthesda	Bethesda		Jerusalem|Judea		3	0	2
+place:Bethlehem 1	place	Bethléem	Bethléhem	Bethlehem 1		Judea		12	0	8
+place:Bethphage	place	Bethphagé		Bethphage		Judea		3	0	3
+place:Bethsaida	place	Bethsaïde		Bethsaida		Galilee		13	0	9
+place:Bithynia	place	Bithynie		Bithynia				2	0	2
+place:Caesarea	place	Césarée	Césarée maritime	Caesarea		Judea		15	0	15
+place:Caesarea Philippi	place	Césarée de Philippe		Caesarea Philippi		Ituraea		2	0	2
+place:Cana	place	Cana		Cana		Galilee		4	0	4
+place:Canaan	place	Canaan		Canaan				2	0	2
+place:Capernaum	place	Capernaüm	Capharnaüm	Capernaum		Galilee		22	0	18
+place:Cappadocia	place	Cappadoce		Cappadocia				2	0	2
+place:Cauda	place	Clauda		Cauda				1	0	1
+place:Cenchreae	place	Cenchrées		Cenchreae		Achaia		2	0	2
+place:Chios	place	Chios		Chios				1	0	1
+place:Chorazin	place	Chorazin		Chorazin				8	0	4
+place:Cilicia	place	Cilicie		Cilicia				8	0	8
+place:Cnidus	place	Cnide		Cnidus				1	0	1
+place:Colossae	place	Colosses		Colossae		Asia		1	0	1
+place:Corinth	place	Corinthe		Corinth		Achaia		7	0	7
+place:Cos	place	Cos		Cos				1	0	1
+place:Country of the Gadarenes	place	Pays des Gadaréniens		Country of the Gadarenes		Decapolis		2	0	2
+place:Country of the Gerasenes	place	Pays des Géraséniens		Country of the Gerasenes		Decapolis		2	0	2
+place:Crete	place	Crète		Crete				5	0	5
+place:Cyprus	place	Chypre		Cyprus				8	0	8
+place:Cyrene	place	Cyrène		Cyrene				6	0	6
+place:Dalmanutha	place	Dalmanutha		Dalmanutha		Galilee		1	0	1
+place:Dalmatia	place	Dalmatie		Dalmatia		Illyricum		1	0	1
+place:Damascus	place	Damas		Damascus		Syria		17	0	16
+place:Decapolis	place	Décapole		Decapolis				3	0	3
+place:Derbe	place	Derbé		Derbe				4	0	4
+place:Egypt	place	Égypte		Egypt				24	0	21
+place:Emmaus	place	Emmaüs		Emmaus		Judea		1	0	1
+place:Ephesus	place	Éphèse		Ephesus		Asia		18	0	18
+place:Ephraim (town)	place	Éphraïm		Ephraim (town)		Judea		1	0	1
+place:Euphrates	place	Euphrate		Euphrates				2	0	2
+place:Fair Havens	place	Beaux-Ports	Beaux Ports	Fair Havens		Crete		2	0	1
+place:Forum of Appius	place	Forum d'Appius		Forum of Appius		Italy		2	0	1
+place:Gabbatha	place	Gabbatha	Le dallage	Gabbatha		Jerusalem|Judea		3	0	1
+place:Galatia	place	Galatie		Galatia				6	0	6
+place:Galilee	place	Galilée		Galilee				56	0	56
+place:Gaza	place	Gaza		Gaza				1	0	1
+place:Gennesaret	place	Génésareth		Gennesaret		Galilee		3	0	3
+place:Gethsemane	place	Gethsémané		Gethsemane		Mount of Olives|Judea		2	0	2
+place:Golgotha	place	Golgotha	Lieu du Crâne|Calvaire	Golgotha				8	0	4
+place:Gomorrah	place	Gomorrhe		Gomorrah				4	0	4
+place:Greece	place	Grèce		Greece				1	0	1
+place:Haran	place	Charran	Haran|Charan	Haran				2	0	2
+place:Hierapolis	place	Hiérapolis		Hierapolis				1	0	1
+place:Iconium	place	Icone	Iconium	Iconium		Phrygia		7	0	7
+place:Idumea	place	Idumée		Idumea				1	0	1
+place:Illyricum	place	Illyrie		Illyricum				1	0	1
+place:Italy	place	Italie		Italy				4	0	4
+place:Ituraea	place	Iturée		Ituraea				1	0	1
+place:Jericho	place	Jéricho		Jericho		Judea		7	0	6
+place:Jerusalem	place	Jérusalem		Jerusalem		Judea		152	3	146
+place:Joppa	place	Joppé		Joppa		Judea		10	0	10
+place:Jordan	place	Jourdain		Jordan				15	0	15
+place:Judea	place	Judée		Judea				48	0	47
+place:Kidron	place	Cédron (Torrent du Cédron)	Cédron	Kidron				1	0	1
+place:Laodicea	place	Laodicée		Laodicea		Asia		6	0	6
+place:Lasea	place	Lasée		Lasea				1	0	1
+place:Libya	place	Libye		Libya				1	0	1
+place:Lod	place	Lydde	Lod	Lod		Judea		3	0	3
+place:Lycaonia	place	Lycaonie		Lycaonia		Galatia		1	0	1
+place:Lycia	place	Lycie		Lycia				1	0	1
+place:Lystra	place	Lystre		Lystra		Lycaonia|Galatia		6	0	6
+place:Macedonia	place	Macédoine		Macedonia				22	0	20
+place:Magadan	place	Magadan		Magadan		Galilee		1	0	1
+place:Malta	place	Malte		Malta				1	0	1
+place:Mesopotamia	place	Mésopotamie		Mesopotamia				2	0	2
+place:Midian	place	Madian		Midian				1	0	1
+place:Miletus	place	Milet		Miletus		Asia		3	0	3
+place:Mitylene	place	Mytilène		Mitylene				1	0	1
+place:Mount Sinai	place	Mont Sinaï		Mount Sinai		Arabia		4	0	4
+place:Mount Zion	place	Mont Sion		Mount Zion		Jerusalem|Judea		2	0	2
+place:Mount of Olives	place	Mont des Oliviers	Montagne des Oliviers	Mount of Olives		Judea		20	0	12
+place:Myra	place	Myra		Myra		Lycia		1	0	1
+place:Mysia	place	Mysie		Mysia				2	0	2
+place:Nain	place	Naïn		Nain		Galilee		1	0	1
+place:Nazareth	place	Nazareth		Nazareth		Galilee		30	0	30
+place:Neapolis	place	Néapolis		Neapolis				1	0	1
+place:Nicopolis	place	Nicopolis		Nicopolis		Achaia		1	0	1
+place:Nineveh	place	Ninive		Nineveh				2	0	2
+place:Pamphylia	place	Pamphylie		Pamphylia				5	0	5
+place:Paphos	place	Paphos		Paphos		Cyprus		2	0	2
+place:Patara	place	Patara		Patara				1	0	1
+place:Patmos	place	Patmos		Patmos		Asia		1	0	1
+place:Perga	place	Perge	Perga	Perga		Pamphylia		3	0	3
+place:Pergamum	place	Pergame		Pergamum		Asia		2	0	2
+place:Philadelphia	place	Philadelphie		Philadelphia		Asia		2	0	2
+place:Philippi	place	Philippes		Philippi		Macedonia		4	0	4
+place:Phoenicia	place	Phénicie		Phoenicia		Syria		3	0	3
+place:Phoenix	place	Phénix		Phoenix				1	0	1
+place:Phrygia	place	Phrygie		Phrygia				3	0	3
+place:Pisidia	place	Pisidie		Pisidia		Galatia		2	0	2
+place:Pontus	place	Pont		Pontus				3	0	3
+place:Ptolemais	place	Ptolémaïs		Ptolemais		Phoenicia|Syria		1	0	1
+place:Puteoli	place	Pouzzoles		Puteoli		Italy		1	0	1
+place:Pérée (ajout)	place	Pérée (ajout)		Pérée (ajout)				0	0	0
+place:Ramah 1	place	Rama		Ramah 1				1	0	1
+place:Rhegium	place	Reggio		Rhegium				1	0	1
+place:Rhodes	place	Rhodes		Rhodes				1	0	1
+place:Rome	place	Rome		Rome		Italy		10	0	10
+place:Salamis	place	Salamine		Salamis		Cyprus		1	0	1
+place:Salem	place	Salem		Salem				2	0	2
+place:Salim	place	Salim		Salim				1	0	1
+place:Salmone	place	Salmoné		Salmone				1	0	1
+place:Samaria	place	Samarie		Samaria				11	0	11
+place:Samos	place	Samos		Samos				1	0	1
+place:Samothrace	place	Samothrace		Samothrace				1	0	1
+place:Sardis	place	Sardes		Sardis		Asia		3	0	3
+place:Sea of Galilee	place	Mer de Galilée	Lac de Tibériade|Lac de Génésareth|Lac de Galilée|Mer de Tibériade	Sea of Galilee		Galilee		24	0	21
+place:Sea of Tiberias	place	Mer de Tibériade	Lac de Tibériade|Mer de Galilée	Sea of Tiberias		Sea of Galilee|Galilee		4	0	3
+place:Seleucia	place	Séleucie		Seleucia		Syria		1	0	1
+place:Shechem	place	Sichem		Shechem				2	0	1
+place:Sicile (non nommée dans le NT)	place	Sicile (non nommée dans le NT)		Sicile (non nommée dans le NT)				0	0	0
+place:Sidon	place	Sidon		Sidon		Phoenicia|Syria		13	0	11
+place:Siloam	place	Siloé		Siloam				3	0	3
+place:Smyrna	place	Smyrne		Smyrna		Asia		2	0	2
+place:Sodom	place	Sodome		Sodom				9	0	8
+place:Solomon's Portico	place	Portique de Salomon		Solomon's Portico		Temple|Jerusalem|Judea		0	0	0
+place:Spain	place	Espagne		Spain				2	0	2
+place:Sychar	place	Sychar		Sychar		Samaria		1	0	1
+place:Syracuse	place	Syracuse		Syracuse		Sicile (non nommée dans le NT)		1	0	1
+place:Syria	place	Syrie		Syria				8	0	8
+place:Tarsus	place	Tarse		Tarsus		Cilicia		5	0	5
+place:Temple	place	Temple (de Jérusalem)	Temple de Jérusalem	Temple		Jerusalem|Judea		0	0	0
+place:Thessalonica	place	Thessalonique		Thessalonica		Macedonia		9	0	9
+place:Three Taverns	place	Trois-Tavernes		Three Taverns				2	0	1
+place:Thyatira	place	Thyatire		Thyatira		Asia		4	0	4
+place:Tiberias	place	Tibériade		Tiberias				1	0	1
+place:Troas	place	Troas		Troas		Asia		6	0	6
+place:Tyre	place	Tyr		Tyre		Phoenicia|Syria		13	0	11
+place:Zarephath	place	Sarepta		Zarephath				1	0	1
+place:Zion	place	Sion		Zion		Jerusalem|Judea		5	0	5
+object:O:1.1.1	object	Temple de Jérusalem						94	0	87
+object:O:1.1.10	object	Autel						19	0	16
+object:O:1.1.11	object	Maison de Dieu						17	0	14
+object:O:1.1.19	object	Troncs à offrandes du Temple						2	0	2
+object:O:1.1.24	object	Portique de Salomon						3	0	3
+object:O:1.1.3	object	Pinacle du Temple						1	0	1
+object:O:1.1.4	object	Tabernacle						11	0	11
+object:O:1.1.5	object	Sanctuaire						22	0	19
+object:O:1.1.6	object	Saint des saints						6	0	3
+object:O:1.1.7	object	Parvis						1	0	1
+object:O:1.1.8	object	Autel païen						1	0	1
+object:O:1.2.1	object	Arche de l'alliance						4	0	3
+object:O:1.2.13	object	Chérubins sculptés du Temple et de l'arche						1	0	1
+object:O:1.2.14	object	Tables de la Loi						3	0	3
+object:O:1.2.18	object	Coupe d’alliance						10	0	7
+object:O:1.2.2	object	Propitiatoire						1	0	1
+object:O:1.2.3	object	Chandelier à sept branches						1	0	1
+object:O:1.2.5	object	Table des pains de proposition						1	0	1
+object:O:1.2.9	object	Autel des parfums						6	0	5
+object:O:1.3.11	object	Gardes du Temple						18	0	17
+object:O:1.3.9	object	Prêtre						15	0	15
+object:O:1.4.1	object	Offrandes et sacrifices						39	0	31
+object:O:1.4.11	object	Présentation du premier-né au Temple						1	0	1
+object:O:1.4.16	object	Baptême						23	0	21
+object:O:1.4.17	object	Lavement des pieds						8	0	7
+object:O:1.4.19	object	Sainte-Cène						1	0	1
+object:O:1.4.20	object	Imposition des mains						14	0	14
+object:O:1.4.21	object	Onction						1	0	1
+object:O:1.4.23	object	Prière						5	0	5
+object:O:1.4.28	object	Repas de la Pâque						8	0	7
+object:O:1.4.29	object	Prémices						4	0	4
+object:O:1.4.30	object	Dîme						7	0	7
+object:O:1.4.31	object	Cendres						1	0	1
+object:O:1.4.34	object	Vache rousse						2	0	1
+object:O:1.4.35	object	Holocauste						3	0	3
+object:O:1.4.5	object	Pains de proposition						6	0	4
+object:O:1.4.9	object	Circoncision						25	0	21
+object:O:1.5.16	object	Prière en langues						20	0	18
+object:O:1.5.20	object	Mains levées dans la prière						1	0	1
+object:O:1.5.30	object	Livre et rouleau						12	0	9
+object:O:1.5.31	object	Jeûne						5	0	5
+object:O:1.5.32	object	Aumône						3	0	3
+object:O:1.5.36	object	Shema Israël						2	0	1
+object:O:1.5.37	object	Livre des Psaumes						1	0	1
+object:O:1.5.39	object	Dix commandements						1	0	1
+object:O:1.5.4	object	Action de grâce						20	0	20
+object:O:1.5.40	object	Cantiques bibliques						2	0	2
+object:O:1.5.51	object	Adoration et culte						2	0	2
+object:O:1.5.55	object	Conversion						1	0	1
+object:O:1.5.58	object	Dons spirituels						13	0	11
+object:O:1.5.60	object	Tentation et épreuve						1	0	1
+object:O:1.5.64	object	Endurcissement du Cœur						1	0	1
+object:O:1.5.69	object	Maranatha						1	0	1
+object:O:1.5.72	object	Hosanna						6	0	5
+object:O:1.5.9	object	Malédiction						1	0	1
+object:O:1.6.1	object	Pureté rituelle						1	0	1
+object:O:1.6.10	object	Ablution						3	0	2
+object:O:1.6.13	object	Sacrifices de purification						1	0	1
+object:O:1.6.2	object	Impureté rituelle						7	0	6
+object:O:1.7.1	object	Sabbat						57	0	52
+object:O:1.7.12	object	Dédicace						1	0	1
+object:O:1.7.14	object	Pâque						27	0	26
+object:O:1.7.16	object	Fête des Tabernacles						1	0	1
+object:O:1.7.2	object	Nouvelle Lune						1	0	1
+object:O:1.7.3	object	Fêtes annuelles						5	0	5
+object:O:1.7.9	object	Agneau pascal						2	0	2
+object:O:1.8.1	object	Idole						12	0	12
+object:O:1.8.7	object	Divinités païennes						3	0	1
+object:O:10.1.1	object	Langue et langage						3	0	3
+object:O:10.3.16	object	Ephphatha						1	0	1
+object:O:11.1.13	object	Bassin de Siloé						2	0	2
+object:O:11.2.36	object	Inscription "Corban" sur un vase du Temple						1	0	1
+object:O:12.1.12	object	Saint-Esprit						342	0	208
+object:O:12.1.14	object	Ange						48	0	47
+object:O:12.1.17	object	Archange						1	0	1
+object:O:12.1.19	object	Abba						1	0	1
+object:O:12.1.9	object	Alpha et Oméga						6	0	3
+object:O:12.2.10	object	Guérisons et Restaurations physiques						3	0	3
+object:O:12.2.11	object	Exorcismes et Délivrance spirituelle						4	0	4
+object:O:12.2.12	object	Résurrections						1	0	1
+object:O:12.2.16	object	Signes et Prodiges symboliques						22	0	18
+object:O:12.2.17	object	Prophétie						8	0	8
+object:O:12.2.18	object	Vision						3	0	2
+object:O:12.2.19	object	Songe						6	0	6
+object:O:12.2.25	object	Alliance						6	0	5
+object:O:12.2.27	object	Ancienne et Nouvelle Alliance						2	0	2
+object:O:12.2.41	object	Vision Prophétique						2	0	2
+object:O:12.2.45	object	Faux prophètes						2	0	2
+object:O:12.2.46	object	Nouvelle Alliance						12	0	8
+object:O:12.2.47	object	Doctrine						1	0	1
+object:O:12.2.49	object	Mystère						8	0	8
+object:O:12.2.51	object	Écritures						54	0	54
+object:O:12.3.6	object	Péché						7	0	6
+object:O:12.3.9	object	Âme						1	0	1
+object:O:12.4.14	object	Vie						1	0	1
+object:O:12.4.18	object	Appel, appeler						9	0	7
+object:O:12.4.2	object	Rançon						2	0	2
+object:O:12.5.10	object	Cavaliers et montures symboliques						4	0	4
+object:O:12.5.12	object	Grande tribulation						3	0	3
+object:O:12.5.14	object	Millénium						6	0	6
+object:O:12.5.15	object	Gog et Magog						2	0	1
+object:O:12.5.3	object	Résurrection des morts						21	0	21
+object:O:12.5.4	object	Résurrection du Messie						4	0	4
+object:O:12.5.6	object	Royaume de Dieu						72	0	69
+object:O:13.1.1	object	Corps						51	0	39
+object:O:13.1.10	object	Lèvre						2	0	2
+object:O:13.1.11	object	Langue						1	0	1
+object:O:13.1.16	object	Bras						1	0	1
+object:O:13.1.17	object	Main et bras						14	0	12
+object:O:13.1.18	object	Doigt						2	0	2
+object:O:13.1.19	object	Poitrine et seins						2	0	2
+object:O:13.1.20	object	Cœur						7	0	6
+object:O:13.1.22	object	Ventre et sein maternel						2	0	1
+object:O:13.1.23	object	Reins						1	0	1
+object:O:13.1.28	object	Jambe et cuisse						3	0	3
+object:O:13.1.29	object	Pied						15	0	13
+object:O:13.1.30	object	Talon						1	0	1
+object:O:13.1.31	object	Os						1	0	1
+object:O:13.1.34	object	Chair						7	0	5
+object:O:13.1.37	object	Salive						2	0	2
+object:O:13.1.44	object	Membre						18	0	11
+object:O:13.1.5	object	Visage						1	0	1
+object:O:13.1.53	object	Sang						35	0	31
+object:O:13.1.58	object	Ouïe						2	0	1
+object:O:13.1.59	object	Odorat						1	0	1
+object:O:13.1.6	object	Yeux						17	0	16
+object:O:13.1.64	object	Sommeil et réveil						1	0	1
+object:O:13.1.66	object	Soif						1	0	1
+object:O:13.1.68	object	Larmes						1	0	1
+object:O:13.1.7	object	Oreille						4	0	4
+object:O:13.1.75	object	Bile						2	0	2
+object:O:13.1.9	object	Bouche						5	0	5
+object:O:13.2.10	object	Une seule chair						4	0	3
+object:O:13.2.17	object	Virginité						4	0	4
+object:O:13.2.18	object	Célibat						4	0	4
+object:O:13.2.19	object	Eunuques						1	0	1
+object:O:13.2.22	object	Adultère						7	0	7
+object:O:13.2.28	object	Prostitution						4	0	4
+object:O:13.2.6	object	Conception						2	0	2
+object:O:13.3.1	object	Accouchement						1	0	1
+object:O:13.3.13	object	Vieillesse						1	0	1
+object:O:13.3.4	object	Emmaillotement						1	0	1
+object:O:13.4.10	object	Ulcères et tumeurs						2	0	2
+object:O:13.4.14	object	Paralysie						13	0	12
+object:O:13.4.15	object	Boiterie						3	0	3
+object:O:13.4.17	object	Cécité						14	0	14
+object:O:13.4.18	object	Surdité et mutisme						12	0	8
+object:O:13.4.26	object	Écharde dans la chair						1	0	1
+object:O:13.4.27	object	Épilepsie et possession						1	0	1
+object:O:13.4.34	object	Cicatrice						1	0	1
+object:O:13.4.35	object	Estropié						3	0	3
+object:O:13.4.36	object	Huile et vin pour les plaies						2	0	1
+object:O:13.4.39	object	Collyre						1	0	1
+object:O:13.4.4	object	Médecin						3	0	3
+object:O:13.4.8	object	Lèpre biblique						6	0	6
+object:O:13.4.9	object	Fièvre						5	0	5
+object:O:13.5.1	object	Préparation du corps						3	0	3
+object:O:13.5.10	object	Déchirer ses vêtements						2	0	2
+object:O:13.5.12	object	Cendre et poussière en signe de deuil						1	0	1
+object:O:13.5.14	object	Pleurs et Gémissements						3	0	3
+object:O:13.5.18	object	Funérailles						1	0	1
+object:O:13.5.2	object	Linceul						3	0	2
+object:O:13.5.23	object	Pleureuses et chants funèbres						1	0	1
+object:O:13.5.26	object	Mort						113	0	101
+object:O:13.5.27	object	Cracher						3	0	3
+object:O:13.5.28	object	Chevelure						5	0	4
+object:O:13.5.3	object	Bandelettes funéraires						5	0	5
+object:O:13.5.4	object	Suaire						3	0	3
+object:O:13.5.5	object	Tombeau						55	0	50
+object:O:13.5.6	object	Pierre roulée du tombeau						11	0	11
+object:O:14.4.1	object	Joie						9	0	8
+object:O:14.4.12	object	Peur						2	0	2
+object:O:14.4.15	object	Tristesse						4	0	4
+object:O:14.4.22	object	Haine						1	0	1
+object:O:15.1.3	object	Paix						6	0	5
+object:O:15.1.5	object	Pardon						1	0	1
+object:O:15.2.6	object	Mensonge						2	0	1
+object:O:15.3.13	object	Amour						6	0	5
+object:O:15.3.29	object	Vérité						8	0	6
+object:O:15.3.4	object	Maîtrise de soi						2	0	2
+object:O:15.4.4	object	Idolâtrie						1	0	1
+object:O:16.1.2	object	Asiarques						1	0	1
+object:O:16.1.4	object	Ambassadeur						1	0	1
+object:O:16.1.6	object	Ethnarque						1	0	1
+object:O:16.3.3	object	Impôts et tributs						11	0	7
+object:O:17.1.1	object	Arche de Noé						4	0	4
+object:O:17.3.17	object	Destruction finale du mal						6	0	5
+object:O:17.3.5	object	Entrée Triomphale sur un Âne						1	0	1
+object:O:17.3.6	object	Trahison pour trente pièces d'argent						4	0	4
+object:O:17.4.21	object	Écriteau de la croix						3	0	3
+object:O:17.5.2	object	Démon						45	0	39
+object:O:17.5.4	object	Possession Démoniaque						4	0	4
+object:O:17.5.5	object	Bélial						1	0	1
+object:O:18.2.1	object	Sorcellerie et magie						1	0	1
+object:O:18.2.5	object	Livre de magie						1	0	1
+object:O:19.2.1	object	Famine						3	0	3
+object:O:19.4.3	object	Nuée lumineuse						4	0	2
+object:O:19.4.8	object	Chute d'étoiles						1	0	1
+object:O:2.1.12	object	Parenté par alliance						1	0	1
+object:O:2.1.13	object	Maisonnée						44	0	41
+object:O:2.1.14	object	Serviteur domestique						10	0	9
+object:O:2.1.15	object	Nourrice et tuteur						1	0	1
+object:O:2.1.17	object	Mariage						19	0	16
+object:O:2.1.19	object	Héritage						1	0	1
+object:O:2.1.21	object	Lévirat						1	0	1
+object:O:2.1.23	object	Fiançailles						1	0	1
+object:O:2.1.26	object	Divorce						12	0	10
+object:O:2.1.3	object	Mari						1	0	1
+object:O:2.1.31	object	Ami de l'époux						2	0	2
+object:O:2.2.1	object	Tribu						15	0	7
+object:O:2.2.10	object	Assemblée						20	0	20
+object:O:2.2.14	object	Affranchi						1	0	1
+object:O:2.2.16	object	Roi et reine						11	0	8
+object:O:2.2.2	object	Peuple de Dieu						14	0	12
+object:O:2.2.20	object	Artisan						1	0	1
+object:O:2.2.21	object	Pauvreté						5	0	5
+object:O:2.2.23	object	Orphelin						1	0	1
+object:O:2.2.25	object	Ouvrier journalier						6	0	5
+object:O:2.2.26	object	Esclaves et serviteurs						13	0	11
+object:O:2.2.30	object	Portier						4	0	4
+object:O:2.2.4	object	Foule						21	0	20
+object:O:2.2.5	object	Ami						4	0	4
+object:O:2.2.8	object	Juifs						2	0	2
+object:O:2.3.10	object	Sceau						3	0	3
+object:O:2.3.11	object	Bâton de commandement						3	0	3
+object:O:2.3.29	object	Tétrarque						1	0	1
+object:O:2.3.31	object	Chiliarque						2	0	2
+object:O:2.3.4	object	Vêtements royaux						1	0	1
+object:O:2.3.9	object	Bâton fleuri d'Aaron						1	0	1
+object:O:2.4.1	object	Loi						18	0	16
+object:O:2.4.10	object	Loi du talion						1	0	1
+object:O:2.4.13	object	Châtiment corporel						3	0	3
+object:O:2.4.15	object	Emprisonnement						2	0	2
+object:O:2.4.19	object	Chaînes						24	0	22
+object:O:2.4.2	object	Justice						2	0	2
+object:O:2.4.20	object	Ceps						1	0	1
+object:O:2.4.21	object	Verge de correction						2	0	2
+object:O:2.4.22	object	Fouet de flagellation						4	0	4
+object:O:2.4.24	object	Pierres de lapidation						3	0	3
+object:O:2.4.31	object	Géhenne						15	0	13
+object:O:2.4.51	object	Crimes contre Dieu						9	0	8
+object:O:2.4.6	object	Témoin						1	0	1
+object:O:2.4.64	object	Exclusion de la synagogue						4	0	4
+object:O:2.4.65	object	Crucifixion						55	0	51
+object:O:2.5.1	object	Porte de Ville						13	0	8
+object:O:2.5.10	object	Prison						45	0	45
+object:O:2.5.2	object	Tribunal						20	0	19
+object:O:2.5.5	object	Agora						16	0	16
+object:O:2.5.6	object	Marché spécialisé						1	0	1
+object:O:20.1.2	object	Le Levain						1	0	1
+object:O:20.4.1	object	Les Dix Vierges						3	0	3
+object:O:20.4.6	object	Le vêtement de noces						2	0	2
+object:O:20.4.7	object	Le festin de noces						2	0	2
+object:O:20.5.5	object	Les Places au Festin						1	0	1
+object:O:20.6.5	object	Le maître de maison et le voleur						6	0	6
+object:O:20.6.9	object	Le Berger, la Porte et les Brebis						32	0	17
+object:O:21.1.6	object	Piraterie						3	0	3
+object:O:21.2.4	object	Gouvernail						2	0	2
+object:O:21.2.6	object	Poupe						3	0	3
+object:O:21.2.7	object	Proue						2	0	2
+object:O:21.2.8	object	Agrès						1	0	1
+object:O:21.2.9	object	Planche						1	0	1
+object:O:22.1.3	object	Oracles sur Babylone						6	0	6
+object:O:23.3.2	object	Psaumes						2	0	2
+object:O:23.4.1	object	Isaïe						1	0	1
+object:O:23.5.4	object	Luc						1	0	1
+object:O:23.6.1	object	Romains						1	0	1
+object:O:23.6.7	object	Colossiens						1	0	1
+object:O:23.6.8	object	1 Thessaloniciens						1	0	1
+object:O:23.9.1	object	Apocalypse (Révélation de Jean)						9	0	7
+object:O:25.1.1	object	Grand prêtre						43	0	36
+object:O:25.1.3	object	Lévite						1	0	1
+object:O:25.1.4	object	Prophète						18	0	17
+object:O:25.2.1	object	Apôtre						27	0	25
+object:O:25.2.4	object	Pasteur et docteur						2	0	2
+object:O:25.2.5	object	Ancien						11	0	9
+object:O:25.2.6	object	Évêque						3	0	3
+object:O:25.2.7	object	Diacre et diaconesse						2	0	2
+object:O:25.2.8	object	Veuve						8	0	8
+object:O:27.1.10	object	La Loi comme pédagogue						2	0	2
+object:O:29.5.10	object	Résurrection des morts dans le judaïsme ancien						1	0	1
+object:O:29.5.13	object	Trône de Dieu						47	0	40
+object:O:29.5.17	object	Vie éternelle						43	0	43
+object:O:29.5.18	object	Jugement dernier						8	0	8
+object:O:29.5.2	object	Messie						13	0	12
+object:O:29.5.22	object	Séjour des morts						10	0	10
+object:O:29.5.23	object	Fils de l'homme						89	0	85
+object:O:29.5.4	object	Faux messie						7	0	6
+object:O:29.5.5	object	Retour du Christ						17	0	17
+object:O:29.5.9	object	Paradis des justes						2	0	2
+object:O:3.1.15	object	Fourche à vanner						1	0	1
+object:O:3.1.16	object	Pelle à vanner						1	0	1
+object:O:3.1.19	object	Aiguillon à bœufs						1	0	1
+object:O:3.1.2	object	Laboureur						2	0	2
+object:O:3.1.3	object	Semeur						4	0	4
+object:O:3.1.32	object	Pressoir						5	0	4
+object:O:3.1.35	object	Labour						2	0	1
+object:O:3.1.4	object	Moissonneur						4	0	4
+object:O:3.1.40	object	Moisson						9	0	6
+object:O:3.1.43	object	Battage du grain						2	0	2
+object:O:3.1.48	object	Vendange						1	0	1
+object:O:3.1.65	object	Filets						12	0	11
+object:O:3.1.7	object	Vigneron						7	0	7
+object:O:3.1.8	object	Jardinier						1	0	1
+object:O:3.1.9	object	Berger						5	0	5
+object:O:3.2.1	object	Charpentier						2	0	2
+object:O:3.2.10	object	Hache						2	0	2
+object:O:3.2.20	object	Argile						9	0	8
+object:O:3.2.22	object	Pierre						29	0	25
+object:O:3.2.27	object	Métaux						2	0	2
+object:O:3.2.3	object	Potier						2	0	2
+object:O:3.2.30	object	Verre						2	0	2
+object:O:3.2.4	object	Tanneur						3	0	3
+object:O:3.2.5	object	Forgeron						1	0	1
+object:O:3.2.8	object	Pêche professionnelle						3	0	3
+object:O:3.3.14	object	Épices et aromates						5	0	5
+object:O:3.3.17	object	Arrhes						1	0	1
+object:O:3.4.10	object	Livre romaine						2	0	2
+object:O:3.4.15	object	Denier						17	0	15
+object:O:3.4.17	object	Quadrant						3	0	2
+object:O:3.4.34	object	Canne à mesurer						4	0	3
+object:O:3.4.37	object	Mille romain						1	0	1
+object:O:3.4.4	object	Mine						9	0	6
+object:O:3.4.45	object	Demi-sicle du Temple						2	0	1
+object:O:3.4.54	object	Métrète						1	0	1
+object:O:3.4.55	object	Chénice						2	0	1
+object:O:3.4.56	object	Setier						1	0	1
+object:O:3.5.2	object	Métaux précieux et monnaie						2	0	2
+object:O:3.7.10	object	Trésor du Temple ou du palais						3	0	3
+object:O:3.7.2	object	Intérêt						1	0	1
+object:O:3.7.3	object	Dette						3	0	3
+object:O:3.7.9	object	Changeur et banquier						6	0	6
+object:O:3.8.1	object	Prix et valeur						2	0	2
+object:O:4.1.10	object	Récipient						9	0	8
+object:O:4.1.11	object	Coupe						21	0	20
+object:O:4.1.17	object	Outre						12	0	4
+object:O:4.1.19	object	Vase d'albâtre						6	0	3
+object:O:4.1.20	object	Boisseau						3	0	3
+object:O:4.1.24	object	Four domestique						2	0	2
+object:O:4.1.25	object	Fournaise						4	0	4
+object:O:4.1.3	object	Table						11	0	10
+object:O:4.1.37	object	Auberge						2	0	2
+object:O:4.1.4	object	Chaise						1	0	1
+object:O:4.1.41	object	Mangeoire						4	0	4
+object:O:4.1.42	object	Chambre haute						6	0	6
+object:O:4.1.43	object	Cour						8	0	8
+object:O:4.1.45	object	Lampe à huile						14	0	14
+object:O:4.1.46	object	Clé et Serrure						6	0	6
+object:O:4.1.5	object	Escabeau						7	0	7
+object:O:4.1.51	object	Meule à grains						8	0	6
+object:O:4.2.2	object	Eau à boire						1	0	1
+object:O:4.2.41	object	Sel de cuisine						7	0	4
+object:O:4.2.49	object	Viande sacrifiée aux idoles						8	0	8
+object:O:4.2.5	object	Lait						1	0	1
+object:O:4.2.6	object	Miel						4	0	4
+object:O:4.2.60	object	Repas						9	0	9
+object:O:4.2.61	object	Banquet						3	0	3
+object:O:4.2.62	object	Bénédiction du repas						2	0	2
+object:O:4.2.63	object	Se coucher à table						6	0	6
+object:O:4.2.65	object	Ordre des places						1	0	1
+object:O:4.2.7	object	Bière						2	0	1
+object:O:4.2.70	object	Manne						6	0	5
+object:O:4.2.75	object	Pain de vie						12	0	9
+object:O:4.2.77	object	Lait spirituel						4	0	4
+object:O:4.2.78	object	Nourriture solide						3	0	3
+object:O:4.2.79	object	Bassine pour se laver						1	0	1
+object:O:4.2.80	object	Coussin de barque et civière						1	0	1
+object:O:4.2.87	object	Légumes						2	0	2
+object:O:4.2.88	object	Farine						2	0	2
+object:O:4.3.10	object	Vêtement de lin fin						1	0	1
+object:O:4.3.11	object	Chemise						2	0	2
+object:O:4.3.19	object	Diadème						3	0	3
+object:O:4.3.20	object	Levain						6	0	5
+object:O:4.3.24	object	Poil de chèvre ou de chameau						1	0	1
+object:O:4.3.27	object	Teintures pourpre et écarlate						14	0	11
+object:O:4.3.28	object	Bleu hyacinthe						1	0	1
+object:O:4.3.3	object	Robe longue d'apparat						10	0	10
+object:O:4.3.31	object	Franges du vêtement						2	0	2
+object:O:4.3.32	object	Phylactères						1	0	1
+object:O:4.3.33	object	Épingle à cheveux						1	0	1
+object:O:4.3.4	object	Ceinture						10	0	9
+object:O:4.3.5	object	Sandales						13	0	13
+object:O:4.3.8	object	Sac de deuil						4	0	4
+object:O:4.4.7	object	Parfum						15	0	12
+object:O:4.4.8	object	Éponge						3	0	3
+object:O:5.1.1	object	Ciel						1	0	1
+object:O:5.1.2	object	Soleil						6	0	6
+object:O:5.1.3	object	Lune						2	0	2
+object:O:5.1.4	object	Étoiles et constellations						4	0	2
+object:O:5.1.5	object	Étoile des mages						4	0	4
+object:O:5.1.7	object	Colonne de nuée						2	0	2
+object:O:5.1.8	object	Tonnerre, voix de Dieu						12	0	11
+object:O:5.1.9	object	Voix céleste						3	0	3
+object:O:5.2.1	object	Vent						8	0	7
+object:O:5.2.10	object	Fumée						12	0	10
+object:O:5.2.2	object	Nuage						1	0	1
+object:O:5.2.4	object	Arc-en-ciel						2	0	2
+object:O:5.2.6	object	Grêle						5	0	3
+object:O:5.2.7	object	Orage						3	0	3
+object:O:5.2.8	object	Tempête						2	0	2
+object:O:5.3.1	object	Terre et poussière						20	0	18
+object:O:5.3.12	object	Tremblement de terre						11	0	9
+object:O:5.3.2	object	Montagne						17	0	17
+object:O:5.3.4	object	Désert						20	0	20
+object:O:5.3.6	object	Grotte						1	0	1
+object:O:5.3.8	object	Sable						5	0	5
+object:O:5.4.10	object	Déluge						2	0	2
+object:O:5.4.12	object	Champ cultivé						4	0	4
+object:O:5.4.14	object	Pâturage						1	0	1
+object:O:5.4.16	object	Forêt						1	0	1
+object:O:5.4.17	object	Haie						3	0	3
+object:O:5.4.2	object	Mer et abîme						25	0	22
+object:O:5.4.20	object	Neige						1	0	1
+object:O:5.4.4	object	Fleuve						2	0	2
+object:O:5.4.5	object	Torrent						1	0	1
+object:O:5.4.6	object	Source						8	0	8
+object:O:6.1.1	object	Nuit						5	0	5
+object:O:6.1.2	object	Mois						18	0	18
+object:O:6.1.3	object	Année						6	0	6
+object:O:6.1.4	object	Saison						2	0	2
+object:O:6.1.5	object	Heure						94	0	86
+object:O:6.1.6	object	Veille de nuit						7	0	4
+object:O:6.3.37	object	Mer Rouge						5	0	4
+object:O:6.3.55	object	Désert de Judée						1	0	1
+object:O:6.4.3	object	Exils Assyrien et Babylonien						4	0	3
+object:O:6.5.11	object	Racheter le temps						1	0	1
+object:O:6.5.5	object	Jour						344	0	327
+object:O:7.1.10	object	École						1	0	1
+object:O:7.1.15	object	Parabole						17	0	15
+object:O:7.1.22	object	Traditions						5	0	5
+object:O:7.1.3	object	Enseignant						11	0	11
+object:O:7.1.4	object	Scribe						1	0	1
+object:O:7.1.6	object	Rabbi						17	0	16
+object:O:7.1.9	object	Pédagogue						1	0	1
+object:O:7.2.16	object	Généalogies et registres						1	0	1
+object:O:7.2.22	object	Tablette de cire						1	0	1
+object:O:7.2.3	object	Calame						1	0	1
+object:O:7.3.28	object	Lettre						19	0	18
+object:O:7.3.34	object	Psaume						1	0	1
+object:O:7.3.40	object	Lettre de divorce						4	0	3
+object:O:7.4.1	object	Vase en terre cuite						7	0	6
+object:O:7.4.19	object	Vêtements richement ouvragés						2	0	1
+object:O:7.5.21	object	Tirage au sort						8	0	5
+object:O:7.5.26	object	Compétitions athlétiques						7	0	6
+object:O:7.5.8	object	Cithare						7	0	5
+object:O:8.1.12	object	Archers						1	0	1
+object:O:8.1.14	object	Garde et sentinelle						4	0	4
+object:O:8.1.16	object	Meurtre						1	0	1
+object:O:8.1.24	object	Rébellion						1	0	1
+object:O:8.1.30	object	Légion						3	0	3
+object:O:8.1.31	object	Cohorte						7	0	7
+object:O:8.1.7	object	Soldat						12	0	11
+object:O:8.1.9	object	Centurion						7	0	7
+object:O:8.2.12	object	Grand bouclier						1	0	1
+object:O:8.2.14	object	Cuirasse						5	0	4
+object:O:8.2.18	object	Armure complète						4	0	4
+object:O:8.2.20	object	Char de guerre ou d'apparat						4	0	4
+object:O:8.2.26	object	Chariot de transport						1	0	1
+object:O:8.2.3	object	Lance						1	0	1
+object:O:8.2.36	object	Casque						2	0	2
+object:O:8.2.8	object	Flèche						1	0	1
+object:O:8.3.4	object	Muraille						10	0	10
+object:O:8.3.6	object	Forteresse						1	0	1
+object:O:9.2.10	object	Pierres précieuses						7	0	7
+object:O:9.2.12	object	Glace et cristal						3	0	3
+object:O:9.2.13	object	Perle						9	0	8
+object:O:9.2.15	object	Marbre et albâtre						2	0	2
+object:O:9.2.16	object	Ivoire						1	0	1
+object:O:9.2.19	object	Fer						6	0	6
+object:O:9.2.30	object	Foin et paille						4	0	3
+object:O:9.2.31	object	Eau						11	0	9
+object:O:9.2.32	object	Lin fin						11	0	5
+object:O:9.2.33	object	Jaspe						4	0	4
+object:O:9.2.34	object	Émeraude						2	0	2
+object:O:9.2.35	object	Hyacinthe						1	0	1
+object:O:9.2.36	object	Saphir						1	0	1
+object:O:9.2.37	object	Calcédoine						1	0	1
+object:O:9.2.38	object	Sardonyx						1	0	1
+object:O:9.2.39	object	Sardoine						2	0	2
+object:O:9.2.40	object	Chrysolithe						1	0	1
+object:O:9.2.41	object	Topaze						1	0	1
+object:O:9.2.42	object	Améthyste						1	0	1
+object:O:9.2.43	object	Béryl						1	0	1
+object:O:9.2.44	object	Chrysoprase						1	0	1
+object:O:9.2.5	object	Feu						67	0	65
+object:O:9.2.6	object	Flamme						7	0	7
+object:O:9.2.7	object	Braise						3	0	3
+object:O:9.2.8	object	Soufre						8	0	7
+object:O:9.2.9	object	Rocher						10	0	10
+object:O:9.3.15	object	Arbre de Vie						4	0	4
+object:O:9.3.23	object	Rameau						1	0	1
+object:O:9.3.29	object	Fruit						9	0	6
+object:O:9.3.30	object	Semence végétale						5	0	4
+object:O:9.4.11	object	Dragon rouge						12	0	11
+object:O:9.4.12	object	Bête de la mer à sept têtes et dix cornes						25	0	18
+object:O:9.4.13	object	Livre de vie						8	0	7
+object:O:9.4.14	object	Marque de la bête						7	0	7
+object:O:9.4.15	object	Pierre blanche						2	0	1
+object:O:9.4.16	object	Étoile tombée du ciel						2	0	2
+object:O:9.4.17	object	Nouvelle Jérusalem						4	0	4
+object:O:9.4.2	object	Rouleau prophétique						12	0	12
+object:O:9.4.21	object	Dernière trompette						3	0	2
+object:O:9.4.22	object	Or						36	0	31
+object:O:9.4.23	object	Argent						11	0	11
+object:O:9.4.24	object	Bronze						5	0	5
+object:O:9.4.31	object	Fleuve d'eau vive						2	0	2
+object:O:9.4.32	object	Rocher et pierre angulaire						19	0	14
+object:O:9.4.34	object	Porte symbolique						15	0	13
+object:O:9.4.35	object	Maison symbolique						2	0	2
+object:O:9.4.37	object	Chemin						20	0	20
+object:O:9.4.4	object	Sceaux du livre						11	0	11
+object:O:9.4.40	object	Quatre êtres vivants						20	0	17
+object:O:9.4.41	object	Vingt-quatre vieillards						12	0	12
+object:O:9.4.42	object	Mer de verre						3	0	2
+object:O:9.4.43	object	Noces de l'Agneau						6	0	5
+object:O:9.4.44	object	Image de la bête						10	0	8
+object:O:9.4.45	object	Faux prophète de l'Apocalypse						3	0	3
+object:O:9.4.5	object	Trompettes du jugement						11	0	11
+object:O:9.4.6	object	Coupes de la colère						11	0	11
+object:O:9.4.7	object	Cavalier à la balance						1	0	1
+object:O:9.4.9	object	Lampes et chandeliers des témoins						2	0	1
+object:O:9.5.1	object	Agenouillement						7	0	7
+object:O:9.5.11	object	Saint baiser						4	0	4
+object:O:9.5.14	object	Rompre le pain						1	0	1
+object:O:9.5.17	object	Secouer la poussière de ses pieds						2	0	2
+object:O:9.5.18	object	Se couvrir la tête ou le visage						6	0	5
+object:O:9.5.19	object	Toucher le Bord du Vêtement						2	0	2
+object:O:9.5.2	object	Tête inclinée						1	0	1
+object:O:9.7.15	object	Corps, temple de l'Esprit						4	0	3
+object:O:9.7.4	object	Œil, symbole du discernement, du désir et de la générosité						2	0	2
+object:Z:1.1.1	object	Joug						2	0	2
+object:Z:1.1.10	object	Pressoir à vin						1	0	1
+object:Z:1.1.11	object	Tour de guet						2	0	2
+object:Z:1.1.2	object	Aiguillon						1	0	1
+object:Z:1.1.3	object	Fouet, flagellum						6	0	6
+object:Z:1.1.4	object	Muselière						1	0	1
+object:Z:1.1.5	object	Charrue et soc de charrue						1	0	1
+object:Z:1.1.6	object	Faucille						8	0	7
+object:Z:1.1.7	object	Gerbe						1	0	1
+object:Z:1.1.8.1	object	Aire de battage						2	0	2
+object:Z:1.10.1	object	Trône						14	0	12
+object:Z:1.10.3	object	Sceptre						2	0	1
+object:Z:1.10.5	object	Huile d’onction						1	0	1
+object:Z:1.12.2	object	Clou, pointe						2	0	1
+object:Z:1.13	object	Cuir						2	0	2
+object:Z:1.14	object	Corde, cordon						2	0	2
+object:Z:1.15.1	object	Huile, onguent						2	0	2
+object:Z:1.15.5	object	Vin drogué, vin myrrhé						1	0	1
+object:Z:1.2.1	object	Enclos à moutons, bergerie						2	0	2
+object:Z:1.2.4	object	Bâton, gourdin, houlette de berger						7	0	7
+object:Z:1.2.6	object	Mors et bride						2	0	2
+object:Z:1.3.1.1	object	Filet de lancer						2	0	2
+object:Z:1.3.1.2	object	Seine, filet traînant						1	0	1
+object:Z:1.3.2	object	Hameçon						1	0	1
+object:Z:1.4.1	object	Piège, filet						7	0	6
+object:Z:1.5.3.12	object	Pièce de tissu						9	0	5
+object:Z:1.5.3.8	object	Laine						2	0	2
+object:Z:1.5.3.9	object	Soie						1	0	1
+object:Z:1.6.3	object	Argent, pièces de monnaie						25	0	23
+object:Z:1.6.4	object	Banque, table de changeur						1	0	1
+object:Z:1.7.1	object	Rouleau, livre						1	0	1
+object:Z:1.7.2	object	Encre						3	0	3
+object:Z:1.7.7	object	Papier						1	0	1
+object:Z:1.7.8	object	Parchemin						1	0	1
+object:Z:10.1	object	Sac, sacoche, bourse, porte-monnaie						12	0	9
+object:Z:10.2	object	Sceau, chevalière, bague						6	0	6
+object:Z:10.3	object	Mouchoir, tissu						2	0	1
+object:Z:10.5	object	Bijoux, ornements						2	0	1
+object:Z:11.1.5	object	Livre						2	0	2
+object:Z:11.2.3	object	Talent						15	0	10
+object:Z:11.3.2.1	object	Saton						2	0	2
+object:Z:11.3.2.2	object	Bath, kor						2	0	2
+object:Z:11.4.1.4	object	Coudée						4	0	4
+object:Z:11.4.2.2	object	Brasse						2	0	1
+object:Z:11.4.2.3	object	Stade (mesure de longueur)						5	0	5
+object:Z:11.4.2.4	object	Chemin d’un jour de sabbat						1	0	1
+object:Z:11.6.2.1	object	Assarion						2	0	2
+object:Z:11.6.2.3	object	Lepton						3	0	3
+object:Z:11.6.2.6	object	Drachme						2	0	2
+object:Z:11.6.2.8	object	Statère						1	0	1
+object:Z:2.1	object	Arme						2	0	2
+object:Z:2.14.1	object	Arc						1	0	1
+object:Z:2.19.1	object	Mur de siège						1	0	1
+object:Z:2.3	object	Épée						37	0	33
+object:Z:2.3.1	object	Fourreau, gaine						1	0	1
+object:Z:2.7	object	Massue, massue de guerre, masse, arme brisante						2	0	2
+object:Z:3.1	object	Maison, demeure permanente						135	0	127
+object:Z:3.1.1	object	Fondation						3	0	3
+object:Z:3.1.2	object	Porte, entrée						25	0	24
+object:Z:3.1.3	object	Porte ou portail d'une maison ou d'un complexe de bâtiments						2	0	2
+object:Z:3.1.4	object	Fenêtre						2	0	2
+object:Z:3.1.5	object	Toit, sommet de la maison						10	0	10
+object:Z:3.1.5.3	object	Poutre transversale, chevron						3	0	3
+object:Z:3.1.6.5	object	Troisième étage						1	0	1
+object:Z:3.1.6.6	object	Pièce intérieure						3	0	3
+object:Z:3.1.6.8	object	Chambre nuptiale (lit de mariage)						1	0	1
+object:Z:3.1.6.9	object	Chambre d’hôtes						3	0	3
+object:Z:3.1.7	object	Escaliers, marches						2	0	2
+object:Z:3.10	object	Piscine						2	0	2
+object:Z:3.12	object	Grenier à blé						1	0	1
+object:Z:3.12.1	object	Grenier à grain, silo						6	0	6
+object:Z:3.13.1	object	Rue, route, sentier, chemin, piste						62	0	60
+object:Z:3.13.3.3	object	Tour de guet, tour						1	0	1
+object:Z:3.13.5	object	Théâtre						2	0	2
+object:Z:3.13.6	object	Stade						1	0	1
+object:Z:3.14.1.2	object	Colonnade, porche, passage couvert, stoa, portique						1	0	1
+object:Z:3.14.1.6	object	Rideau, voile, tenture						6	0	6
+object:Z:3.14.2	object	Temple païen, temple de l’idole						3	0	3
+object:Z:3.16	object	Cabane, tabernacle						1	0	1
+object:Z:3.17	object	Synagogue						65	0	65
+object:Z:3.2	object	Tente						7	0	7
+object:Z:3.21.3	object	Croix						33	0	33
+object:Z:3.21.5	object	Entrave, chaîne, menotte						3	0	2
+object:Z:3.4	object	Palais						1	0	1
+object:Z:3.5	object	Colonne, pilier, chapiteau						3	0	3
+object:Z:3.8	object	Puits						5	0	4
+object:Z:4.2.1	object	Autel de pierre						1	0	1
+object:Z:4.2.1.1	object	Les cornes de l’autel						1	0	1
+object:Z:4.4.7	object	Encensoir						2	0	2
+object:Z:4.4.7.1	object	Encens, encens oliban						8	0	8
+object:Z:4.6.7	object	Maquette de sanctuaire						1	0	1
+object:Z:4.8.4	object	Civière, cercueil						1	0	1
+object:Z:5.1	object	Lampe à huile et mèche						1	0	1
+object:Z:5.12	object	Marmite, bouilloire						1	0	1
+object:Z:5.14	object	Miroir						3	0	3
+object:Z:5.18.1.1	object	Cruche en pierre						2	0	2
+object:Z:5.18.1.2	object	Cruche en argile						3	0	3
+object:Z:5.18.1.4	object	Tirelire, coffre au trésor						1	0	1
+object:Z:5.18.2	object	Panier						12	0	12
+object:Z:5.2	object	Chandelier						10	0	9
+object:Z:5.20.1	object	Bol						2	0	2
+object:Z:5.20.2	object	Assiette, plat						7	0	7
+object:Z:5.21.1	object	Aiguille						3	0	3
+object:Z:5.3	object	Lanterne						1	0	1
+object:Z:5.4	object	Torche						8	0	8
+object:Z:5.5	object	Lit, natte de couchage						23	0	22
+object:Z:5.9	object	Chaise, siège						6	0	6
+object:Z:6.1	object	Vêtements (générique)						22	0	20
+object:Z:6.12	object	Voile						5	0	5
+object:Z:6.13.1	object	Sangles						3	0	3
+object:Z:6.2	object	Vêtement extérieur, manteau, mantelet, robe						60	0	56
+object:Z:6.2.1.1	object	Frange, gland						1	0	1
+object:Z:6.3	object	Chemise, tunique						13	0	12
+object:Z:6.5	object	Peau d’animal						1	0	1
+object:Z:6.8	object	Couronne, diadème						19	0	18
+object:Z:6.9	object	Guirlande						1	0	1
+object:Z:7.3.2	object	Trompette, cor						7	0	7
+object:Z:7.3.3	object	Flûte, pipeau						5	0	4
+object:Z:7.4.2	object	Cymbales						1	0	1
+object:Z:7.4.3	object	Gong						1	0	1
+object:Z:8.1	object	Bateau, navire						82	0	76
+object:Z:8.1.5	object	Voile						2	0	1
+object:Z:8.1.6	object	Ancre						4	0	4
+object:Z:9.1	object	Vin						23	0	19
+object:Z:9.1.1	object	Nouveau vin						7	0	4
+object:Z:9.1.3	object	Vinaigre						5	0	5
+object:Z:9.3	object	Huile d'olive						7	0	7
+object:Z:9.4.2	object	Farine fine						2	0	1
+object:Z:9.4.3	object	Pain						74	0	71
+object:Z:9.4.4	object	Pain sans levain						16	0	9
+object:aloès	object	aloès						1	0	1
+object:bande	object	bande						4	0	4
+object:coupe	object	coupe						1	0	1
+object:lin	object	lin						1	0	1
+object:linceul	object	linceul						2	0	2
+object:linge	object	linge						1	0	1
+object:lumignon	object	lumignon						1	0	1
+object:maison	object	maison						2	0	2
+object:myrrhe	object	myrrhe						1	0	1
+object:nappe	object	nappe						2	0	2
+object:nard	object	nard						2	0	2
+object:porte	object	porte						1	0	1
+object:tour	object	tour						1	0	1
+object:trompette	object	trompette						1	0	1
+object:trésor	object	trésor						1	0	1
+object:vin	object	vin						21	0	18
+object:vêtement	object	vêtement						1	0	1
+animal:H:1	animal	Animaux, en général						1	0	1
+animal:H:1.1	animal	Animaux domestiques, bétail, troupeau, animal, être vivant						6	0	6
+animal:H:1.3	animal	Animaux sauvages ou dangereux						4	0	4
+animal:H:2.12	animal	Chien						7	0	7
+animal:H:2.16	animal	Chèvre						5	0	5
+animal:H:2.16.1	animal	Jeune chèvre, chevreau						2	0	2
+animal:H:2.18	animal	Cheval						17	0	16
+animal:H:2.23	animal	Léopard, guépard						1	0	1
+animal:H:2.24	animal	Lion						7	0	7
+animal:H:2.30	animal	Porc						13	0	13
+animal:H:2.31.1	animal	Troupeau, harde						5	0	4
+animal:H:2.35	animal	Loup						3	0	2
+animal:H:2.4	animal	Âne, âne						21	0	14
+animal:H:2.6	animal	Ours						1	0	1
+animal:H:2.8	animal	Chameau, dromadaire						6	0	6
+animal:H:3.1	animal	Oiseau, générique						18	0	18
+animal:H:3.21	animal	Moineau						4	0	4
+animal:H:3.3	animal	Poulet, coq, poule						17	0	14
+animal:H:3.6	animal	Corbeau, grand corbeau						1	0	1
+animal:H:3.7	animal	Colombe, pigeon						11	0	10
+animal:H:3.8	animal	Aigle, vautour						5	0	5
+animal:H:4.10	animal	Vipère						7	0	7
+animal:H:4.2	animal	Reptiles (animaux rampants et rampant)						4	0	4
+animal:H:4.4	animal	Cobra						1	0	1
+animal:H:4.9	animal	Serpent						9	0	9
+animal:H:5.1	animal	Poisson						28	0	26
+animal:H:5.2	animal	Grenouille						1	0	1
+animal:H:6.11	animal	Scorpion						5	0	5
+animal:H:6.13	animal	Ver, asticot						1	0	1
+animal:H:6.6	animal	Moucheron, moustique, pou						1	0	1
+animal:H:7.2	animal	Dragon, monstre marin						1	0	1
+animal:O:5.5.1	animal	Mouton						39	0	36
+animal:O:5.5.13	animal	Renard						2	0	2
+animal:O:5.5.3	animal	Bœuf						20	0	18
+animal:O:5.5.65	animal	Grand poisson						1	0	1
+animal:O:5.5.72	animal	Sauterelle						4	0	4
+animal:O:5.5.76	animal	Mite						4	0	4
+animal:O:5.5.77	animal	Ver						1	0	1
+animal:O:5.5.84	animal	Nid						2	0	2
+animal:bête	animal	bête						1	0	1
+animal:lion	animal	lion						1	0	1
+animal:serpent	animal	serpent						1	0	1
+plant:K:2.11	plant	Figuier sycomore						1	0	1
+plant:K:2.12	plant	Vigne						33	0	29
+plant:K:2.5	plant	Palmier dattier						1	0	1
+plant:K:2.6	plant	Figuier						16	0	15
+plant:K:2.7	plant	Mûrier						1	0	1
+plant:K:2.8	plant	Olivier						6	0	3
+plant:K:3.1	plant	Grain						5	0	4
+plant:K:3.1.1	plant	Orge						3	0	3
+plant:K:3.1.4	plant	Blé						16	0	16
+plant:K:3.5.11	plant	Rue						1	0	1
+plant:K:3.5.3	plant	Cumin (cumin)						1	0	1
+plant:K:3.5.4	plant	Aneth						1	0	1
+plant:K:3.5.7	plant	Menthe						2	0	2
+plant:K:4.1.4	plant	Cannelle						1	0	1
+plant:K:4.1.6	plant	Encens						2	0	2
+plant:K:4.1.8	plant	Myrrhe						3	0	3
+plant:K:4.1.9	plant	Nard (nard)						1	0	1
+plant:K:4.2.1	plant	Aloès (aloès amer)						1	0	1
+plant:K:5.1.4	plant	Roseau (roseau commun, roseau géant)						8	0	8
+plant:K:5.2.7	plant	Absinthe						1	0	1
+plant:O:2.4.26	plant	Bois du bûcher et de la pendaison						1	0	1
+plant:O:3.2.26	plant	Bois de construction						1	0	1
+plant:O:5.1.10	plant	Graine de moutarde						10	0	5
+plant:O:5.1.14	plant	Caroube						1	0	1
+plant:O:5.1.18	plant	Buisson ardent						4	0	4
+plant:O:5.6.19	plant	Hysope						2	0	2
+plant:O:5.6.3	plant	Figue						5	0	5
+plant:O:5.6.4	plant	Raisin						1	0	1
+plant:O:5.6.51	plant	Thuya						1	0	1
+plant:O:5.6.52	plant	Herbe						17	0	15
+plant:O:5.6.54	plant	Ivraie						7	0	7
+plant:O:5.6.55	plant	Épines et chardons						18	0	13
+plant:O:5.6.56	plant	Ronces						1	0	1
+plant:O:5.6.7	plant	Olive						1	0	1
+plant:O:5.6.76	plant	Lis						2	0	2
+plant:O:9.2.29	plant	Bois						6	0	4
+plant:O:9.3.21	plant	Palmier						1	0	1
+plant:O:9.3.24	plant	Fleur						4	0	3

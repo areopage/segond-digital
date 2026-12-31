@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Merci de citer la Segond Digital ainsi. / Please cite Segond Digital as follows."
+type: dataset
+title: "Segond Digital, Nouveau Testament. Louis Segond 1910, texte étiqueté mot à mot"
+version: 1.0.0-beta.1
+date-released: 2026-12-31
+license: CC-BY-SA-4.0
+authors:
+  - name: "Bible Parser"
+    website: "https://www.bibleparser.net/"
+keywords:
+  - bible
+  - new-testament
+  - french
+  - segond-1910
+  - word-alignment
+  - sblgnt
+  - coreference

@@ -1,0 +1,23 @@
+book	stated_authors	co_senders	addressees	addressees_place	writing_place	writing_place_confidence	confidence	situation_fr
+ROM	person:BP2474		group:G03	place:Rome	place:Corinth	probable	certain	
+1CO	person:BP2474	person:BP2767	group:G04|group:G31	place:Corinth	place:Ephesus	certain	certain	
+2CO	person:BP2474	person:BP2832	group:G04|“tous les saints dans toute l’Achaïe”	place:Corinth	place:Macedonia	probable	probable	Paul se dit consolé et comblé de joie au milieu des tribulations (2 Co 7,4-7).
+GAL	person:BP2474	“tous les frères qui sont avec Paul”	group:G05	place:Galatia			certain	Absent des Galates, inquiet à leur sujet (Ga 4,18-20) et portant sur son corps les marques de Jésus (6,17).
+EPH	person:BP2474		group:G06	place:Ephesus			certain	Prisonnier pour les païens, ambassadeur dans les chaînes (Ep 3,1.13, 4,1 et 6,19-20).
+PHP	person:BP2474	person:BP2832	group:G07|“les évêques à Philippes”|“les diacres à Philippes”	place:Philippi			certain	Paul est dans les liens (Ph 1,7.13-17) et attend l’issue de sa situation (2,23).
+COL	person:BP2474	person:BP2832	group:G08	place:Colossae			certain	Paul souffre pour les destinataires (Col 1,24) et est dans les chaînes (4,3.18).
+1TH	person:BP2474	person:BP2735|person:BP2832	group:G09	place:Thessalonica	place:Corinth	probable	probable	Paul se dit consolé au milieu de calamités et de tribulations par les nouvelles apportées par Timothée (1 Th 3,6-8).
+2TH	person:BP2474	person:BP2735|person:BP2832	group:G09	place:Thessalonica			certain	
+1TI	person:BP2474		person:BP2832	place:Ephesus			certain	
+2TI	person:BP2474		person:BP2832		place:Rome	probable	probable	Paul est prisonnier et dans les chaînes (2 Tm 1,8.16 et 2,9). Il dit que son départ approche (4,6).
+TIT	person:BP2474		person:BP2838	place:Crete			certain	
+PHM	person:BP2474	person:BP2832	person:BP2337|person:BP0278|person:BP0292|group:G20	place:Colossae			probable	prisonnier (v. 1, 9, 10, 13, 23)
+HEB			group:G23				certain	
+JAS	person:BP0719		group:G24				certain	
+1PE	person:BP2740		group:G25		place:Babylon	disputed	disputed	Pierre se présente comme ancien et témoin des souffrances du Christ (1 P 5,1).
+2PE	person:BP2740		group:G26				certain	Pierre dit qu’il quittera soudainement sa « tente » et veut laisser un rappel à ses destinataires (2 P 1,12-15).
+1JN			group:G27				certain	
+2JN	“l'ancien”		group:G28				certain	
+3JN	“l'ancien”		person:BP1271				certain	
+JUD	person:BP1753		group:G29				certain	
+REV	person:BP1674		group:G06|group:G11|group:G12|group:G13|group:G14|group:G15|group:G10	place:Asia	place:Patmos	probable	probable	Jean dit se trouver à Patmos à cause de la parole de Dieu et du témoignage de Jésus. Il partage la tribulation de ses destinataires (Ap 1,9).
